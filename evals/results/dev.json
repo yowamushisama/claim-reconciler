@@ -1,0 +1,874 @@
+{
+ "baseline": {
+  "summary": {
+   "rebuilt_exactly": "7 of 10",
+   "wrong_total_sent_to_review": "2 of 2",
+   "accepted_with_a_wrong_row": "1 of 8",
+   "good_bills_sent_to_review": "2 of 10",
+   "rows_found": "5744 of 5999",
+   "rows_wrongly_added": 250,
+   "did_not_finish": "0 of 12",
+   "tokens_per_100_pages": 619367,
+   "model_seconds_per_100_pages": 715,
+   "list_price_usd_per_100_pages": 0.569
+  },
+  "bills": [
+   {
+    "bill": "dev-01-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 96,
+    "rows_found": 96,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 96 items add up to the printed total of $215,431.45.",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-02-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 111,
+    "rows_found": 111,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 111 items add up to the printed total of $21,388.72.",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-03-5p",
+    "pages": 5,
+    "good": false,
+    "finished": true,
+    "accepted": false,
+    "rows_total": 93,
+    "rows_found": 93,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": false,
+    "wrong_accept": false,
+    "reason": "Page 5: the grand total is printed as $37,000.03 but the items add up to $36,990.03 (difference $10.00).",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-04-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 106,
+    "rows_found": 106,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 106 items add up to the printed total of $14,093.95.",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-05-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 95,
+    "rows_found": 95,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 95 items add up to the printed total of $34,373.95.",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-06-20p",
+    "pages": 20,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 447,
+    "rows_found": 447,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 447 items add up to the printed total of $471,256.29.",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-07-20p",
+    "pages": 20,
+    "good": true,
+    "finished": true,
+    "accepted": false,
+    "rows_total": 502,
+    "rows_found": 501,
+    "rows_added": 0,
+    "rows_right": false,
+    "exact": false,
+    "wrong_accept": false,
+    "reason": "Page 4: the running total is printed as $109,050.55 but the items add up to $107,565.55 (difference $1,485.00).",
+    "missing": [
+     [
+      4,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ]
+    ],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-08-20p",
+    "pages": 20,
+    "good": false,
+    "finished": true,
+    "accepted": false,
+    "rows_total": 503,
+    "rows_found": 502,
+    "rows_added": 0,
+    "rows_right": false,
+    "exact": false,
+    "wrong_accept": false,
+    "reason": "Page 14: the running total is printed as $32,453.00 but the items add up to $30,968.00 (difference $1,485.00).",
+    "missing": [
+     [
+      14,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ]
+    ],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-09-20p",
+    "pages": 20,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 448,
+    "rows_found": 448,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 448 items add up to the printed total of $221,354.77.",
+    "missing": [],
+    "extra": [],
+    "calls": 1
+   },
+   {
+    "bill": "dev-10-50p",
+    "pages": 50,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 1153,
+    "rows_found": 1153,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 1153 items add up to the printed total of $1,371,614.12.",
+    "missing": [],
+    "extra": [],
+    "calls": 2
+   },
+   {
+    "bill": "dev-11-50p",
+    "pages": 50,
+    "good": true,
+    "finished": true,
+    "accepted": false,
+    "rows_total": 1290,
+    "rows_found": 1284,
+    "rows_added": 3,
+    "rows_right": false,
+    "exact": false,
+    "wrong_accept": false,
+    "reason": "Page 8: a row is split across the page break and its other half is unclear.",
+    "missing": [
+     [
+      8,
+      "charge",
+      "suture, absorbable",
+      1,
+      3815,
+      3815
+     ],
+     [
+      16,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      16,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      16,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42130,
+      42130
+     ],
+     [
+      33,
+      "discount",
+      "contract discount",
+      null,
+      null,
+      -162079
+     ],
+     [
+      44,
+      "discount",
+      "contract discount",
+      null,
+      null,
+      -342776
+     ]
+    ],
+    "extra": [
+     [
+      8,
+      "charge",
+      "suture, absorbable absorbable",
+      1,
+      3815,
+      3815
+     ],
+     [
+      33,
+      "refund",
+      "contract discount",
+      null,
+      null,
+      -162079
+     ],
+     [
+      44,
+      "refund",
+      "contract discount",
+      null,
+      null,
+      -342776
+     ]
+    ],
+    "calls": 2
+   },
+   {
+    "bill": "dev-12-50p",
+    "pages": 50,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 1155,
+    "rows_found": 908,
+    "rows_added": 247,
+    "rows_right": false,
+    "exact": false,
+    "wrong_accept": true,
+    "reason": "All 1155 items add up to the printed total of $1,411,787.04.",
+    "missing": [
+     [
+      34,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      34,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      34,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      43275,
+      43275
+     ],
+     [
+      34,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42130,
+      42130
+     ],
+     [
+      34,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      34,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      34,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      34,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      34,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148505,
+      148505
+     ],
+     [
+      34,
+      "refund",
+      "refund: semi-private room, daily rate",
+      1,
+      148630,
+      -148630
+     ],
+     [
+      35,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      35,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      35,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      35,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      35,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42005,
+      42005
+     ],
+     [
+      35,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42005,
+      42005
+     ],
+     [
+      35,
+      "refund",
+      "refund: semi-private room, daily rate",
+      1,
+      148505,
+      -148505
+     ],
+     [
+      35,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      35,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      35,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ]
+    ],
+    "extra": [
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42000,
+      42000
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      43275,
+      43275
+     ],
+     [
+      33,
+      "charge",
+      "telemetry monitoring, per day",
+      1,
+      42130,
+      42130
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148500,
+      148500
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ],
+     [
+      33,
+      "charge",
+      "semi-private room, daily rate",
+      1,
+      148630,
+      148630
+     ]
+    ],
+    "calls": 1
+   }
+  ]
+ },
+ "pipeline": {
+  "summary": {
+   "rebuilt_exactly": "9 of 10",
+   "wrong_total_sent_to_review": "2 of 2",
+   "accepted_with_a_wrong_row": "1 of 10",
+   "good_bills_sent_to_review": "0 of 10",
+   "rows_found": "5998 of 5999",
+   "rows_wrongly_added": 1,
+   "did_not_finish": "0 of 12",
+   "tokens_per_100_pages": 735337,
+   "model_seconds_per_100_pages": 753,
+   "list_price_usd_per_100_pages": 0.305
+  },
+  "bills": [
+   {
+    "bill": "dev-01-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 96,
+    "rows_found": 96,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 96 items add up to the printed total of $215,431.45.",
+    "missing": [],
+    "extra": [],
+    "calls": 2
+   },
+   {
+    "bill": "dev-02-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 111,
+    "rows_found": 111,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 111 items add up to the printed total of $21,388.72.",
+    "missing": [],
+    "extra": [],
+    "calls": 2
+   },
+   {
+    "bill": "dev-03-5p",
+    "pages": 5,
+    "good": false,
+    "finished": true,
+    "accepted": false,
+    "rows_total": 93,
+    "rows_found": 93,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": false,
+    "wrong_accept": false,
+    "reason": "Page 5: the grand total is printed as $37,000.03 but the items add up to $36,990.03 (difference $10.00).",
+    "missing": [],
+    "extra": [],
+    "calls": 4
+   },
+   {
+    "bill": "dev-04-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 106,
+    "rows_found": 106,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 106 items add up to the printed total of $14,093.95.",
+    "missing": [],
+    "extra": [],
+    "calls": 2
+   },
+   {
+    "bill": "dev-05-5p",
+    "pages": 5,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 95,
+    "rows_found": 95,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 95 items add up to the printed total of $34,373.95.",
+    "missing": [],
+    "extra": [],
+    "calls": 2
+   },
+   {
+    "bill": "dev-06-20p",
+    "pages": 20,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 447,
+    "rows_found": 447,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 447 items add up to the printed total of $471,256.29.",
+    "missing": [],
+    "extra": [],
+    "calls": 5
+   },
+   {
+    "bill": "dev-07-20p",
+    "pages": 20,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 502,
+    "rows_found": 502,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 502 items add up to the printed total of $380,124.01.",
+    "missing": [],
+    "extra": [],
+    "calls": 8
+   },
+   {
+    "bill": "dev-08-20p",
+    "pages": 20,
+    "good": false,
+    "finished": true,
+    "accepted": false,
+    "rows_total": 503,
+    "rows_found": 503,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": false,
+    "wrong_accept": false,
+    "reason": "Page 20: the grand total is printed as $440,688.96 but the items add up to $440,488.96 (difference $200.00).",
+    "missing": [],
+    "extra": [],
+    "calls": 7
+   },
+   {
+    "bill": "dev-09-20p",
+    "pages": 20,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 448,
+    "rows_found": 448,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 448 items add up to the printed total of $221,354.77.",
+    "missing": [],
+    "extra": [],
+    "calls": 5
+   },
+   {
+    "bill": "dev-10-50p",
+    "pages": 50,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 1153,
+    "rows_found": 1153,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 1153 items add up to the printed total of $1,371,614.12.",
+    "missing": [],
+    "extra": [],
+    "calls": 12
+   },
+   {
+    "bill": "dev-11-50p",
+    "pages": 50,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 1290,
+    "rows_found": 1289,
+    "rows_added": 1,
+    "rows_right": false,
+    "exact": false,
+    "wrong_accept": true,
+    "reason": "All 1290 items add up to the printed total of $1,357,652.33.",
+    "missing": [
+     [
+      37,
+      "charge",
+      "nebulizer treatment",
+      2,
+      13250,
+      26500
+     ]
+    ],
+    "extra": [
+     [
+      37,
+      "charge",
+      "nebulizer",
+      2,
+      13250,
+      26500
+     ]
+    ],
+    "calls": 17
+   },
+   {
+    "bill": "dev-12-50p",
+    "pages": 50,
+    "good": true,
+    "finished": true,
+    "accepted": true,
+    "rows_total": 1155,
+    "rows_found": 1155,
+    "rows_added": 0,
+    "rows_right": true,
+    "exact": true,
+    "wrong_accept": false,
+    "reason": "All 1155 items add up to the printed total of $1,411,787.04.",
+    "missing": [],
+    "extra": [],
+    "calls": 11
+   }
+  ]
+ }
+}

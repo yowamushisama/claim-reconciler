@@ -252,6 +252,16 @@ DEV = [
 ]  # fmt: skip
 
 
+# Run once, after the code is frozen. Layout C never appears in the development set.
+LOCKED = [
+    (5, "A", 0, 0), (5, "B", 0, 1), (5, "C", 0, 0), (5, "C", 1, 0), (5, "A", 0, 0), (5, "B", 1, 0), (5, "C", 0, 1),
+    (5, "B", 0, 0),
+    (20, "A", 0, 0), (20, "B", 0, 0), (20, "C", 0, 0), (20, "C", 1, 0), (20, "A", 0, 1), (20, "B", 0, 1),
+    (20, "C", 0, 0),
+    (50, "A", 0, 0), (50, "B", 0, 1), (50, "C", 0, 0), (50, "C", 0, 1), (50, "A", 1, 0),
+]  # fmt: skip
+
+
 def make_set(name: str, spec: list, seed: int) -> None:
     out, hashes = HERE / name, {}
     ids = [f"{name}-{i:02d}-{s[0]}p" for i, s in enumerate(spec, 1)]
@@ -271,6 +281,10 @@ def make_set(name: str, spec: list, seed: int) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("set", choices=["dev"])
-    ap.parse_args()
-    make_set("dev", DEV, 1000)
+    ap.add_argument("set", choices=["dev", "locked"])
+    if ap.parse_args().set == "dev":
+        make_set("dev", DEV, 1000)
+    elif (HERE / "locked").exists():
+        raise SystemExit("The locked set already exists and must not change.")
+    else:
+        make_set("locked", LOCKED, 90000)
