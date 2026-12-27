@@ -28,6 +28,8 @@ system lets AI do the reading and lets ordinary code check the reading against t
 
 ![The whole system: AI reads, plain code checks](diagrams/big-picture.svg)
 
+In the flow diagrams, yellow is AI and dark blue is plain code.
+
 | File | Its one job |
 |---|---|
 | `models.py` | The shapes of the data, and turning "1,234.50" into 123450 cents |

@@ -1,10 +1,25 @@
-flowchart LR
-    A[Bill PDF] --> L[Lead<br>finds sections and totals]
-    A --> R[Readers<br>copy every line, 5 pages each]
-    L --> C{Checks<br>plain code, no AI}
-    R --> C
-    C -->|everything matches| OK[Accept]
-    C -->|something differs| RR[Read the suspect<br>pages again, once]
-    RR --> C2{Check again}
-    C2 -->|matches| OK
-    C2 -->|still differs| H[Send to a person<br>with page and amount]
+flowchart TB
+    PDF[Bill PDF, turned into page images]
+    LEAD[AI lead<br>finds sections and totals]
+    READ[AI readers<br>copy every line]
+    CHECK[Code joins split lines<br>and checks every sum in cents]
+    DECIDE{Any problem?}
+    AGAIN[AI reads the suspect<br>pages again, once]
+    CHECK2[Code checks every sum again]
+    LEFT{Still a problem?}
+    ACCEPT([Accept])
+    PERSON([Send to a person])
+    PDF --> LEAD --> CHECK
+    PDF --> READ --> CHECK
+    CHECK --> DECIDE
+    DECIDE -->|no| ACCEPT
+    DECIDE -->|yes| AGAIN
+    AGAIN --> CHECK2 --> LEFT
+    LEFT -->|no| ACCEPT
+    LEFT -->|yes| PERSON
+    classDef ai fill:#fff3b8,stroke:#c9a800,color:#1c2438
+    classDef code fill:#23408e,stroke:#1a3170,color:#ffffff
+    classDef end_ fill:#ffffff,stroke:#1c2438,color:#1c2438,stroke-width:2px
+    class LEAD,READ,AGAIN ai
+    class CHECK,CHECK2,DECIDE,LEFT code
+    class PDF,ACCEPT,PERSON end_

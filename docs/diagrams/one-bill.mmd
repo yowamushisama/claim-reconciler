@@ -3,13 +3,12 @@ sequenceDiagram
     participant A as AI readers
     participant C as reconcile.py
     P->>P: Turn 20 pages into images
-    par At the same time, up to three calls at once
-        P->>A: Lead: all 20 pages, sections and totals only
-        P->>A: Reader: pages 1 to 5
-        P->>A: Reader: pages 6 to 10
-        P->>A: Reader: pages 11 to 15
-        P->>A: Reader: pages 16 to 20
-    end
+    Note over P,A: Up to three calls run at the same time
+    P->>A: Lead: all 20 pages, sections and totals only
+    P->>A: Reader: pages 1 to 5
+    P->>A: Reader: pages 6 to 10
+    P->>A: Reader: pages 11 to 15
+    P->>A: Reader: pages 16 to 20
     A-->>P: Lines, each with its page
     P->>C: Do these add up?
     C-->>P: No. Page 4 is off by $1,485.00

@@ -1,18 +1,25 @@
 flowchart TB
-    PDF[Bill PDF] --> IMG[Page images]
-    subgraph AI [Done by AI]
-        LEAD[Lead<br>finds sections and the final total]
-        READ[Readers<br>copy every line]
-    end
-    IMG --> LEAD
-    IMG --> READ
-    subgraph CODE [Done by plain code]
-        JOIN[Join lines split<br>across two pages] --> CHECK[Check every sum<br>in whole cents]
-        CHECK --> DECIDE{Any problem?}
-    end
-    READ --> JOIN
-    LEAD --> CHECK
-    DECIDE -->|no| ACCEPT[Accept]
-    DECIDE -->|yes, first time| AGAIN[Read the suspect<br>pages again]
-    AGAIN --> JOIN
-    DECIDE -->|yes, second time| PERSON[Send to a person]
+    PDF[Bill PDF, turned into page images]
+    LEAD[AI lead<br>finds sections and totals]
+    READ[AI readers<br>copy every line]
+    CHECK[Code joins split lines<br>and checks every sum in cents]
+    DECIDE{Any problem?}
+    AGAIN[AI reads the suspect<br>pages again, once]
+    CHECK2[Code checks every sum again]
+    LEFT{Still a problem?}
+    ACCEPT([Accept])
+    PERSON([Send to a person])
+    PDF --> LEAD --> CHECK
+    PDF --> READ --> CHECK
+    CHECK --> DECIDE
+    DECIDE -->|no| ACCEPT
+    DECIDE -->|yes| AGAIN
+    AGAIN --> CHECK2 --> LEFT
+    LEFT -->|no| ACCEPT
+    LEFT -->|yes| PERSON
+    classDef ai fill:#fff3b8,stroke:#c9a800,color:#1c2438
+    classDef code fill:#23408e,stroke:#1a3170,color:#ffffff
+    classDef end_ fill:#ffffff,stroke:#1c2438,color:#1c2438,stroke-width:2px
+    class LEAD,READ,AGAIN ai
+    class CHECK,CHECK2,DECIDE,LEFT code
+    class PDF,ACCEPT,PERSON end_

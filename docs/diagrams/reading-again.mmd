@@ -1,10 +1,16 @@
-flowchart LR
+flowchart TB
     F[A check fails] --> S[List the suspect pages]
     S --> G{Is a line split between<br>two of these pages?}
     G -->|no| ONE[One page per call]
     G -->|yes| TWO[Keep those pages together]
-    ONE --> BIG[Send at higher resolution]
+    ONE --> BIG[AI reads them at higher resolution]
     TWO --> BIG
-    BIG --> R[Run every check again]
-    R -->|matches| A[Accept]
-    R -->|still off| P[Send to a person]
+    BIG --> R{Do all the checks pass now?}
+    R -->|yes| A([Accept])
+    R -->|no| P([Send to a person])
+    classDef ai fill:#fff3b8,stroke:#c9a800,color:#1c2438
+    classDef code fill:#23408e,stroke:#1a3170,color:#ffffff
+    classDef end_ fill:#ffffff,stroke:#1c2438,color:#1c2438,stroke-width:2px
+    class BIG ai
+    class F,S,G,ONE,TWO,R code
+    class A,P end_

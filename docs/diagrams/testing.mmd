@@ -1,9 +1,8 @@
-flowchart LR
+flowchart TB
     GEN[Bill generator] --> D[12 development bills]
     GEN --> K[20 locked bills]
-    D --> FIX[Find mistakes and fix them,<br>as often as needed]
-    FIX --> D
+    D --> FIX[Find mistakes, fix them, repeat]
     FIX --> FREEZE[Freeze the code]
     FREEZE --> ONCE[Run the locked bills once]
     K --> ONCE
-    ONCE --> PUB[Publish, good or bad]
+    ONCE --> PUB([Publish the result, good or bad])

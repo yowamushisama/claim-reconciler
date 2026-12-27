@@ -7,3 +7,8 @@ flowchart TB
     O[You, on your computer] --> LOC[Local site<br>web/local.py]
     LOC --> FULL[Upload up to 10 pages]
     FULL --> CL[The full pipeline with Claude]
+    classDef ai fill:#fff3b8,stroke:#c9a800,color:#1c2438
+    classDef code fill:#23408e,stroke:#1a3170,color:#ffffff
+    classDef end_ fill:#ffffff,stroke:#1c2438,color:#1c2438,stroke-width:2px
+    class Q,CL ai
+    class C code
