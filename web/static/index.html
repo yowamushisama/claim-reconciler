@@ -4,70 +4,124 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claim Reconciler</title>
-<meta name="description" content="Rebuilds long hospital bills line by line and accepts them only when they balance to the cent.">
+<meta name="description" content="AI reads long hospital bills line by line. Plain math checks every line against the printed total, to the cent.">
 <meta name="theme-color" content="#23408e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2323408e'/%3E%3Cpath d='M3 5h10v2H3zM3 9h10v2H3z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header id="top">
+<header class="site">
   <div class="wrap">
-    <div class="masthead">
-      <h1>Claim Reconciler</h1>
-      <a href="https://github.com/yowamushisama/claim-reconciler">View the code</a>
-    </div>
-    <p class="lede">Reads a hospital bill page by page, rebuilds every line, and accepts it only if the lines add up to the printed total, to the cent.</p>
-    <nav id="bills" aria-label="Choose a bill"></nav>
-
-    <div id="verdict" aria-live="polite">
-      <div class="tieout">
-        <div class="side"><span class="figure" id="computed"></span><span class="name" id="items"></span></div>
-        <span id="sign" aria-hidden="true"></span>
-        <div class="side"><span class="figure" id="printed"></span><span class="name">Total printed on the bill</span></div>
-      </div>
-      <p id="outcome"></p>
-      <p id="reason">Loading the bill</p>
-      <p id="more"></p>
-    </div>
+    <a class="brand" href="#top">Claim Reconciler</a>
+    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
   </div>
 </header>
 
-<div class="bar">
-  <div class="wrap">
-    <div class="pager">
-      <button id="prev" type="button">Previous page</button>
-      <label>Page <select id="page"></select></label>
-      <button id="next" type="button">Next page</button>
-    </div>
-    <p id="status" aria-hidden="true"></p>
-    <button id="undo" type="button" hidden>Undo my changes</button>
+<section id="top" class="hero wrap">
+  <div>
+    <h1>AI reads the hospital bill. Plain math checks it.</h1>
+    <p class="lede">A hospital bill can run to 50 pages and more than a thousand lines. AI can turn it into a clean list, but if it skips one line, the list is wrong and nothing tells you.</p>
+    <p class="lede">Claim Reconciler adds up every line it read and compares the sum with the total printed on the bill. If they differ by even a cent, it reads the suspect pages again. If they still differ, it sends the bill to a person and says where to look.</p>
+    <p class="actions"><a class="primary" href="#demo">Try the demo</a><a href="#how">See how it works</a></p>
   </div>
-</div>
-
-<section class="map wrap" aria-labelledby="map-title">
-  <h2 id="map-title">Pages of this bill</h2>
-  <p class="hint" id="map-note"></p>
-  <div id="map"></div>
+  <figure class="slip" aria-label="Example of a skipped line being caught">
+    <table>
+      <caption>One line the AI skipped</caption>
+      <tbody>
+        <tr><td>Semi-private room, daily rate</td><td class="num">1,485.00</td></tr>
+        <tr class="missed"><td>Semi-private room, daily rate <span>skipped</span></td><td class="num">1,485.00</td></tr>
+        <tr><td>Telemetry monitoring, per day</td><td class="num">420.00</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td>Total printed on the bill</td><td class="num">3,390.00</td></tr>
+        <tr><td>Lines the AI read</td><td class="num">1,905.00</td></tr>
+        <tr class="gap"><td>Difference, so read this page again</td><td class="num">1,485.00</td></tr>
+      </tfoot>
+    </table>
+    <figcaption>A shortened example. This happened in testing: two room charges looked the same and one was dropped.</figcaption>
+  </figure>
 </section>
 
-<main class="wrap">
-  <figure>
-    <div class="sheet"><img id="image" alt="" width="612" height="792"><span id="mark" hidden></span></div>
-    <figcaption id="caption"></figcaption>
-  </figure>
-  <section aria-labelledby="rows-title">
-    <h2 id="rows-title">Lines read from this page</h2>
-    <p class="hint">Point at a line to find it on the bill. Change or delete one and the bill should stop balancing.</p>
-    <table>
-      <thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th><th><span class="hidden">Action</span></th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-  </section>
-</main>
+<section id="how" class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Read</h3><p>The bill is split into groups of up to five pages. Several AI readers copy every line exactly as printed, and note the page it came from.</p></li>
+    <li><h3>Check</h3><p>Ordinary code, not AI, checks quantity times price, every running total, every section total and the final total.</p></li>
+    <li><h3>Read again</h3><p>If a check fails, only the suspect pages are read again, on their own and enlarged. The AI is not told that a check failed or what the sum should be, so it has no answer to aim for.</p></li>
+    <li><h3>Decide</h3><p>Everything matches: the bill is accepted. Anything still differs: it goes to a person, with the page and the amount.</p></li>
+  </ol>
+</section>
 
-<footer class="wrap">
-  <p>Every bill here is made up. There is no patient data. The lines come from saved runs of the pipeline; the checks run live and use no AI.</p>
+<section id="demo">
+  <div class="top">
+    <div class="wrap">
+      <h2>Try it on a real run</h2>
+      <p class="lede">These are three made-up bills the system has already read. Pick one, then change a number below to act as an AI mistake.</p>
+      <div id="bills" role="group" aria-label="Choose a bill"></div>
+      <p id="about"></p>
+
+      <div id="verdict" aria-live="polite">
+        <div class="tieout">
+          <div class="side"><span class="name">Sum of the lines read</span><span class="figure" id="computed"></span></div>
+          <span id="sign" aria-hidden="true"></span>
+          <div class="side"><span class="name">Total printed on the bill</span><span class="figure" id="printed"></span></div>
+        </div>
+        <p id="outcome"></p>
+        <p id="reason">Loading the bill</p>
+        <p id="more"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="map wrap">
+    <h3>Pages of this bill</h3>
+    <p class="hint" id="map-note"></p>
+    <div id="map"></div>
+  </div>
+
+  <div class="bar">
+    <div class="wrap">
+      <div class="pager">
+        <button id="prev" type="button">Previous page</button>
+        <label>Page <select id="page"></select></label>
+        <button id="next" type="button">Next page</button>
+      </div>
+      <p id="status" aria-hidden="true"></p>
+      <button id="undo" type="button" hidden>Undo my changes</button>
+    </div>
+  </div>
+
+  <div class="compare wrap">
+    <figure>
+      <h3>The bill page</h3>
+      <p class="hint" id="caption"></p>
+      <div class="sheet"><img id="image" alt="" width="612" height="792"><span id="mark" hidden></span></div>
+    </figure>
+    <div>
+      <h3>What the AI read from it</h3>
+      <p class="hint">Point at a line to find it on the page. Change an amount or delete a line to see the check fail.</p>
+      <table>
+        <thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th><th><span class="hidden">Action</span></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="limits" class="wrap">
+  <h2>What it does not do</h2>
+  <ul>
+    <li><strong>It cannot catch every mistake.</strong> Sums only check numbers. A shortened description, or two errors that cancel out, can still pass.</li>
+    <li><strong>It has not been tested on real bills.</strong> Every bill here was generated, because real ones contain private patient data.</li>
+    <li><strong>It never corrects a bill.</strong> If the printed total is wrong, it reports the difference and leaves the decision to a person.</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Built by Arham Qadeer with Python, FastAPI and Claude. This page shows saved results and makes no AI calls. The checks run live.</p>
+  </div>
 </footer>
 <script src="app.js"></script>
 </body>

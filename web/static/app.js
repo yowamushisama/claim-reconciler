@@ -2,6 +2,14 @@ const $ = (id) => document.getElementById(id);
 const ITEMS = ["charge", "refund", "discount", "tax"];
 let bill, verdict, page = 1, edits = new Map(), turn = 0;
 
+const NAMES = { long: "A long bill, 50 pages", wrong: "A bill with a wrong total", scan: "A messy scan" };
+const ABOUT = {
+  long: "50 scanned pages and more than a thousand lines. The system read all of them and the sum matches.",
+  wrong: "The total printed on this bill is off by $10.00. The lines were read correctly, so a person needs to decide.",
+  scan: "A short bill, tilted and speckled like an office scan. It was still read correctly.",
+};
+const kind = (e) => (e.outcome === "review" ? "wrong" : e.page_count > 20 ? "long" : "scan");
+
 const get = async (url, options) => {
   const r = await fetch(url, options);
   if (!r.ok) throw new Error(`Request failed (${r.status})`);
@@ -38,8 +46,7 @@ function showVerdict(v) {
   $("computed").textContent = v.computed;
   $("printed").textContent = v.printed ?? "Not found";
   $("sign").textContent = off || !v.printed ? "\u2260" : "=";
-  $("items").textContent = `${v.items.toLocaleString("en-US")} lines added up`;
-  $("outcome").textContent = ok ? "Accepted" : "Sent to a person for review";
+  $("outcome").textContent = ok ? "Accepted: every check matches" : "Sent to a person for review";
   $("reason").textContent = v.reason;
   const others = v.problems.length - 1;
   $("more").textContent = others > 0 ? `${others} other ${others === 1 ? "check fails" : "checks fail"} too.` : "";
@@ -125,6 +132,7 @@ async function open(name) {
   edits = new Map(); page = 1; turn++;
   for (const b of $("bills").children) b.setAttribute("aria-pressed", b.dataset.bill === name);
   $("page").replaceChildren(...Array.from({ length: bill.page_count }, (_, i) => new Option(i + 1, i + 1)));
+  $("about").textContent = ABOUT[kind(bill)];
   $("map").replaceChildren(...Array.from({ length: bill.page_count }, (_, i) => {
     const b = el("button", i + 1);
     b.type = "button";
@@ -146,8 +154,8 @@ $("undo").onclick = () => { edits.clear(); showPage(); recheck(); };
   try {
     const list = (await get("api/examples")).sort((a, b) => b.page_count - a.page_count);
     $("bills").append(...list.map((e) => {
-      const what = e.outcome === "review" ? "wrong total" : e.noisy ? "noisy scan" : "long bill";
-      const b = el("button", `${what[0].toUpperCase()}${what.slice(1)}, ${e.page_count} pages`);
+      const what = kind(e);
+      const b = el("button", NAMES[what]);
       b.type = "button"; b.dataset.bill = e.bill;
       b.onclick = () => open(e.bill);
       return b;
