@@ -1,7 +1,6 @@
 # Claim Reconciler: build plan
 
-Revised 27 Dec 2026 after a Codex review. Only an empty Python project exists. Nothing is measured beyond
-one test page.
+The original plan, written on 27 Dec 2026 before anything was built. The README describes what exists now.
 
 ## Goal
 
