@@ -1,6 +1,6 @@
 """Copies chosen finished runs into web/examples so the site can show them without a model.
 
-python -m web.export dev-10-50p dev-03-5p dev-04-5p
+python -m web.export dev-12-50p dev-03-5p dev-04-5p
 """
 
 import json
