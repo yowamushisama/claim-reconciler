@@ -16,15 +16,18 @@ function el(tag, text = "", cls = "") {
 }
 
 function showVerdict(v) {
-  const ok = v.outcome === "accept";
+  const ok = v.outcome === "accept", off = v.difference && v.difference !== "$0.00";
   $("verdict").className = v.outcome;
-  $("outcome").textContent = ok ? "Accepted" : "Sent to a person for review";
-  $("reason").textContent = v.reason;
-  $("items").textContent = v.items.toLocaleString("en-US");
   $("computed").textContent = v.computed;
   $("printed").textContent = v.printed ?? "Not found";
-  $("difference").textContent = v.difference ?? "Unknown";
-  $("problems").replaceChildren(...v.problems.slice(1, 4).map((p) => el("li", p.reason)));
+  $("sign").textContent = off || !v.printed ? "\u2260" : "=";
+  $("items").textContent = `${v.items.toLocaleString("en-US")} lines added up`;
+  $("outcome").textContent = ok ? "Accepted" : "Sent to a person for review";
+  $("reason").textContent = v.reason;
+  const others = v.problems.length - 1;
+  $("more").textContent = others > 0 ? `${others} other ${others === 1 ? "check fails" : "checks fail"} too.` : "";
+  $("status").className = v.outcome;
+  $("status").textContent = ok ? "Balances to the cent" : off ? `Off by ${v.difference.replace("-", "")}` : "Needs review";
 }
 
 async function recheck() {
@@ -106,8 +109,8 @@ $("undo").onclick = () => { edits.clear(); showPage(); recheck(); };
   try {
     const list = (await get("api/examples")).sort((a, b) => b.page_count - a.page_count);
     $("bills").append(...list.map((e) => {
-      const what = e.outcome === "review" ? "wrong printed total" : e.noisy ? "noisy scan" : "balances";
-      const b = el("button", `${e.page_count} pages, ${what}`);
+      const what = e.outcome === "review" ? "wrong total" : e.noisy ? "noisy scan" : "long bill";
+      const b = el("button", `${what[0].toUpperCase()}${what.slice(1)}, ${e.page_count} pages`);
       b.type = "button"; b.dataset.bill = e.bill;
       b.onclick = () => open(e.bill);
       return b;
