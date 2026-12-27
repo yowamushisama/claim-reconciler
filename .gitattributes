@@ -1,0 +1,4 @@
+* text=auto eol=lf
+bills/** -text
+*.py text eol=lf
+*.pdf binary
