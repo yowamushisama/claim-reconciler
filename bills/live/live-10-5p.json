@@ -1,0 +1,2150 @@
+{
+ "bill": "live-10-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 11447994,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": -149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 29,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": -148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 30,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 2,
+   "unit_cents": 42380,
+   "amount_cents": 84760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 8965,
+   "amount_cents": 35860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98880,
+   "amount_cents": 197760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 5090,
+   "amount_cents": 5090
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": 7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42385,
+   "amount_cents": 42385
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3945,
+   "amount_cents": 3945
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98755,
+   "amount_cents": 98755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7690,
+   "amount_cents": 15380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 43655,
+   "amount_cents": 523860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42510,
+   "amount_cents": 170040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 5090,
+   "amount_cents": 61080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7690,
+   "amount_cents": 15380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Refund: Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 42380,
+   "amount_cents": -127140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 2,
+   "unit_cents": 43655,
+   "amount_cents": 87310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 5090,
+   "amount_cents": 5090
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Refund: Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": -7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 8965,
+   "amount_cents": 17930
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98880,
+   "amount_cents": 296640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98880,
+   "amount_cents": 296640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7690,
+   "amount_cents": 15380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": 7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7695,
+   "amount_cents": 92340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42510,
+   "amount_cents": 170040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3820,
+   "amount_cents": 45840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 100025,
+   "amount_cents": 400100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 100025,
+   "amount_cents": 400100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3945,
+   "amount_cents": 3945
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98750,
+   "amount_cents": 1185000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -354061
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": -149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 2758620
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 2758620
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": -148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Room and Board",
+    "q": null,
+    "u": null,
+    "a": 5538905
+   },
+   {
+    "kind": "section",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 2,
+    "u": 42380,
+    "a": 84760
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 8965,
+    "a": 35860
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98880,
+    "a": 197760
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 5090,
+    "a": 5090
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": 7695
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42385,
+    "a": 42385
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3945,
+    "a": 3945
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98755,
+    "a": 98755
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7690,
+    "a": 15380
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 12,
+    "u": 43655,
+    "a": 523860
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42510,
+    "a": 170040
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 5090,
+    "a": 61080
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7690,
+    "a": 15380
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1487475
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1487475
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Surgical pack, general",
+    "q": 3,
+    "u": 42380,
+    "a": -127140
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 2,
+    "u": 43655,
+    "a": 87310
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 5090,
+    "a": 5090
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": -7695
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 8965,
+    "a": 17930
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98880,
+    "a": 296640
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98880,
+    "a": 296640
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7690,
+    "a": 15380
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": 7695
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7695,
+    "a": 92340
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42510,
+    "a": 170040
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3820,
+    "a": 45840
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 100025,
+    "a": 400100
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 100025,
+    "a": 400100
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3945,
+    "a": 3945
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98750,
+    "a": 1185000
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Operating Room",
+    "q": null,
+    "u": null,
+    "a": 6263150
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": 5538905
+   },
+   {
+    "kind": "summary",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": 6263150
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -354061
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 11447994
+   }
+  ]
+ ]
+}

@@ -1,0 +1,2214 @@
+{
+ "bill": "live-08-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 14401929,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1750,
+   "amount_cents": 1750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2955,
+   "amount_cents": 5910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11865,
+   "amount_cents": 11865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1745,
+   "amount_cents": 5235
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 3020,
+   "amount_cents": 12080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 12,
+   "unit_cents": 1750,
+   "amount_cents": 21000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4825,
+   "amount_cents": 4825
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 3,
+   "unit_cents": 9135,
+   "amount_cents": 27405
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11860,
+   "amount_cents": 142320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9135,
+   "amount_cents": 109620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11865,
+   "amount_cents": 35595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11865,
+   "amount_cents": 35595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Refund: Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": -11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 29,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 30,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1745,
+   "amount_cents": 5235
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 4,
+   "unit_cents": 4950,
+   "amount_cents": 19800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1875,
+   "amount_cents": 7500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11865,
+   "amount_cents": 11865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4825,
+   "amount_cents": 9650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4825,
+   "amount_cents": 9650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1875,
+   "amount_cents": 1875
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11990,
+   "amount_cents": 47960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2955,
+   "amount_cents": 5910
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Refund: Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1750,
+   "amount_cents": -1750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11860,
+   "amount_cents": 142320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 3,
+   "unit_cents": 9265,
+   "amount_cents": 27795
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 4230,
+   "amount_cents": 8460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 3085,
+   "amount_cents": 9255
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4820,
+   "amount_cents": 57840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11865,
+   "amount_cents": 142380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9265,
+   "amount_cents": 9265
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 3020,
+   "amount_cents": 6040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11860,
+   "amount_cents": 35580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 3085,
+   "amount_cents": 12340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9135,
+   "amount_cents": 18270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2955,
+   "amount_cents": 5910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 29,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1750,
+   "amount_cents": 5250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 30,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38900,
+   "amount_cents": 77800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38900,
+   "amount_cents": 77800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 71355,
+   "amount_cents": 285420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 71355,
+   "amount_cents": 285420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 285925,
+   "amount_cents": 285925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 15775,
+   "amount_cents": 15775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 15775,
+   "amount_cents": 15775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284650,
+   "amount_cents": 1138600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 72500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14505,
+   "amount_cents": 29010
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Refund: Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": -14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 12,
+   "unit_cents": 38900,
+   "amount_cents": 466800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14505,
+   "amount_cents": 43515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71230,
+   "amount_cents": 142460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14630,
+   "amount_cents": 175560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Refund: CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284655,
+   "amount_cents": -1138620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 29,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14500,
+   "amount_cents": 174000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3,
+    4
+   ],
+   "pos": 30,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 15775,
+   "amount_cents": 63100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284650,
+   "amount_cents": 853950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Refund: Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14505,
+   "amount_cents": -174060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 40175,
+   "amount_cents": 40175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284655,
+   "amount_cents": 569310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284655,
+   "amount_cents": 569310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 39030,
+   "amount_cents": 39030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71225,
+   "amount_cents": 142450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71225,
+   "amount_cents": 142450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 285925,
+   "amount_cents": 285925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 12,
+   "unit_cents": 38905,
+   "amount_cents": 466860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14505,
+   "amount_cents": 14505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 40175,
+   "amount_cents": 80350
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38905,
+   "amount_cents": 77810
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38905,
+   "amount_cents": 77810
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71355,
+   "amount_cents": 71355
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -757996
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1750,
+    "a": 1750
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2955,
+    "a": 5910
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11865,
+    "a": 11865
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1745,
+    "a": 5235
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 3020,
+    "a": 12080
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 12,
+    "u": 1750,
+    "a": 21000
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4825,
+    "a": 4825
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 3,
+    "u": 9135,
+    "a": 27405
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 12,
+    "u": 11860,
+    "a": 142320
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9135,
+    "a": 109620
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11865,
+    "a": 35595
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11865,
+    "a": 35595
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": -11860
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves,",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "box",
+    "q": 3,
+    "u": 1745,
+    "a": 5235
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 4,
+    "u": 4950,
+    "a": 19800
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1875,
+    "a": 7500
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11865,
+    "a": 11865
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4825,
+    "a": 9650
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4825,
+    "a": 9650
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1875,
+    "a": 1875
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11990,
+    "a": 47960
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2955,
+    "a": 5910
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Exam gloves, box",
+    "q": 1,
+    "u": 1750,
+    "a": -1750
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 12,
+    "u": 11860,
+    "a": 142320
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 3,
+    "u": 9265,
+    "a": 27795
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 4230,
+    "a": 8460
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 3085,
+    "a": 9255
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4820,
+    "a": 57840
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 12,
+    "u": 11865,
+    "a": 142380
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9265,
+    "a": 9265
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 3020,
+    "a": 6040
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11860,
+    "a": 35580
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 3085,
+    "a": 12340
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9135,
+    "a": 18270
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2955,
+    "a": 5910
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1750,
+    "a": 5250
+   },
+   {
+    "kind": "charge",
+    "d": "IV start",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 1222535
+   },
+   {
+    "kind": "section",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38900,
+    "a": 77800
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38900,
+    "a": 77800
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 71355,
+    "a": 285420
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 71355,
+    "a": 285420
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 285925,
+    "a": 285925
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 15775,
+    "a": 15775
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 15775,
+    "a": 15775
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284650,
+    "a": 1138600
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 72500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14505,
+    "a": 29010
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Portable X-ray fee",
+    "q": 1,
+    "u": 14630,
+    "a": -14630
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 12,
+    "u": 38900,
+    "a": 466800
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14505,
+    "a": 43515
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71230,
+    "a": 142460
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14630,
+    "a": 175560
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: CT abdomen with contrast",
+    "q": 4,
+    "u": 284655,
+    "a": -1138620
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14500,
+    "a": 174000
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 15775,
+    "a": 63100
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284650,
+    "a": 853950
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Portable X-ray fee",
+    "q": 12,
+    "u": 14505,
+    "a": -174060
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 40175,
+    "a": 40175
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284655,
+    "a": 569310
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284655,
+    "a": 569310
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 39030,
+    "a": 39030
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71225,
+    "a": 142450
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71225,
+    "a": 142450
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 285925,
+    "a": 285925
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 12,
+    "u": 38905,
+    "a": 466860
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14505,
+    "a": 14505
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 40175,
+    "a": 80350
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38905,
+    "a": 77810
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38905,
+    "a": 77810
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71355,
+    "a": 71355
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Radiology",
+    "q": null,
+    "u": null,
+    "a": 13937390
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 1222535
+   },
+   {
+    "kind": "summary",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": 13937390
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -757996
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 14401929
+   }
+  ]
+ ]
+}

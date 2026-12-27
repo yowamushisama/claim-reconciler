@@ -1,0 +1,1909 @@
+{
+ "bill": "live-17-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 6682423,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14455,
+   "amount_cents": 28910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14330,
+   "amount_cents": 42990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32650,
+   "amount_cents": 97950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14330,
+   "amount_cents": 171960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 33925,
+   "amount_cents": 135700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Refund: Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14455,
+   "amount_cents": -28910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13895,
+   "amount_cents": 41685
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 14020,
+   "amount_cents": 14020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14330,
+   "amount_cents": 57320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32655,
+   "amount_cents": 65310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32650,
+   "amount_cents": 130600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14330,
+   "amount_cents": 28660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14330,
+   "amount_cents": 171960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14455,
+   "amount_cents": 43365
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 43655,
+   "amount_cents": 174620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42510,
+   "amount_cents": 42510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98880,
+   "amount_cents": 395520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98755,
+   "amount_cents": 98755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98880,
+   "amount_cents": 98880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42385,
+   "amount_cents": 169540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 43655,
+   "amount_cents": 43655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3820,
+   "amount_cents": 7640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 5090,
+   "amount_cents": 5090
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 2,
+   "unit_cents": 42385,
+   "amount_cents": 84770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 42385,
+   "amount_cents": 127155
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 5090,
+   "amount_cents": 5090
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98880,
+   "amount_cents": 1186560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 100025,
+   "amount_cents": 100025
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3820,
+   "amount_cents": 45840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3820,
+   "amount_cents": 45840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -206672
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14455,
+    "a": 28910
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14330,
+    "a": 42990
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32650,
+    "a": 97950
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14330,
+    "a": 171960
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 33925,
+    "a": 135700
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14455,
+    "a": -28910
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13895,
+    "a": 41685
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 14020,
+    "a": 14020
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1054100
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1054100
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14330,
+    "a": 57320
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32655,
+    "a": 65310
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32650,
+    "a": 130600
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14330,
+    "a": 28660
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 2290995
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 2290995
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14330,
+    "a": 171960
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14455,
+    "a": 43365
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 2520210
+   },
+   {
+    "kind": "section",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 43655,
+    "a": 174620
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42510,
+    "a": 42510
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98880,
+    "a": 395520
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98755,
+    "a": 98755
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98880,
+    "a": 98880
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42385,
+    "a": 169540
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 43655,
+    "a": 43655
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1668255
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1668255
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3820,
+    "a": 7640
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 5090,
+    "a": 5090
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 2,
+    "u": 42385,
+    "a": 84770
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 42385,
+    "a": 127155
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 5090,
+    "a": 5090
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98880,
+    "a": 1186560
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 100025,
+    "a": 100025
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3820,
+    "a": 45840
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3820,
+    "a": 45840
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Operating Room",
+    "q": null,
+    "u": null,
+    "a": 4368885
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 2520210
+   },
+   {
+    "kind": "summary",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": 4368885
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -206672
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 6682423
+   }
+  ]
+ ]
+}

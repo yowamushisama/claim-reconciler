@@ -1,0 +1,22 @@
+The images are pages {pages} of one hospital bill, in that order.
+Return every printed table row of every page, top to bottom, one entry per printed row. To keep the reply
+short, return a repeated row only once. Skip the page letterhead, page number and column headings.
+
+Fields of a row (leave out what is not printed):
+t = kind of row:
+  section = heading that starts or continues a department section
+  charge = a billed item; refund = an item given back; discount; tax
+  subtotal = printed total of one section
+  carried = "carried forward" or "brought forward" running total
+  summary_heading = heading of the account summary; summary = a section total repeated in that summary
+  grand_total = the final amount due
+d = the description or heading text only, exactly as printed, without date, code or line number
+n = printed line number
+q = quantity
+u = unit price, exactly as printed
+a = amount, exactly as printed, keeping any minus sign, brackets or CR
+x = only when one item is split over a page break: "bottom" on the first half (description at the foot of the
+  page with no amount), "top" on the second half (rest of the description and the amounts at the top of the
+  next page). Report each half on its own page and do not merge them.
+
+Copy digits exactly, even if a sum looks wrong.

@@ -1,0 +1,2169 @@
+{
+ "bill": "live-14-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 15687257,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 218775,
+   "amount_cents": 2625300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28770,
+   "amount_cents": 115080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217500,
+   "amount_cents": 870000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 20775,
+   "amount_cents": 83100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217630,
+   "amount_cents": 435260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217630,
+   "amount_cents": 435260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19505,
+   "amount_cents": 78020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 20775,
+   "amount_cents": 83100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 20775,
+   "amount_cents": 249300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 29915,
+   "amount_cents": 89745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28770,
+   "amount_cents": 115080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 218775,
+   "amount_cents": 875100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Refund: Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": -78520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19630,
+   "amount_cents": 39260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19630,
+   "amount_cents": 39260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28770,
+   "amount_cents": 115080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28770,
+   "amount_cents": 115080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19500,
+   "amount_cents": 39000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19500,
+   "amount_cents": 39000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19630,
+   "amount_cents": 58890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 29915,
+   "amount_cents": 29915
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 29915,
+   "amount_cents": 29915
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217630,
+   "amount_cents": 652890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217500,
+   "amount_cents": 870000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 20775,
+   "amount_cents": 249300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": 78520
+  },
+  {
+   "type": "discount",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -699947
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 6240,
+   "amount_cents": 74880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 6240,
+   "amount_cents": 74880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21610,
+   "amount_cents": 259320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Refund: Prothrombin time",
+   "qty": 2,
+   "unit_cents": 6370,
+   "amount_cents": -12740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21610,
+   "amount_cents": 43220
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9850,
+   "amount_cents": 118200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9850,
+   "amount_cents": 118200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6245,
+   "amount_cents": 6245
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 20000,
+   "amount_cents": 20000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 20000,
+   "amount_cents": 20000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Refund: Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": -18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 4,
+   "unit_cents": 9855,
+   "amount_cents": 39420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6245,
+   "amount_cents": 6245
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 18725,
+   "amount_cents": 37450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 7515,
+   "amount_cents": 7515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9850,
+   "amount_cents": 9850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 29,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9850,
+   "amount_cents": 9850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3,
+    4
+   ],
+   "pos": 30,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9855,
+   "amount_cents": 118260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9850,
+   "amount_cents": 19700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21480,
+   "amount_cents": 257760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6370,
+   "amount_cents": 6370
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 3,
+   "unit_cents": 6870,
+   "amount_cents": 20610
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 3,
+   "unit_cents": 5595,
+   "amount_cents": 16785
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 22755,
+   "amount_cents": 22755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 22755,
+   "amount_cents": 22755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6240,
+   "amount_cents": 6240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21610,
+   "amount_cents": 43220
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21610,
+   "amount_cents": 43220
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21610,
+   "amount_cents": 21610
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6370,
+   "amount_cents": 6370
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6370,
+   "amount_cents": 6370
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21610,
+   "amount_cents": 43220
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21610,
+   "amount_cents": 43220
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21485,
+   "amount_cents": 257820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21485,
+   "amount_cents": 257820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 6240,
+   "amount_cents": 74880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 6240,
+   "amount_cents": 74880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 22755,
+   "amount_cents": 273060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 3,
+   "unit_cents": 11125,
+   "amount_cents": 33375
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 3,
+   "unit_cents": 11125,
+   "amount_cents": 33375
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21480,
+   "amount_cents": 257760
+  },
+  {
+   "type": "discount",
+   "pages": [
+    4
+   ],
+   "pos": 29,
+   "section": "Laboratory",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -142548
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -320148
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 218775,
+    "a": 2625300
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28770,
+    "a": 115080
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217500,
+    "a": 870000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 20775,
+    "a": 83100
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217630,
+    "a": 435260
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217630,
+    "a": 435260
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19505,
+    "a": 78020
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 20775,
+    "a": 83100
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 20775,
+    "a": 249300
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 29915,
+    "a": 89745
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28770,
+    "a": 115080
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 218775,
+    "a": 875100
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": -78520
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19630,
+    "a": 39260
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19630,
+    "a": 39260
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 8411235
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 8411235
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28770,
+    "a": 115080
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28770,
+    "a": 115080
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19500,
+    "a": 39000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19500,
+    "a": 39000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19630,
+    "a": 58890
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 29915,
+    "a": 29915
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 29915,
+    "a": 29915
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217630,
+    "a": 652890
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217500,
+    "a": 870000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 12998990
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 12998990
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 20775,
+    "a": 249300
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": 78520
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -699947
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 13298993
+   },
+   {
+    "kind": "section",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 6240,
+    "a": 74880
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 6240,
+    "a": 74880
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 21610,
+    "a": 259320
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Prothrombin time",
+    "q": 2,
+    "u": 6370,
+    "a": -12740
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21610,
+    "a": 43220
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 12,
+    "u": 9850,
+    "a": 118200
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 12,
+    "u": 9850,
+    "a": 118200
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6245,
+    "a": 6245
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 20000,
+    "a": 20000
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 20000,
+    "a": 20000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": -18725
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 4,
+    "u": 9855,
+    "a": 39420
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6245,
+    "a": 6245
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 18725,
+    "a": 37450
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 7515,
+    "a": 7515
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9850,
+    "a": 9850
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9850,
+    "a": 9850
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Laboratory (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "count",
+    "q": 12,
+    "u": 9855,
+    "a": 118260
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9850,
+    "a": 19700
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 21480,
+    "a": 257760
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6370,
+    "a": 6370
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 3,
+    "u": 6870,
+    "a": 20610
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 3,
+    "u": 5595,
+    "a": 16785
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 22755,
+    "a": 22755
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 22755,
+    "a": 22755
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6240,
+    "a": 6240
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21610,
+    "a": 43220
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21610,
+    "a": 43220
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21610,
+    "a": 21610
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6370,
+    "a": 6370
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6370,
+    "a": 6370
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21610,
+    "a": 43220
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21610,
+    "a": 43220
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 21485,
+    "a": 257820
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 21485,
+    "a": 257820
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 6240,
+    "a": 74880
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 6240,
+    "a": 74880
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 22755,
+    "a": 273060
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 3,
+    "u": 11125,
+    "a": 33375
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 3,
+    "u": 11125,
+    "a": 33375
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 21480,
+    "a": 257760
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -142548
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Laboratory",
+    "q": null,
+    "u": null,
+    "a": 2708412
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 13298993
+   },
+   {
+    "kind": "summary",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": 2708412
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -320148
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 15687257
+   }
+  ]
+ ]
+}

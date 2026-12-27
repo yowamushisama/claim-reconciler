@@ -10,11 +10,12 @@ import json
 import sys
 import traceback
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from pathlib import Path
 
 from .claude_client import AllowanceUsedUp, FailedRead
 from .models import LeadReport, ReadPage, Verdict
-from .reader import page_images, read_lead, read_pages
+from .reader import READ, page_images, read_lead, read_pages
 from .reconcile import reconcile
 
 CHUNK, WORKERS = 5, 3
@@ -51,12 +52,13 @@ def reread_groups(suspects: set[int], pages: dict[int, ReadPage]) -> list[list[i
     return groups
 
 
-def run_pipeline(pdf: Path, steps: Path) -> Result:
+def run_pipeline(pdf: Path, steps: Path, instructions: str = READ) -> Result:
     images = page_images(pdf)
+    read = partial(read_pages, instructions=instructions)
     chunks = [list(range(i, min(i + CHUNK, len(images) + 1))) for i in range(1, len(images) + 1, CHUNK)]
     with ThreadPoolExecutor(WORKERS) as pool:
         lead_job = pool.submit(with_retry, read_lead, images, steps)
-        jobs = [pool.submit(with_retry, read_pages, images, c, steps, f"read-{c[0]:03d}") for c in chunks]
+        jobs = [pool.submit(with_retry, read, images, c, steps, f"read-{c[0]:03d}") for c in chunks]
         lead = lead_job.result()
         pages: dict[int, ReadPage] = {p.page: p for job in jobs for p in job.result()}
 
@@ -67,7 +69,7 @@ def run_pipeline(pdf: Path, steps: Path) -> Result:
         suspects = {n for problem in first.problems for n in problem.pages if n in pages}
         sharp = page_images(pdf, REREAD_DPI)
         groups = reread_groups(suspects, pages)
-        rereads = [pool.submit(read_pages, sharp, g, steps, f"reread-{g[0]:03d}", 3) for g in groups]
+        rereads = [pool.submit(read, sharp, g, steps, f"reread-{g[0]:03d}", 3) for g in groups]
         for job in rereads:
             try:
                 pages.update({p.page: p for p in job.result()})
@@ -76,11 +78,14 @@ def run_pipeline(pdf: Path, steps: Path) -> Result:
         return reconcile(list(pages.values()), lead), list(pages.values()), lead
 
 
-def run_bill(pdf: Path, baseline: bool, runs: Path) -> Verdict:
+def run_bill(pdf: Path, baseline: bool, runs: Path, instructions: str = READ) -> Verdict:
     """Run one bill and save the verdict with the readings it was based on."""
     out = runs / ("baseline" if baseline else "pipeline") / pdf.stem
     out.mkdir(parents=True, exist_ok=True)
-    verdict, pages, lead = (run_baseline if baseline else run_pipeline)(pdf, out / "steps")
+    if baseline:
+        verdict, pages, lead = run_baseline(pdf, out / "steps")
+    else:
+        verdict, pages, lead = run_pipeline(pdf, out / "steps", instructions)
     reading = {"pages": [p.model_dump(exclude_defaults=True) for p in pages], "lead": lead and lead.model_dump()}
     (out / "reading.json").write_text(json.dumps(reading), encoding="utf-8")
     (out / "verdict.json").write_text(verdict.model_dump_json(indent=1), encoding="utf-8")

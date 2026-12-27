@@ -1,6 +1,8 @@
 # Upload only what the site needs. Listed first: private notes and saved runs.
 private
 runs
+ops
+versions
 .tools
 .git
 .venv

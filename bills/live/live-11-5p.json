@@ -1,0 +1,1941 @@
+{
+ "bill": "live-11-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 8296564,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7690,
+   "amount_cents": 15380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3820,
+   "amount_cents": 7640
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Refund: Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": -92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98750,
+   "amount_cents": 1185000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Refund: Sterile drape set",
+   "qty": 1,
+   "unit_cents": 8965,
+   "amount_cents": -8965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": 7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3815,
+   "amount_cents": 7630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3945,
+   "amount_cents": 7890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 3945,
+   "amount_cents": 11835
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 3945,
+   "amount_cents": 11835
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42510,
+   "amount_cents": 42510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 100025,
+   "amount_cents": 400100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": 7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3820,
+   "amount_cents": 45840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 42380,
+   "amount_cents": 508560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3945,
+   "amount_cents": 3945
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7695,
+   "amount_cents": 15390
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 100025,
+   "amount_cents": 100025
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7695,
+   "amount_cents": 30780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 42380,
+   "amount_cents": 127140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 8965,
+   "amount_cents": 8965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42510,
+   "amount_cents": 42510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7820,
+   "amount_cents": 93840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7820,
+   "amount_cents": 93840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 100025,
+   "amount_cents": 200050
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 43655,
+   "amount_cents": 43655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 42380,
+   "amount_cents": 508560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 100025,
+   "amount_cents": 100025
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6240,
+   "amount_cents": 6240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 4,
+   "unit_cents": 22755,
+   "amount_cents": 91020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6240,
+   "amount_cents": 6240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21610,
+   "amount_cents": 21610
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 4,
+   "unit_cents": 18725,
+   "amount_cents": 74900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9980,
+   "amount_cents": 119760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9855,
+   "amount_cents": 19710
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Refund: Urinalysis",
+   "qty": 4,
+   "unit_cents": 5725,
+   "amount_cents": -22900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 5600,
+   "amount_cents": 22400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21480,
+   "amount_cents": 42960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 3,
+   "unit_cents": 9850,
+   "amount_cents": 29550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 4,
+   "unit_cents": 21480,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18730,
+   "amount_cents": 18730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6245,
+   "amount_cents": 6245
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Refund: Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21480,
+   "amount_cents": -42960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 3,
+   "unit_cents": 21610,
+   "amount_cents": 64830
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 6870,
+   "amount_cents": 6870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 4,
+   "unit_cents": 9850,
+   "amount_cents": 39400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 18725,
+   "amount_cents": 37450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 18725,
+   "amount_cents": 37450
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Refund: Complete blood count",
+   "qty": 12,
+   "unit_cents": 9850,
+   "amount_cents": -118200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9850,
+   "amount_cents": 19700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9980,
+   "amount_cents": 19960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 18855,
+   "amount_cents": 37710
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Refund: Complete blood count",
+   "qty": 4,
+   "unit_cents": 9850,
+   "amount_cents": -39400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 7515,
+   "amount_cents": 22545
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9980,
+   "amount_cents": 119760
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Refund: Prothrombin time",
+   "qty": 2,
+   "unit_cents": 7515,
+   "amount_cents": -15030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 4,
+   "unit_cents": 20000,
+   "amount_cents": 80000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 4,
+   "unit_cents": 9850,
+   "amount_cents": 39400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 6245,
+   "amount_cents": 18735
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 6245,
+   "amount_cents": 18735
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 11125,
+   "amount_cents": 11125
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 11125,
+   "amount_cents": 11125
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 2,
+   "unit_cents": 6240,
+   "amount_cents": 12480
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Refund: Urinalysis",
+   "qty": 12,
+   "unit_cents": 6870,
+   "amount_cents": -82440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 6870,
+   "amount_cents": 6870
+  },
+  {
+   "type": "discount",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Laboratory",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -44412
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -256594
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7690,
+    "a": 15380
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3820,
+    "a": 7640
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": -92280
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98750,
+    "a": 1185000
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Sterile drape set",
+    "q": 1,
+    "u": 8965,
+    "a": -8965
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": 7695
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3815,
+    "a": 7630
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3945,
+    "a": 7890
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 3945,
+    "a": 11835
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 3945,
+    "a": 11835
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42510,
+    "a": 42510
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 100025,
+    "a": 400100
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": 7695
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 4242580
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 4242580
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3820,
+    "a": 45840
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 12,
+    "u": 42380,
+    "a": 508560
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3945,
+    "a": 3945
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7695,
+    "a": 15390
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 100025,
+    "a": 100025
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7695,
+    "a": 30780
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 42380,
+    "a": 127140
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 8965,
+    "a": 8965
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42510,
+    "a": 42510
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7820,
+    "a": 93840
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7820,
+    "a": 93840
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 100025,
+    "a": 200050
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 43655,
+    "a": 43655
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 12,
+    "u": 42380,
+    "a": 508560
+   },
+   {
+    "kind": "charge",
+    "d": "Suture,",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 100025,
+    "a": 100025
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Operating Room",
+    "q": null,
+    "u": null,
+    "a": 7709325
+   },
+   {
+    "kind": "section",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6240,
+    "a": 6240
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 4,
+    "u": 22755,
+    "a": 91020
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6240,
+    "a": 6240
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21610,
+    "a": 21610
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 4,
+    "u": 18725,
+    "a": 74900
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 12,
+    "u": 9980,
+    "a": 119760
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9855,
+    "a": 19710
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Urinalysis",
+    "q": 4,
+    "u": 5725,
+    "a": -22900
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 5600,
+    "a": 22400
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21480,
+    "a": 42960
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 3,
+    "u": 9850,
+    "a": 29550
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 4,
+    "u": 21480,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18730,
+    "a": 18730
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6245,
+    "a": 6245
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Blood culture, aerobic",
+    "q": 2,
+    "u": 21480,
+    "a": -42960
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 3,
+    "u": 21610,
+    "a": 64830
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 592810
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Laboratory (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 592810
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 6870,
+    "a": 6870
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 4,
+    "u": 9850,
+    "a": 39400
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 18725,
+    "a": 37450
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 18725,
+    "a": 37450
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Complete blood count",
+    "q": 12,
+    "u": 9850,
+    "a": -118200
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9850,
+    "a": 19700
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9980,
+    "a": 19960
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 18855,
+    "a": 37710
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Complete blood count",
+    "q": 4,
+    "u": 9850,
+    "a": -39400
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 7515,
+    "a": 22545
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 12,
+    "u": 9980,
+    "a": 119760
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Prothrombin time",
+    "q": 2,
+    "u": 7515,
+    "a": -15030
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 4,
+    "u": 20000,
+    "a": 80000
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 4,
+    "u": 9850,
+    "a": 39400
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 6245,
+    "a": 18735
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 6245,
+    "a": 18735
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 11125,
+    "a": 11125
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 11125,
+    "a": 11125
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 2,
+    "u": 6240,
+    "a": 12480
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Urinalysis",
+    "q": 12,
+    "u": 6870,
+    "a": -82440
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 6870,
+    "a": 6870
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -44412
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Laboratory",
+    "q": null,
+    "u": null,
+    "a": 843833
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": 7709325
+   },
+   {
+    "kind": "summary",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": 843833
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -256594
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 8296564
+   }
+  ]
+ ]
+}

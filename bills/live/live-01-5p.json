@@ -1,0 +1,1947 @@
+{
+ "bill": "live-01-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 4045930,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32655,
+   "amount_cents": 65310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14325,
+   "amount_cents": 42975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 14020,
+   "amount_cents": 14020
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Refund: Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13895,
+   "amount_cents": -41685
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32650,
+   "amount_cents": 130600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32650,
+   "amount_cents": 130600
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Refund: Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32655,
+   "amount_cents": -97965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 14020,
+   "amount_cents": 28040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 14020,
+   "amount_cents": 28040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 33925,
+   "amount_cents": 407100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14325,
+   "amount_cents": 42975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32650,
+   "amount_cents": 130600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 14020,
+   "amount_cents": 14020
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Refund: Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": -13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32655,
+   "amount_cents": 391860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 15600,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14330,
+   "amount_cents": 171960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 14020,
+   "amount_cents": 168240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32780,
+   "amount_cents": 98340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 15165,
+   "amount_cents": 45495
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 15165,
+   "amount_cents": 45495
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14455,
+   "amount_cents": 14455
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32650,
+   "amount_cents": 130600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3550,
+   "amount_cents": 3550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 12,
+   "unit_cents": 4695,
+   "amount_cents": 56340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": 9420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 4695,
+   "amount_cents": 18780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 13250,
+   "amount_cents": 13250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 3550,
+   "amount_cents": 7100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 13250,
+   "amount_cents": 159000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1865,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 13250,
+   "amount_cents": 13250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1995,
+   "amount_cents": 1995
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 3140,
+   "amount_cents": 37680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 3140,
+   "amount_cents": 37680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1995,
+   "amount_cents": 23940
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1995,
+   "amount_cents": 23940
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3550,
+   "amount_cents": 14200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -123855
+  },
+  {
+   "type": "tax",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 41285
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32655,
+    "a": 65310
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14325,
+    "a": 42975
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 14020,
+    "a": 14020
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Gait training, 15 min",
+    "q": 3,
+    "u": 13895,
+    "a": -41685
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32650,
+    "a": 130600
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32650,
+    "a": 130600
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32655,
+    "a": -97965
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 14020,
+    "a": 28040
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 14020,
+    "a": 28040
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 33925,
+    "a": 407100
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14325,
+    "a": 42975
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32650,
+    "a": 130600
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1564090
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1564090
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 14020,
+    "a": 14020
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": -13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32655,
+    "a": 391860
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 15600,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14330,
+    "a": 171960
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 14020,
+    "a": 168240
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32780,
+    "a": 98340
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 15165,
+    "a": 45495
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 15165,
+    "a": 45495
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14455,
+    "a": 14455
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 3284085
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 3284085
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32650,
+    "a": 130600
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 3470245
+   },
+   {
+    "kind": "section",
+    "d": "Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3550,
+    "a": 3550
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 12,
+    "u": 4695,
+    "a": 56340
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": 9420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 4695,
+    "a": 18780
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 13250,
+    "a": 13250
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 3550,
+    "a": 7100
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 13250,
+    "a": 159000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 345905
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 345905
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1865,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 13250,
+    "a": 13250
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1995,
+    "a": 1995
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 3140,
+    "a": 37680
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 3140,
+    "a": 37680
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1995,
+    "a": 23940
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1995,
+    "a": 23940
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3550,
+    "a": 14200
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": 658255
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 3470245
+   },
+   {
+    "kind": "summary",
+    "d": "Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": 658255
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -123855
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 41285
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 4045930
+   }
+  ]
+ ]
+}

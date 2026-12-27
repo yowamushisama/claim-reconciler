@@ -1,0 +1,1984 @@
+{
+ "bill": "live-15-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": true,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 2435516,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9855,
+   "amount_cents": 9855
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9980,
+   "amount_cents": 9980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21610,
+   "amount_cents": 21610
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 12,
+   "unit_cents": 18855,
+   "amount_cents": 226260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9850,
+   "amount_cents": 9850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9850,
+   "amount_cents": 9850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 3,
+   "unit_cents": 21480,
+   "amount_cents": 64440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9855,
+   "amount_cents": 19710
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21480,
+   "amount_cents": 42960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 7515,
+   "amount_cents": 7515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 4,
+   "unit_cents": 21610,
+   "amount_cents": 86440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 4,
+   "unit_cents": 21610,
+   "amount_cents": 86440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 2,
+   "unit_cents": 6370,
+   "amount_cents": 12740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 2,
+   "unit_cents": 6370,
+   "amount_cents": 12740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 6370,
+   "amount_cents": 19110
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 6870,
+   "amount_cents": 6870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21485,
+   "amount_cents": 21485
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 3,
+   "unit_cents": 18725,
+   "amount_cents": 56175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5600,
+   "amount_cents": 5600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 4,
+   "unit_cents": 6370,
+   "amount_cents": 25480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 3,
+   "unit_cents": 18725,
+   "amount_cents": 56175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 6240,
+   "amount_cents": 18720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9850,
+   "amount_cents": 118200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18730,
+   "amount_cents": 18730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5725,
+   "amount_cents": 5725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5725,
+   "amount_cents": 5725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 6240,
+   "amount_cents": 18720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 6870,
+   "amount_cents": 6870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5725,
+   "amount_cents": 5725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5725,
+   "amount_cents": 5725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 4,
+   "unit_cents": 6240,
+   "amount_cents": 24960
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Refund: Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 20000,
+   "amount_cents": -20000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 5595,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 18725,
+   "amount_cents": 37450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21480,
+   "amount_cents": 42960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 4,
+   "unit_cents": 18725,
+   "amount_cents": 74900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 22755,
+   "amount_cents": 45510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 3,
+   "unit_cents": 21480,
+   "amount_cents": 64440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 3,
+   "unit_cents": 21480,
+   "amount_cents": 64440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 3,
+   "unit_cents": 18855,
+   "amount_cents": 56565
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18855,
+   "amount_cents": 18855
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 7515,
+   "amount_cents": 7515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 2,
+   "unit_cents": 5595,
+   "amount_cents": 11190
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 5595,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 2,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 2,
+   "unit_cents": 5595,
+   "amount_cents": 11190
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 3,
+   "unit_cents": 21610,
+   "amount_cents": 64830
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 3,
+   "unit_cents": 21610,
+   "amount_cents": 64830
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 3085,
+   "amount_cents": 3085
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11860,
+   "amount_cents": 142320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2960,
+   "amount_cents": 2960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1745,
+   "amount_cents": 6980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2960,
+   "amount_cents": 8880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 10410,
+   "amount_cents": 10410
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": 14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3,
+    4
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 12,
+   "unit_cents": 1750,
+   "amount_cents": 21000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 3020,
+   "amount_cents": 3020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 13135,
+   "amount_cents": 52540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 4,
+   "unit_cents": 4820,
+   "amount_cents": 19280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11865,
+   "amount_cents": 23730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": 14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 4230,
+   "amount_cents": 50760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1745,
+   "amount_cents": 6980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1875,
+   "amount_cents": 3750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 3020,
+   "amount_cents": 12080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9135,
+   "amount_cents": 109620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9135,
+   "amount_cents": 18270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1875,
+   "amount_cents": 1875
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -74556
+  },
+  {
+   "type": "tax",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 24852
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9855,
+    "a": 9855
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9980,
+    "a": 9980
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21610,
+    "a": 21610
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 12,
+    "u": 18855,
+    "a": 226260
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9850,
+    "a": 9850
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9850,
+    "a": 9850
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 3,
+    "u": 21480,
+    "a": 64440
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9855,
+    "a": 19710
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21480,
+    "a": 42960
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 7515,
+    "a": 7515
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 4,
+    "u": 21610,
+    "a": 86440
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 4,
+    "u": 21610,
+    "a": 86440
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 2,
+    "u": 6370,
+    "a": 12740
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 2,
+    "u": 6370,
+    "a": 12740
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 6370,
+    "a": 19110
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 6870,
+    "a": 6870
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21485,
+    "a": 21485
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 3,
+    "u": 18725,
+    "a": 56175
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5600,
+    "a": 5600
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 4,
+    "u": 6370,
+    "a": 25480
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 3,
+    "u": 18725,
+    "a": 56175
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 6240,
+    "a": 18720
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 867455
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Laboratory (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 867455
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 12,
+    "u": 9850,
+    "a": 118200
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18730,
+    "a": 18730
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5725,
+    "a": 5725
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5725,
+    "a": 5725
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 6240,
+    "a": 18720
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 6870,
+    "a": 6870
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5725,
+    "a": 5725
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5725,
+    "a": 5725
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 4,
+    "u": 6240,
+    "a": 24960
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Comprehensive metabolic panel",
+    "q": 1,
+    "u": 20000,
+    "a": -20000
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 5595,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 18725,
+    "a": 37450
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21480,
+    "a": 42960
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 4,
+    "u": 18725,
+    "a": 74900
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 22755,
+    "a": 45510
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 3,
+    "u": 21480,
+    "a": 64440
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 3,
+    "u": 21480,
+    "a": 64440
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 3,
+    "u": 18855,
+    "a": 56565
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18855,
+    "a": 18855
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 7515,
+    "a": 7515
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 2,
+    "u": 5595,
+    "a": 11190
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 5595,
+    "a": 22380
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Laboratory (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 2,
+    "u": 5595,
+    "a": 11190
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 3,
+    "u": 21610,
+    "a": 64830
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 3,
+    "u": 21610,
+    "a": 64830
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Laboratory",
+    "q": null,
+    "u": null,
+    "a": 1710315
+   },
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 3085,
+    "a": 3085
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 12,
+    "u": 11860,
+    "a": 142320
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2960,
+    "a": 2960
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1745,
+    "a": 6980
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2960,
+    "a": 8880
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 10410,
+    "a": 10410
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": 14460
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves,",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "box",
+    "q": 12,
+    "u": 1750,
+    "a": 21000
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 3020,
+    "a": 3020
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 13135,
+    "a": 52540
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 4,
+    "u": 4820,
+    "a": 19280
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11865,
+    "a": 23730
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": 14460
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 4230,
+    "a": 50760
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1745,
+    "a": 6980
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1875,
+    "a": 3750
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 3020,
+    "a": 12080
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9135,
+    "a": 109620
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9135,
+    "a": 18270
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1875,
+    "a": 1875
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 774905
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": 1710315
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 774905
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -74556
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 24852
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 2435516
+   }
+  ]
+ ]
+}

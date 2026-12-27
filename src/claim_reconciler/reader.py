@@ -48,8 +48,10 @@ def page_images(pdf: Path, dpi: int = 130) -> list[bytes]:
     return images
 
 
-def read_pages(images: list[bytes], numbers: list[int], steps: Path, name: str, attempt: int = 1) -> list[ReadPage]:
-    prompt = READ.format(pages=", ".join(map(str, numbers)))
+def read_pages(
+    images: list[bytes], numbers: list[int], steps: Path, name: str, attempt: int = 1, instructions: str = READ
+) -> list[ReadPage]:
+    prompt = instructions.format(pages=", ".join(map(str, numbers)))
     chosen = [images[n - 1] for n in numbers]
     reply = ask(ReadPages, SYSTEM, prompt, chosen, steps, name, attempt)
     if [p.page for p in reply.pages] != numbers:

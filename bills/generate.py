@@ -262,6 +262,10 @@ LOCKED = [
 ]  # fmt: skip
 
 
+# A stream of incoming bills for the watcher demonstration.
+LIVE = [(5, "AB"[i % 2], i in (3, 12), i in (5, 14)) for i in range(18)]
+
+
 def make_set(name: str, spec: list, seed: int) -> None:
     out, hashes = HERE / name, {}
     ids = [f"{name}-{i:02d}-{s[0]}p" for i, s in enumerate(spec, 1)]
@@ -281,9 +285,12 @@ def make_set(name: str, spec: list, seed: int) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("set", choices=["dev", "locked"])
-    if ap.parse_args().set == "dev":
+    ap.add_argument("set", choices=["dev", "locked", "live"])
+    chosen = ap.parse_args().set
+    if chosen == "dev":
         make_set("dev", DEV, 1000)
+    elif chosen == "live":
+        make_set("live", LIVE, 50000)
     elif (HERE / "locked").exists():
         raise SystemExit("The locked set already exists and must not change.")
     else:
