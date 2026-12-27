@@ -27,7 +27,7 @@ dev = [
 ]
 
 [tool.uv]
-default-groups = ["dev", "pdf"]
+default-groups = []  # the website needs only the main dependencies
 
 [build-system]
 requires = ["hatchling"]

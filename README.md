@@ -12,7 +12,7 @@ everything adds up to the printed total, to the cent. Otherwise the bill goes to
 Needs [uv](https://docs.astral.sh/uv/). Reading a bill also needs [Claude Code](https://code.claude.com), signed in.
 
 ```
-uv sync
+uv sync --all-groups
 uv run pytest -n 4                                      # no model calls
 uv run claim-reconciler bills/dev/dev-01-5p.pdf         # the pipeline
 uv run claim-reconciler bills/dev/dev-01-5p.pdf --baseline

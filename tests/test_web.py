@@ -40,3 +40,10 @@ def test_bad_requests():
     assert client.get(f"/api/examples/{bill}/pages/999.jpg").status_code == 404
     bad = {"edits": [{"page": 999, "row": 0, "action": "delete"}]}
     assert client.post(f"/api/examples/{bill}/check", json=bad).status_code == 422
+
+
+def test_deployment_entry_point_serves_the_site():
+    import app as entry
+
+    assert entry.app is app
+    assert client.get("/").status_code == 200

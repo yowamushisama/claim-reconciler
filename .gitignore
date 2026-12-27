@@ -6,3 +6,6 @@ __pycache__/
 runs/
 .vercel/
 .tools/
+
+.vercel
+.env*
