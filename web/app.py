@@ -1,20 +1,32 @@
-"""Demo site. Shows saved runs and lets a visitor damage one. Never calls a model, accepts no uploads."""
+"""Demo site. Shows saved runs and lets a visitor damage one.
+
+With GROQ_API_KEY set, a visitor can also upload one page, which a free model on Groq reads. The page is not
+stored. web/local.py offers longer uploads read by Claude, for use on your own computer.
+"""
 
 import json
+import os
 from functools import cache
 from pathlib import Path
 from typing import Literal
+from urllib.parse import urlparse
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+from claim_reconciler.groq_client import Busy, Unreadable, read_page
 from claim_reconciler.models import COUNTED, LeadReport, ReadPage, Verdict, money
 from claim_reconciler.reconcile import reconcile
 
 HERE = Path(__file__).parent
+MAX_IMAGE = 3_500_000
 app = FastAPI(title="Claim Reconciler demo", docs_url=None, redoc_url=None, openapi_url=None)
+
+
+ADDED: dict[str, tuple[dict, Path]] = {}  # bills read by web/local.py, with their image folders
 
 
 class Edit(BaseModel):
@@ -28,6 +40,10 @@ class Edits(BaseModel):
     edits: list[Edit] = Field(max_length=50)
 
 
+class OnePage(Edits):
+    page: ReadPage
+
+
 @cache
 def examples() -> dict[str, dict]:
     files = sorted((HERE / "examples").glob("*/example.json"))
@@ -35,6 +51,8 @@ def examples() -> dict[str, dict]:
 
 
 def find(bill: str) -> dict:
+    if bill in ADDED:
+        return ADDED[bill][0]
     if bill not in examples():
         raise HTTPException(404, "No such example")
     return examples()[bill]
@@ -68,6 +86,53 @@ def brief(v: Verdict) -> dict:
     }
 
 
+@app.get("/api/mode")
+def mode() -> dict:
+    return {"upload": "one page" if os.environ.get("GROQ_API_KEY") else ""}
+
+
+def own_site_only(request: Request) -> None:
+    origin = request.headers.get("origin")
+    if origin and urlparse(origin).netloc != request.headers.get("host"):
+        raise HTTPException(403, "Uploads are only accepted from this site.")
+
+
+async def body_up_to(request: Request, limit: int) -> bytes:
+    data = bytearray()
+    async for part in request.stream():
+        data += part
+        if len(data) > limit:
+            raise HTTPException(413, "This file is too large.")
+    return bytes(data)
+
+
+@app.post("/api/read")
+async def read_upload(request: Request, again: bool = False) -> dict:
+    """Read one page image. The browser asks a second time, with `again`, if the checks fail."""
+    own_site_only(request)
+    key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        raise HTTPException(404, "Uploads are not switched on.")
+    jpeg = await body_up_to(request, MAX_IMAGE)
+    if not jpeg.startswith(b"\xff\xd8\xff"):
+        raise HTTPException(422, "This file is not a JPEG image.")
+    try:
+        page = await run_in_threadpool(read_page, jpeg, key, again)
+    except Busy as e:
+        raise HTTPException(429, "The free AI allowance is used up for now. Please try again later.") from e
+    except Unreadable as e:
+        raise HTTPException(502, f"The bill could not be read: {e}.") from e
+    return {"page": page.model_dump(exclude_defaults=True), "verdict": brief(reconcile([page]))}
+
+
+@app.post("/api/check")
+def check_page(body: OnePage) -> dict:
+    """Check a page the browser is holding, with the visitor's changes."""
+    if len(body.page.rows) > 500:
+        raise HTTPException(422, "Too many rows")
+    return brief(check({"pages": [body.page.model_dump()], "lead": None}, body.edits))
+
+
 @app.get("/api/examples")
 def list_examples() -> list[dict]:
     keys = ("bill", "page_count", "noisy", "outcome")
@@ -89,7 +154,8 @@ def check_edits(bill: str, body: Edits) -> dict:
 def page_image(bill: str, page: int) -> FileResponse:
     if not 1 <= page <= find(bill)["page_count"]:
         raise HTTPException(404, "No such page")
-    path = HERE / "examples" / bill / f"{page}.jpg"
+    folder = ADDED[bill][1] if bill in ADDED else HERE / "examples" / bill
+    path = folder / f"{page}.jpg"
     return FileResponse(path, headers={"Cache-Control": "public, max-age=86400"})
 
 

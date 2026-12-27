@@ -2,8 +2,6 @@
 
 from pathlib import Path
 
-import pymupdf
-
 from .claude_client import FailedRead, ask
 from .models import LeadReport, ReadPage, ReadPages
 
@@ -38,6 +36,8 @@ then the final amount due and the page it is printed on. Copy amounts exactly as
 
 
 def page_images(pdf: Path, dpi: int = 130) -> list[bytes]:
+    import pymupdf  # not installed on the public site, which never opens a PDF
+
     images = []
     with pymupdf.open(pdf) as doc:
         for page in doc:

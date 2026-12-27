@@ -8,6 +8,7 @@ versions
 .venv
 .env*
 bills
+web/local.py
 evals
 tests
 .github

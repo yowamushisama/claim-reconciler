@@ -14,7 +14,7 @@
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top">Claim Reconciler</a>
-    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
+    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="#watcher">Watcher</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
   </div>
 </header>
 
@@ -45,11 +45,41 @@
 
 <section id="how" class="wrap">
   <h2>How it works</h2>
+  <p class="lede">AI does the reading, because scans are messy. Plain code does the checking, because AI should not mark its own work.</p>
   <ol class="steps">
-    <li><h3>Read</h3><p>The bill is split into groups of up to five pages. Several AI readers copy every line exactly as printed, and note the page it came from.</p></li>
-    <li><h3>Check</h3><p>Ordinary code, not AI, checks quantity times price, every running total, every section total and the final total.</p></li>
-    <li><h3>Read again</h3><p>If a check fails, only the suspect pages are read again, on their own and enlarged. The AI is not told that a check failed or what the sum should be, so it has no answer to aim for.</p></li>
-    <li><h3>Decide</h3><p>Everything matches: the bill is accepted. Anything still differs: it goes to a person, with the page and the amount.</p></li>
+    <li class="ai">
+      <p class="who">Done by AI</p>
+      <h3>Read every line</h3>
+      <div class="pic" aria-hidden="true">
+        <div class="scan"><i></i><i></i><i></i><i></i></div>
+        <div class="lines"><span>Room, daily rate <b>1,485.00</b></span><span>Telemetry <b>420.00</b></span></div>
+      </div>
+      <p>Several AI readers take up to five pages each. They copy every line as printed and note its page.</p>
+    </li>
+    <li class="code">
+      <p class="who">Done by plain code</p>
+      <h3>Check the sums</h3>
+      <div class="pic sum" aria-hidden="true">
+        <span>Lines read <b>1,905.00</b></span><span>Printed total <b>3,390.00</b></span><span class="off">Off by <b>1,485.00</b></span>
+      </div>
+      <p>It checks quantity times price, running totals, section totals and the final total, to the cent.</p>
+    </li>
+    <li class="ai">
+      <p class="who">Done by AI, only if a check fails</p>
+      <h3>Read the page again</h3>
+      <div class="pic" aria-hidden="true">
+        <div class="lines"><span>Room, daily rate <b>1,485.00</b></span><span class="found">Room, daily rate <b>1,485.00</b></span><span>Telemetry <b>420.00</b></span></div>
+      </div>
+      <p>Only the suspect pages, enlarged. The AI is not told that a check failed or what the sum should be.</p>
+    </li>
+    <li class="code">
+      <p class="who">Done by plain code</p>
+      <h3>Accept or ask a person</h3>
+      <div class="pic fork" aria-hidden="true">
+        <span class="yes">Sums match <b>Accept</b></span><span class="no">Still off <b>Send to a person</b></span>
+      </div>
+      <p>A person gets the page number and the difference. The system never changes a number to make it fit.</p>
+    </li>
   </ol>
 </section>
 
@@ -57,9 +87,19 @@
   <div class="top">
     <div class="wrap">
       <h2>Try it on a real run</h2>
-      <p class="lede">These are three made-up bills the system has already read. Pick one, then change a number below to act as an AI mistake.</p>
+      <p class="lede">These are three made-up bills the system has already read. Pick one, then change a number below to play the part of an AI mistake.</p>
       <div id="bills" role="group" aria-label="Choose a bill"></div>
       <p id="about"></p>
+      <form id="upload" hidden>
+        <label for="file" id="file-label"></label>
+        <input id="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp">
+        <p id="file-note"></p>
+        <p class="samples">No bill at hand? Try a made-up one: <button type="button" data-sample="clinic-bill.png">correct total</button> or <button type="button" data-sample="clinic-bill-wrong-total.png">wrong total</button></p>
+      </form>
+      <div id="progress" hidden>
+        <ol id="stages" aria-live="polite"></ol>
+        <img id="preview" alt="First page of the uploaded bill">
+      </div>
 
       <div id="verdict" aria-live="polite">
         <div class="tieout">
@@ -100,7 +140,8 @@
     </figure>
     <div>
       <h3>What the AI read from it</h3>
-      <p class="hint">Point at a line to find it on the page. Change an amount or delete a line to see the check fail.</p>
+      <p class="hint"><span id="point">Point at a line to find it on the page. </span>Change an amount or delete a line to see the check fail.</p>
+      <button id="csv" type="button">Download all lines as CSV</button>
       <table>
         <thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th><th><span class="hidden">Action</span></th></tr></thead>
         <tbody id="rows"></tbody>
@@ -109,10 +150,20 @@
   </div>
 </section>
 
+<section id="watcher" class="wrap" hidden>
+  <h2>When a change makes it worse</h2>
+  <p class="lede">The instructions given to the AI will change over time, and a small edit can quietly break things. A watcher compares each new version with the one before it. If results drop, it reruns the failed bills on the old version to find out whether the new version or the bills are at fault.</p>
+  <p class="lede">This is a recorded run with two edits meant to cause trouble. Version 2 told the AI to return repeated lines only once. It did no harm, so the watcher left it alone. Version 3 told it to drop minus signs, which breaks every refund.</p>
+  <ol id="stream" aria-label="Bills in the order they arrived"></ol>
+  <p class="hint">Each box is one bill. White was accepted, red was sent to a person.</p>
+  <dl id="incident"></dl>
+</section>
+
 <section id="limits" class="wrap">
   <h2>What it does not do</h2>
   <ul>
     <li><strong>It cannot catch every mistake.</strong> Sums only check numbers. A shortened description, or two errors that cancel out, can still pass.</li>
+    <li><strong>The watcher cannot see hidden mistakes.</strong> It judges by failed checks, rereads and tokens, because real bills come with no answer sheet.</li>
     <li><strong>It has not been tested on real bills.</strong> Every bill here was generated, because real ones contain private patient data.</li>
     <li><strong>It never corrects a bill.</strong> If the printed total is wrong, it reports the difference and leaves the decision to a person.</li>
   </ul>
@@ -120,7 +171,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Built by Arham Qadeer with Python, FastAPI and Claude. This page shows saved results and makes no AI calls. The checks run live.</p>
+    <p>Built by Arham Qadeer with Python, FastAPI and Claude. <span id="saved">This page shows saved results and makes no AI calls. The checks run live.</span></p>
   </div>
 </footer>
 <script src="app.js"></script>
