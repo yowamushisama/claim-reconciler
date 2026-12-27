@@ -1,6 +1,6 @@
 const $ = (id) => document.getElementById(id);
 const ITEMS = ["charge", "refund", "discount", "tax"];
-let bill, page = 1, edits = new Map(), turn = 0;
+let bill, verdict, page = 1, edits = new Map(), turn = 0;
 
 const get = async (url, options) => {
   const r = await fetch(url, options);
@@ -15,7 +15,24 @@ function el(tag, text = "", cls = "") {
   return e;
 }
 
+// One cell per page: red where the first failing check points, yellow where the visitor changed something.
+function showMap() {
+  const problem = new Set(verdict.problems[0]?.pages ?? []), edited = new Set([...edits.values()].map((e) => e.page));
+  [...$("map").children].forEach((b, i) => {
+    const n = i + 1, notes = [];
+    b.classList.toggle("problem", problem.has(n));
+    b.classList.toggle("edited", edited.has(n));
+    if (problem.has(n)) notes.push("check this page");
+    if (edited.has(n)) notes.push("changed by you");
+    b.setAttribute("aria-label", [`Page ${n}`, ...notes].join(", "));
+    if (n === page) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+  });
+  $("map-note").textContent = (problem.size ? "Red marks where a person should look first." : "No page needs a second look.") +
+    (edited.size ? " Yellow marks your changes." : "");
+}
+
 function showVerdict(v) {
+  verdict = v;
   const ok = v.outcome === "accept", off = v.difference && v.difference !== "$0.00";
   $("verdict").className = v.outcome;
   $("computed").textContent = v.computed;
@@ -26,6 +43,7 @@ function showVerdict(v) {
   $("reason").textContent = v.reason;
   const others = v.problems.length - 1;
   $("more").textContent = others > 0 ? `${others} other ${others === 1 ? "check fails" : "checks fail"} too.` : "";
+  showMap();
   $("status").className = v.outcome;
   $("status").textContent = ok ? "Balances to the cent" : off ? `Off by ${v.difference.replace("-", "")}` : "Needs review";
 }
@@ -46,6 +64,7 @@ async function recheck() {
 
 function showPage() {
   $("page").value = page;
+  showMap();
   $("prev").disabled = page === 1;
   $("next").disabled = page === bill.page_count;
   $("image").src = `api/examples/${bill.bill}/pages/${page}.jpg`;
@@ -94,6 +113,12 @@ async function open(name) {
   edits = new Map(); page = 1; turn++;
   for (const b of $("bills").children) b.setAttribute("aria-pressed", b.dataset.bill === name);
   $("page").replaceChildren(...Array.from({ length: bill.page_count }, (_, i) => new Option(i + 1, i + 1)));
+  $("map").replaceChildren(...Array.from({ length: bill.page_count }, (_, i) => {
+    const b = el("button", i + 1);
+    b.type = "button";
+    b.onclick = () => go(i + 1);
+    return b;
+  }));
   $("undo").hidden = true;
   showVerdict(bill.verdict);
   showPage();
