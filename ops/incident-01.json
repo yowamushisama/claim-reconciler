@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-27T21:48:32",
+ "version": "v3",
+ "previous": "v2",
+ "what_changed": "Bills sent to review rose from 1 of 10 to 3 of 3.",
+ "since": "v3 went live, 3 bills ago",
+ "bills": [
+  "live2-01-5p",
+  "live2-02-5p",
+  "live2-03-5p"
+ ],
+ "check": "The same 3 bills were run again on v2: 3 came out better.",
+ "likely_cause": "The new instruction tells the AI to drop the minus sign, brackets, and CR from amounts, so refund lines lose the marker that shows they are credits. The AI then records those refunds as positive charges, which the checks flag because the descriptions say \"Refund.\"",
+ "action": "Rolled back to v2. v3 is blocked.",
+ "rolled_back": true,
+ "instruction_change": "-a = amount, exactly as printed, keeping any minus sign, brackets or CR\n+a = amount as a plain number, without any minus sign, brackets or CR",
+ "reasons": [
+  "Page 2: \"Refund: IV push, initial\" is a refund but its amount is $1,150.80.",
+  "Page 1: \"Refund: Therapeutic exercise, 15 min\" is a refund but its amount is $143.30.",
+  "Page 1: \"Refund: Surgical pack, general\" is a refund but its amount is $847.60."
+ ]
+}

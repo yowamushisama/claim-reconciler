@@ -1,13 +1,25 @@
 {
  "active": "v2",
- "previous": "v1",
- "blocked": [],
+ "previous": null,
+ "blocked": [
+  "v3"
+ ],
  "judge_after": 0,
  "events": [
   {
    "kind": "release",
    "version": "v2",
    "after_bills": 8
+  },
+  {
+   "kind": "release",
+   "version": "v3",
+   "after_bills": 18
+  },
+  {
+   "kind": "rollback",
+   "version": "v3",
+   "after_bills": 21
   }
  ]
 }

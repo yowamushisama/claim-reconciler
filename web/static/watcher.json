@@ -1,0 +1,149 @@
+{
+ "bills": [
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 95 items add up to the printed total of $40,459.30."
+  },
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 108 items add up to the printed total of $63,870.81."
+  },
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 94 items add up to the printed total of $17,072.99."
+  },
+  {
+   "version": "v1",
+   "review": true,
+   "reason": "Page 4: the total of \"Respiratory Care\" is printed as $7,662.60 but the items add up to $7,862.60 (difference -$200.00)."
+  },
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 95 items add up to the printed total of $87,452.15."
+  },
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 109 items add up to the printed total of $20,466.45."
+  },
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 91 items add up to the printed total of $16,064.10."
+  },
+  {
+   "version": "v1",
+   "review": false,
+   "reason": "All 110 items add up to the printed total of $144,019.29."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 98 items add up to the printed total of $91,419.54."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 106 items add up to the printed total of $114,479.94."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 95 items add up to the printed total of $82,965.64."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 108 items add up to the printed total of $26,346.98."
+  },
+  {
+   "version": "v2",
+   "review": true,
+   "reason": "Page 3: the total of \"Physical Therapy\" is printed as $41,499.35 but the items add up to $41,509.35 (difference -$10.00)."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 107 items add up to the printed total of $156,872.57."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 98 items add up to the printed total of $24,355.16."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 107 items add up to the printed total of $35,138.85."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 93 items add up to the printed total of $66,824.23."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 109 items add up to the printed total of $179,715.92."
+  },
+  {
+   "version": "v3",
+   "review": true,
+   "reason": "Page 2: \"Refund: IV push, initial\" is a refund but its amount is $1,150.80."
+  },
+  {
+   "version": "v3",
+   "review": true,
+   "reason": "Page 1: \"Refund: Therapeutic exercise, 15 min\" is a refund but its amount is $143.30."
+  },
+  {
+   "version": "v3",
+   "review": true,
+   "reason": "Page 1: \"Refund: Surgical pack, general\" is a refund but its amount is $847.60."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 106 items add up to the printed total of $187,309.08."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 98 items add up to the printed total of $83,386.15."
+  },
+  {
+   "version": "v2",
+   "review": false,
+   "reason": "All 108 items add up to the printed total of $50,335.37."
+  }
+ ],
+ "events": [
+  {
+   "kind": "release",
+   "version": "v2",
+   "after_bills": 8
+  },
+  {
+   "kind": "release",
+   "version": "v3",
+   "after_bills": 18
+  },
+  {
+   "kind": "rollback",
+   "version": "v3",
+   "after_bills": 21
+  }
+ ],
+ "incident": {
+  "what_changed": "Bills sent to review rose from 1 of 10 to 3 of 3.",
+  "since": "v3 went live, 3 bills ago",
+  "check": "The same 3 bills were run again on v2: 3 came out better.",
+  "likely_cause": "The new instruction tells the AI to drop the minus sign, brackets, and CR from amounts, so refund lines lose the marker that shows they are credits. The AI then records those refunds as positive charges, which the checks flag because the descriptions say \"Refund.\"",
+  "action": "Rolled back to v2. v3 is blocked.",
+  "bill_numbers": "Bills 19, 20 and 21"
+ }
+}

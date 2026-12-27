@@ -1,6 +1,7 @@
 """Copies chosen finished runs into web/examples so the site can show them without a model.
 
 python -m web.export dev-12-50p dev-03-5p dev-04-5p
+python -m web.export watcher
 """
 
 import json
@@ -40,6 +41,21 @@ def export(bill: str) -> None:
             (out / f"{n}.jpg").write_bytes(pix.tobytes("jpeg", jpg_quality=60))
 
 
+def export_watcher() -> None:
+    """The recorded watcher run in ops/, trimmed to what the site shows."""
+    ops = ROOT / "ops"
+    log = [json.loads(x) for x in (ops / "log.jsonl").read_text(encoding="utf-8").splitlines()]
+    incident = json.loads((ops / "incident-01.json").read_text(encoding="utf-8"))
+    numbers = [str(i) for i, r in enumerate(log, 1) if r["bill"] in incident["bills"]]
+    data = {
+        "bills": [{k: r[k] for k in ("version", "review", "reason")} for r in log],
+        "events": json.loads((ops / "live.json").read_text(encoding="utf-8"))["events"],
+        "incident": {k: incident[k] for k in ("what_changed", "since", "check", "likely_cause", "action")}
+        | {"bill_numbers": "Bills " + ", ".join(numbers[:-1]) + " and " + numbers[-1]},
+    }
+    (ROOT / "web" / "static" / "watcher.json").write_text(json.dumps(data, indent=1), encoding="utf-8", newline="\n")
+
+
 if __name__ == "__main__":
     for name in sys.argv[1:]:
-        export(name)
+        export_watcher() if name == "watcher" else export(name)
