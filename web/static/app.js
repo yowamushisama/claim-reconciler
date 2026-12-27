@@ -62,6 +62,13 @@ async function recheck() {
   }
 }
 
+// Highlight a row and the same line on the page image.
+function mark(i) {
+  [...$("rows").children].forEach((tr, n) => tr.classList.toggle("on", n === i));
+  $("mark").hidden = i === null;
+  if (i !== null) $("mark").style.top = `${(bill.first_row + bill.row_step * i - 0.0165) * 100}%`;
+}
+
 function showPage() {
   $("page").value = page;
   showMap();
@@ -99,13 +106,18 @@ function showPage() {
         if (edits.get(key)?.action === "delete") edits.delete(key);
         else edits.set(key, { page, row: i, action: "delete" });
         showPage();
+        mark(i);
+        $("rows").children[i].querySelector("button").focus({ preventScroll: true });
         recheck();
       };
       act.append(b);
     }
     tr.append(amount, act);
+    tr.onpointerenter = tr.onclick = () => mark(i);
+    tr.addEventListener("focusin", () => mark(i));
     return tr;
   }));
+  mark(null);
 }
 
 async function open(name) {

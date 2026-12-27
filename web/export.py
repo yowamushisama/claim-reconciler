@@ -9,6 +9,8 @@ from pathlib import Path
 
 import pymupdf
 
+from bills.generate import LAYOUTS
+
 ROOT = Path(__file__).parent.parent
 
 
@@ -23,6 +25,9 @@ def export(bill: str) -> None:
         "bill": bill,
         "page_count": answer["pages"],
         "noisy": answer["noisy"],
+        # Where rows sit on the page, taken from the bill generator (not from the model), as parts of page height.
+        "first_row": 104 / 792,
+        "row_step": LAYOUTS[answer["layout"]]["row"] / 792,
         "outcome": json.loads((run / "verdict.json").read_text(encoding="utf-8"))["outcome"],
         "calls": len(calls),
         "tokens": sum(c["input_tokens"] + c["output_tokens"] for c in calls),

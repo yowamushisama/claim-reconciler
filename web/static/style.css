@@ -58,6 +58,9 @@ h1 { font-size:1.25rem; font-weight:750; letter-spacing:-.01em; }
 main { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:36px; align-items:start; padding-block:32px 48px; }
 .sheet { position:relative; background:var(--sheet); box-shadow:0 1px 0 #b9c4da,0 14px 30px -18px #1a317080; }
 .sheet img { display:block; width:100%; height:auto; aspect-ratio:612/792; }
+#mark { position:absolute; left:4.5%; right:4%; height:2.5%; background:var(--marker); mix-blend-mode:multiply; pointer-events:none; }
+#rows tr.on td { background:#fff0a8; }
+@media (min-width:861px) { figure { position:sticky; top:78px; } .sheet { max-width:calc((100vh - 130px) * 612 / 792); } }
 figcaption,.hint { color:var(--soft); } figcaption { margin-top:12px; }
 h2 { font-size:1.3rem; font-weight:700; letter-spacing:-.01em; } .hint { margin:2px 0 14px; }
 

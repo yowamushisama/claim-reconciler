@@ -27,3 +27,6 @@ uv run uvicorn web.app:app
 
 It shows saved runs and lets you change an amount or delete a row to see the reconciler catch it. It takes no
 uploads and never calls a model.
+
+The highlight on the page image uses the known layout of the synthetic bill. It is not something the model
+returns.
