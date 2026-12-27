@@ -55,16 +55,16 @@ comparison is the same model (Claude Haiku 5.5) and the same instructions, with 
 | of these: 5 pages | 6 of 6 | 6 of 6 |
 | of these: 20 pages | 6 of 6 | 3 of 6 |
 | of these: 50 pages | 3 of 4 | 0 of 4 |
-| Bills with a wrong total sent to a person | **4 of 4** | 3 of 4 (1 did not finish) |
+| Bills with a wrong total sent to a person | 4 of 4 | 4 of 4 |
 | Good bills sent to a person because of a misread | **0** | 4 |
 | Accepted with a wrong line | 1 | 1 |
-| Bills it could not finish | **0** | 3 |
-| Tokens per 100 pages | 723,369 | 554,352 |
-| List price per 100 pages | $0.30 | $0.52 |
+| Bills it could not finish | **0** | 2 |
+| Tokens per 100 pages | 723,369 | 600,080 |
+| List price per 100 pages | $0.30 | $0.57 |
 
 - **The one miss:** on a 50-page bill, "Complete blood count" was read as "Complete blood count count". The amount was
   right, so the sums matched.
-- **The single prompt's three unfinished bills** were 50 pages long. Its replies did not cover the pages it was given,
+- **The single prompt's two unfinished bills** were 50 pages long. Its replies did not cover the pages it was given,
   even after a second try. The one bill it wrongly accepted had 94 lines placed on the wrong page.
 - **The single prompt costs more despite using fewer tokens** because prompts over 100,000 tokens are charged at a
   higher rate. The runs used a Claude subscription, so these are list prices, not money spent.

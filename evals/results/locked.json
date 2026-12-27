@@ -2,15 +2,15 @@
  "baseline": {
   "summary": {
    "rebuilt_exactly": "9 of 16",
-   "wrong_total_sent_to_review": "3 of 4",
+   "wrong_total_sent_to_review": "4 of 4",
    "accepted_with_a_wrong_row": "1 of 10",
    "good_bills_sent_to_review": "4 of 16",
-   "rows_found": "6358 of 10111",
-   "rows_wrongly_added": 101,
-   "did_not_finish": "3 of 20",
-   "tokens_per_100_pages": 554352,
-   "model_seconds_per_100_pages": 627,
-   "list_price_usd_per_100_pages": 0.517
+   "rows_found": "7509 of 10111",
+   "rows_wrongly_added": 102,
+   "did_not_finish": "2 of 20",
+   "tokens_per_100_pages": 600080,
+   "model_seconds_per_100_pages": 686,
+   "list_price_usd_per_100_pages": 0.571
   },
   "bills": [
    {
@@ -1102,179 +1102,36 @@
     "bill": "locked-20-50p",
     "pages": 50,
     "good": false,
-    "finished": false,
+    "finished": true,
     "accepted": false,
     "rows_total": 1152,
-    "rows_found": 0,
-    "rows_added": 0,
+    "rows_found": 1151,
+    "rows_added": 1,
     "rows_right": false,
     "exact": false,
     "wrong_accept": false,
-    "reason": "did not finish",
+    "reason": "Page 28: the total of \"Radiology\" is printed as $506,207.66 but the items add up to $506,207.65 (difference $0.01).",
     "missing": [
      [
-      1,
+      21,
       "charge",
-      "gait training, 15 min",
-      4,
-      13890,
-      55560
-     ],
-     [
+      "semi-private room, daily rate",
       1,
-      "charge",
-      "evaluation, moderate complexity",
-      2,
-      33925,
-      67850
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      2,
-      33925,
-      67850
-     ],
-     [
-      1,
-      "charge",
-      "therapeutic exercise, 15 min",
-      1,
-      14455,
-      14455
-     ],
-     [
-      1,
-      "charge",
-      "therapeutic exercise, 15 min",
-      4,
-      14330,
-      57320
-     ],
-     [
-      1,
-      "charge",
-      "gait training, 15 min",
-      1,
-      13890,
-      13890
-     ],
-     [
-      1,
-      "charge",
-      "therapeutic exercise, 15 min",
-      2,
-      14330,
-      28660
-     ],
-     [
-      1,
-      "charge",
-      "therapeutic exercise, 15 min",
-      1,
-      15600,
-      15600
-     ],
-     [
-      1,
-      "charge",
-      "gait training, 15 min",
-      2,
-      13890,
-      27780
-     ],
-     [
-      1,
-      "charge",
-      "gait training, 15 min",
-      2,
-      13890,
-      27780
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      4,
-      32650,
-      130600
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      4,
-      32650,
-      130600
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      12,
-      32650,
-      391800
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      12,
-      32650,
-      391800
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      1,
-      32650,
-      32650
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      1,
-      32650,
-      32650
-     ],
-     [
-      1,
-      "charge",
-      "gait training, 15 min",
-      1,
-      13895,
-      13895
-     ],
-     [
-      1,
-      "charge",
-      "gait training, 15 min",
-      12,
-      15165,
-      181980
-     ],
-     [
-      1,
-      "charge",
-      "therapeutic exercise, 15 min",
-      3,
-      14325,
-      42975
-     ],
-     [
-      1,
-      "charge",
-      "evaluation, moderate complexity",
-      1,
-      33925,
-      33925
+      148500,
+      148500
      ]
     ],
-    "extra": [],
-    "calls": 1
+    "extra": [
+     [
+      21,
+      "charge",
+      "semi-private, daily rate",
+      1,
+      148500,
+      148500
+     ]
+    ],
+    "calls": 2
    }
   ]
  },
