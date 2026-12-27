@@ -9,38 +9,36 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2323408e'/%3E%3Cpath d='M3 5h10v2H3zM3 9h10v2H3z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Claim Reconciler">
+<meta property="og:description" content="AI reads the hospital bill. Plain math checks it, to the cent.">
+<meta property="og:type" content="website">
 </head>
 <body>
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top">Claim Reconciler</a>
-    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="#watcher">Watcher</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
+    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="#results">Results</a><a href="#watcher">Watcher</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
   </div>
 </header>
 
-<section id="top" class="hero wrap">
-  <div>
-    <h1>AI reads the hospital bill. Plain math checks it.</h1>
-    <p class="lede">A hospital bill can run to 50 pages and more than a thousand lines. AI can turn it into a clean list, but if it skips one line, the list is wrong and nothing tells you.</p>
-    <p class="lede">Claim Reconciler adds up every line it read and compares the sum with the total printed on the bill. If they differ by even a cent, it reads the suspect pages again. If they still differ, it sends the bill to a person and says where to look.</p>
-    <p class="actions"><a class="primary" href="#demo">Try the demo</a><a href="#how">See how it works</a></p>
+<section id="top" class="hero">
+  <div class="wrap">
+    <div>
+      <h1>AI reads the hospital bill. Plain math checks it.</h1>
+      <p class="lede">A long bill can hold a thousand lines, and AI can skip one without telling you. Claim Reconciler adds up everything the AI read. If the sum is off by even a cent, it reads the page again, then asks a person.</p>
+      <p class="actions"><a class="primary" href="#demo">Try the demo</a><a href="#how">See how it works</a></p>
+      <p class="proof"><a href="#results">Tested once on 20 bills it had never seen: 10,110 of 10,111 lines correct, and all 4 wrong totals caught.</a></p>
+    </div>
+    <figure>
+      <div class="paper"><img src="api/examples/dev-12-50p/pages/1.jpg" width="612" height="792" alt="First page of a synthetic 50-page hospital bill"></div>
+      <div class="stamp">
+        <p>50 pages, 1,155 lines</p>
+        <dl><div><dt>Lines added up</dt><dd>$1,411,787.04</dd></div><div><dt>Printed total</dt><dd>$1,411,787.04</dd></div></dl>
+        <p class="ok">Matches to the cent</p>
+      </div>
+      <figcaption>A real run on a made-up bill.</figcaption>
+    </figure>
   </div>
-  <figure class="slip" aria-label="Example of a skipped line being caught">
-    <table>
-      <caption>One line the AI skipped</caption>
-      <tbody>
-        <tr><td>Semi-private room, daily rate</td><td class="num">1,485.00</td></tr>
-        <tr class="missed"><td>Semi-private room, daily rate <span>skipped</span></td><td class="num">1,485.00</td></tr>
-        <tr><td>Telemetry monitoring, per day</td><td class="num">420.00</td></tr>
-      </tbody>
-      <tfoot>
-        <tr><td>Total printed on the bill</td><td class="num">3,390.00</td></tr>
-        <tr><td>Lines the AI read</td><td class="num">1,905.00</td></tr>
-        <tr class="gap"><td>Difference, so read this page again</td><td class="num">1,485.00</td></tr>
-      </tfoot>
-    </table>
-    <figcaption>A shortened example. This happened in testing: two room charges looked the same and one was dropped.</figcaption>
-  </figure>
 </section>
 
 <section id="how" class="wrap">
@@ -151,6 +149,25 @@
   </div>
 </section>
 
+<section id="results" class="wrap">
+  <h2>Results</h2>
+  <p class="lede">20 new bills, 430 pages, run once after the code was frozen. The comparison is the same AI model given every page in a single prompt.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Measure</th><th class="num">Claim Reconciler</th><th class="num">Single prompt</th></tr></thead>
+    <tbody>
+      <tr class="lead"><td>Good bills rebuilt with every line right</td><td class="num">15 of 16</td><td class="num">9 of 16</td></tr>
+      <tr class="part"><td>5 pages</td><td class="num">6 of 6</td><td class="num">6 of 6</td></tr>
+      <tr class="part"><td>20 pages</td><td class="num">6 of 6</td><td class="num">3 of 6</td></tr>
+      <tr class="part"><td>50 pages</td><td class="num">3 of 4</td><td class="num">0 of 4</td></tr>
+      <tr><td>Bills with a wrong total sent to a person</td><td class="num">4 of 4</td><td class="num">3 of 4</td></tr>
+      <tr><td>Good bills sent to a person because of a misread</td><td class="num">0</td><td class="num">4</td></tr>
+      <tr><td>Accepted with a line wrong</td><td class="num">1</td><td class="num">1</td></tr>
+      <tr><td>Bills it could not finish</td><td class="num">0</td><td class="num">3</td></tr>
+    </tbody>
+  </table></div>
+  <p class="after"><strong>The one miss:</strong> on a 50-page bill, "Complete blood count" was read as "Complete blood count count". The amount was right, so the sums matched and the bill was accepted.</p>
+</section>
+
 <section id="watcher" class="wrap" hidden>
   <h2>When a change makes it worse</h2>
   <p class="lede">The instructions given to the AI will change over time, and a small edit can quietly break things. A watcher compares each new version with the one before it. If results drop, it reruns the failed bills on the old version to find out whether the new version or the bills are at fault.</p>
@@ -163,7 +180,7 @@
 <section id="limits" class="wrap">
   <h2>What it does not do</h2>
   <ul>
-    <li><strong>It cannot catch every mistake.</strong> Sums only check numbers. A shortened description, or two errors that cancel out, can still pass.</li>
+    <li><strong>It cannot catch every mistake.</strong> Sums only check numbers. A misread description, or two errors that cancel out, can still pass.</li>
     <li><strong>The watcher cannot see hidden mistakes.</strong> It judges by failed checks, rereads and tokens, because real bills come with no answer sheet.</li>
     <li><strong>It has not been tested on real bills.</strong> Every bill here was generated, because real ones contain private patient data.</li>
     <li><strong>It never corrects a bill.</strong> If the printed total is wrong, it reports the difference and leaves the decision to a person.</li>
