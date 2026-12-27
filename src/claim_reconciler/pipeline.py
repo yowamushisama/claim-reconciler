@@ -8,15 +8,17 @@ Run the same command again after an interruption: finished calls are not repeate
 import argparse
 import json
 import sys
+import traceback
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .claude_client import AllowanceUsedUp, FailedRead
-from .models import ReadPage, Verdict
+from .models import LeadReport, ReadPage, Verdict
 from .reader import page_images, read_lead, read_pages
 from .reconcile import reconcile
 
 CHUNK, WORKERS = 5, 3
+Result = tuple[Verdict, list[ReadPage], LeadReport | None]
 
 
 def with_retry(call, *args):
@@ -27,13 +29,14 @@ def with_retry(call, *args):
         return call(*args, 2)
 
 
-def run_baseline(pdf: Path, steps: Path) -> Verdict:
+def run_baseline(pdf: Path, steps: Path) -> Result:
     images = page_images(pdf)
     numbers = list(range(1, len(images) + 1))
-    return reconcile(with_retry(read_pages, images, numbers, steps, "baseline"))
+    pages = with_retry(read_pages, images, numbers, steps, "baseline")
+    return reconcile(pages), pages, None
 
 
-def run_pipeline(pdf: Path, steps: Path) -> Verdict:
+def run_pipeline(pdf: Path, steps: Path) -> Result:
     images = page_images(pdf)
     chunks = [list(range(i, min(i + CHUNK, len(images) + 1))) for i in range(1, len(images) + 1, CHUNK)]
     with ThreadPoolExecutor(WORKERS) as pool:
@@ -44,7 +47,7 @@ def run_pipeline(pdf: Path, steps: Path) -> Verdict:
 
         first = reconcile(list(pages.values()), lead)
         if first.outcome == "accept":
-            return first
+            return first, list(pages.values()), lead
         # Reread only the suspect pages. The reader is not told why.
         suspects = sorted({n for problem in first.problems for n in problem.pages if n in pages})
         groups = [suspects[i : i + CHUNK] for i in range(0, len(suspects), CHUNK)]
@@ -54,30 +57,41 @@ def run_pipeline(pdf: Path, steps: Path) -> Verdict:
                 pages.update({p.page: p for p in job.result()})
             except FailedRead:
                 pass  # keep the first reading; the checks below decide
-        return reconcile(list(pages.values()), lead)
+        return reconcile(list(pages.values()), lead), list(pages.values()), lead
+
+
+def run_bill(pdf: Path, baseline: bool, runs: Path) -> Verdict:
+    """Run one bill and save the verdict with the readings it was based on."""
+    out = runs / ("baseline" if baseline else "pipeline") / pdf.stem
+    out.mkdir(parents=True, exist_ok=True)
+    verdict, pages, lead = (run_baseline if baseline else run_pipeline)(pdf, out / "steps")
+    reading = {"pages": [p.model_dump(exclude_defaults=True) for p in pages], "lead": lead and lead.model_dump()}
+    (out / "reading.json").write_text(json.dumps(reading), encoding="utf-8")
+    (out / "verdict.json").write_text(verdict.model_dump_json(indent=1), encoding="utf-8")
+    return verdict
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Rebuild a hospital bill and check it to the cent.")
-    ap.add_argument("pdf", type=Path)
+    ap.add_argument("pdf", type=Path, nargs="+")
     ap.add_argument("--baseline", action="store_true")
     ap.add_argument("--runs", type=Path, default=Path("runs"))
     args = ap.parse_args()
-    out = args.runs / ("baseline" if args.baseline else "pipeline") / args.pdf.stem
-    try:
-        verdict = (run_baseline if args.baseline else run_pipeline)(args.pdf, out / "steps")
-    except AllowanceUsedUp as e:
-        print(e, file=sys.stderr)
-        return 3
-    except FailedRead as e:
-        print(f"DID NOT FINISH: {e}", file=sys.stderr)
-        return 2
-    (out / "verdict.json").write_text(verdict.model_dump_json(indent=1), encoding="utf-8")
-    calls = [json.loads(p.read_text(encoding="utf-8")) for p in (out / "steps").glob("*.json")]
-    print(f"{verdict.outcome.upper()}: {verdict.reason}")
-    print(f"{len(calls)} calls, {sum(c['input_tokens'] for c in calls):,} tokens in, "
-          f"{sum(c['output_tokens'] for c in calls):,} out")  # fmt: skip
-    return 0 if verdict.outcome == "accept" else 1
+    worst = 0
+    for pdf in args.pdf:
+        try:
+            verdict = run_bill(pdf, args.baseline, args.runs)
+            line, code = f"{verdict.outcome.upper()}: {verdict.reason}", 0 if verdict.outcome == "accept" else 1
+        except AllowanceUsedUp as e:
+            print(f"{pdf.stem}  STOPPED: {e}", file=sys.stderr, flush=True)
+            return 3
+        except FailedRead as e:
+            line, code = f"DID NOT FINISH: {e}", 2
+        except Exception:
+            line, code = f"DID NOT FINISH: {traceback.format_exc()}", 2
+        print(f"{pdf.stem}  {line}", flush=True)
+        worst = max(worst, code)
+    return worst
 
 
 if __name__ == "__main__":
