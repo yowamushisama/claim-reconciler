@@ -9,15 +9,13 @@ import time
 import urllib.error
 import urllib.request
 
-from pydantic import ValidationError
-
-from .models import ReadPage, ReadPages
-from .reader import READ, SYSTEM
+from .models import ReadPage, ReadRow
+from .reader import SYSTEM
 
 URL = "https://api.groq.com/openai/v1/chat/completions"
 MODEL = "qwen/qwen3.8-27b"
-# The free plan allows 8,000 tokens a minute. An image counts as 2,048 and the reply limit counts in full.
-MAX_REPLY = 4500
+# The free plan allows only 1,000 reply tokens a minute, so rows come back as short text lines instead of JSON.
+MAX_REPLY = 950
 MAX_WAIT = 65
 
 
@@ -29,17 +27,36 @@ class Unreadable(Exception):
     """No usable reading came back."""
 
 
-def strict(schema: dict) -> dict:
-    """Groq's strict mode wants every field listed as required and no extra ones."""
-    if isinstance(schema, list):
-        return [strict(s) for s in schema]
-    if not isinstance(schema, dict):
-        return schema
-    out = {k: strict(v) for k, v in schema.items() if k not in ("default", "title")}
-    if schema.get("type") == "object" and isinstance(schema.get("properties"), dict):
-        out["properties"] = {k: strict(v) for k, v in schema["properties"].items()}
-        out |= {"required": list(schema["properties"]), "additionalProperties": False}
-    return out
+PROMPT = """This image is one page of a bill. Copy every printed table row, top to bottom, one output line per row.
+Identical rows are separate charges: copy each of them. Skip the letterhead, page number and column headings.
+
+Each output line has exactly five fields separated by |
+kind|description|quantity|unit price|amount
+
+kind is one of:
+section = heading that starts a group of items
+charge = a billed item; refund = an item given back; discount; tax
+subtotal = printed total of one section
+carried = "carried forward" or "brought forward" running total
+summary_heading = heading of the account summary; summary = a section total repeated in that summary
+grand_total = the final amount due
+
+Leave a field empty if it is not printed. Copy amounts exactly as printed, keeping any minus sign, brackets or CR.
+Copy digits exactly, even if a sum looks wrong. Output only these lines. If the image is not a bill, output NONE."""
+
+
+def parse(text: str) -> list[ReadRow]:
+    """Every line must fit the format. A reply that is only partly usable is refused, not patched up."""
+    rows = []
+    for line in text.strip().splitlines():
+        if not line.strip() or line.startswith("```"):
+            continue
+        fields = [f.strip() for f in line.split("|")]
+        if len(fields) != 5:
+            raise ValueError("wrong number of fields")
+        t, d, q, u, a = fields
+        rows.append(ReadRow(t=t, d=d, q=int(q) if q else None, u=u or None, a=a or None))
+    return rows
 
 
 def _post(body: dict, key: str) -> dict:
@@ -74,12 +91,10 @@ def read_page(jpeg: bytes, key: str, again: bool = False) -> ReadPage:
             "messages": [
                 {"role": "system", "content": SYSTEM},
                 {"role": "user", "content": [
-                    {"type": "text", "text": READ.format(pages="1")},
+                    {"type": "text", "text": PROMPT},
                     {"type": "image_url", "image_url": {"url": image}},
                 ]},
             ],
-            "response_format": {"type": "json_schema", "json_schema": {
-                "name": "pages", "strict": True, "schema": strict(ReadPages.model_json_schema())}},
             "reasoning_effort": "none",
             "temperature": 0.6 if again else 0,  # a second reading at 0 would only repeat the first
             "max_completion_tokens": MAX_REPLY,
@@ -88,14 +103,14 @@ def read_page(jpeg: bytes, key: str, again: bool = False) -> ReadPage:
     )  # fmt: skip
     try:
         choice = reply["choices"][0]
-        if choice.get("finish_reason") == "length":
-            raise Unreadable("this page has more lines than the free model can return at once")
-        pages = ReadPages.model_validate_json(choice["message"]["content"]).pages
-    except (KeyError, IndexError, TypeError, ValidationError) as e:
+        text = choice["message"]["content"]
+    except (KeyError, IndexError, TypeError) as e:
         raise Unreadable("the reply did not have the right format") from e
-    if len(pages) != 1 or not pages[0].rows:
+    if choice.get("finish_reason") == "length":
+        raise Unreadable("this page has more lines than the free AI plan can return, so try a shorter page")
+    if not text or text.strip() == "NONE":
         raise Unreadable("no bill lines were found in this image")
-    pages[0].page = 1
-    for r in pages[0].rows:  # strict mode lists every field, so an absent value can come back as empty text
-        r.n, r.u, r.a = r.n or None, r.u or None, r.a or None
-    return pages[0]
+    try:
+        return ReadPage(page=1, rows=parse(text))
+    except ValueError as e:  # includes pydantic's ValidationError
+        raise Unreadable("the reply did not have the right format") from e

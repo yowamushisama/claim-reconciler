@@ -10,7 +10,7 @@ from fastapi.testclient import TestClient
 from PIL import Image
 
 from claim_reconciler import groq_client
-from claim_reconciler.models import ReadPage, ReadPages
+from claim_reconciler.models import ReadPage
 from claim_reconciler.reconcile import reconcile
 from web import local
 from web.app import app as public
@@ -106,9 +106,11 @@ JPEG = b"\xff\xd8\xff rest of the image"
 site = TestClient(public)
 
 
-def reply(rows, finish="stop"):
-    content = json.dumps({"pages": [{"page": 7, "rows": rows}]})
-    return {"choices": [{"finish_reason": finish, "message": {"content": content}}]}
+LINES = "charge|Lab|2|10.00|20.00\ngrand_total|Total|||20.00"
+
+
+def reply(text, finish="stop"):
+    return {"choices": [{"finish_reason": finish, "message": {"content": text}}]}
 
 
 @pytest.fixture
@@ -131,10 +133,9 @@ def test_public_upload_is_off_without_a_key(monkeypatch):
 
 
 def test_public_upload_reads_and_checks_one_page(groq):
-    blank = {"n": "", "q": None, "u": "", "x": None}
-    sent = groq(reply([ROWS[0] | {"n": "", "x": None}, ROWS[1] | blank]))
+    sent = groq(reply(LINES))
     r = site.post("/api/read", content=JPEG).json()
-    assert r["verdict"]["outcome"] == "accept" and r["page"]["page"] == 1
+    assert r["verdict"]["outcome"] == "accept" and r["page"]["rows"] == ROWS
     assert sent[0]["temperature"] == 0
     site.post("/api/read?again=true", content=JPEG)
     assert sent[1]["temperature"] > 0
@@ -143,19 +144,17 @@ def test_public_upload_reads_and_checks_one_page(groq):
     assert site.post("/api/check", json={"page": r["page"], "edits": [change]}).json()["outcome"] == "review"
 
 
-def test_every_field_is_required_in_the_strict_schema():
-    row = groq_client.strict(ReadPages.model_json_schema())["$defs"]["ReadRow"]
-    assert set(row["required"]) == set("tdnquax") and row["additionalProperties"] is False
-
-
-@pytest.mark.parametrize("result", [reply([]), reply(ROWS, "length"), {}, {"choices": [{"message": {"content": "hi"}}]}])
+@pytest.mark.parametrize("result", [
+    reply("NONE"), reply(""), reply(None), reply(LINES, "length"), {}, reply("Here is the bill"),
+    reply(LINES + "\ncharge|Lab|two|1.00|2.00"), reply(LINES + "\nfee|Lab|||2.00"), reply(LINES + "\ncharge|Lab|2"),
+])  # fmt: skip
 def test_a_useless_reply_is_an_error_not_a_result(groq, result):
     groq(result)
     assert site.post("/api/read", content=JPEG).status_code == 502
 
 
 def test_public_upload_refusals(groq, monkeypatch):
-    groq(reply(ROWS))
+    groq(reply(LINES))
     assert site.post("/api/read", content=png()).status_code == 422
     assert site.post("/api/read", content=JPEG, headers={"Origin": "https://evil.example"}).status_code == 403
     assert site.post("/api/read", content=JPEG + b"x" * 3_500_000).status_code == 413
