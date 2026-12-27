@@ -32,6 +32,21 @@ The rules that matter:
 - **Readers are never told that a check failed or what the sum should be,** so they have no answer to aim for.
 - **Nothing is adjusted to fit.** If the printed total is wrong, the difference is reported.
 
+## The watcher
+
+The reader instructions will change over time, and a small edit can quietly make results worse. Each version is a
+file in `versions/`. After every bill, the watcher compares the live version with the one before it:
+
+1. **Notice:** have reviews, rereads or tokens per page risen by more than luck would explain? It waits for at least
+   three bills on the new version.
+2. **Check:** run up to three of the affected bills again on the previous version. If most come out better, the
+   version is at fault. If not, the bills are.
+3. **Act:** roll back and block the bad version, or keep it live and ask a person to look at the bills.
+4. **Report:** what changed, since when, which bills, the likely cause and the action taken.
+
+Plain rules make the decision. The model only suggests the likely cause afterwards. The watcher has no answer files,
+so it cannot notice a mistake that still adds up.
+
 ## Results
 
 <!-- results -->
@@ -48,8 +63,10 @@ The final test on 20 unseen bills is running. Results will be published here, go
 
 | Folder | What is in it |
 |---|---|
-| `src/claim_reconciler/` | `reader.py` reads pages, `reconcile.py` does the checks, `pipeline.py` runs a bill, `claude_client.py` is the only file that calls the model |
-| `bills/` | The bill generator, 12 development bills and 20 locked test bills, each with its answer file |
+| `src/claim_reconciler/` | `reader.py` reads pages, `reconcile.py` does the checks, `pipeline.py` runs a bill, `watcher.py` rolls back a bad version, `claude_client.py` is the only file that calls the model |
+| `versions/` | Reader instructions, one file per version. `v2` is bad on purpose, to test the watcher |
+| `ops/` | The watcher's log and incident reports from the recorded run |
+| `bills/` | The bill generator, 12 development bills, 20 locked test bills and 18 bills for the watcher, each with its answer file |
 | `evals/` | Scores every line against the answers |
 | `web/` | The demo site and its saved examples |
 | `tests/` | Tests, including bills worked out by hand |
@@ -65,6 +82,7 @@ uv run pytest -n 4                                      # no AI calls
 uv run uvicorn web.app:app                              # the demo site, no AI calls
 uv run claim-reconciler bills/dev/dev-01-5p.pdf         # read and check one bill
 uv run claim-reconciler bills/dev/dev-01-5p.pdf --baseline   # the same bill with one single prompt
+uv run python -m claim_reconciler.watcher status        # which version is live
 uv run python -m evals.report dev                       # score finished runs
 ```
 

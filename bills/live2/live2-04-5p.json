@@ -1,0 +1,2156 @@
+{
+ "bill": "live2-04-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 18730908,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Refund: Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": -42000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": -148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": -148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 29,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": -148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Refund: Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": -42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "discount",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -216267
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28645,
+   "amount_cents": 114580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 20775,
+   "amount_cents": 62325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28645,
+   "amount_cents": 85935
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28645,
+   "amount_cents": 343740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217505,
+   "amount_cents": 870020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 29915,
+   "amount_cents": 29915
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217630,
+   "amount_cents": 2611560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217630,
+   "amount_cents": 2611560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19505,
+   "amount_cents": 234060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19505,
+   "amount_cents": 234060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 29915,
+   "amount_cents": 89745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": 78520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -374618
+  },
+  {
+   "type": "tax",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 374618
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": -42000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": -148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": -148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1564685
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1564685
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": -148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": -42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 3986350
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 3986350
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -216267
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Room and Board",
+    "q": null,
+    "u": null,
+    "a": 4109083
+   },
+   {
+    "kind": "section",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28645,
+    "a": 114580
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 20775,
+    "a": 62325
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28645,
+    "a": 85935
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28645,
+    "a": 343740
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217505,
+    "a": 870020
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 6526200
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 6526200
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 29915,
+    "a": 29915
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217630,
+    "a": 2611560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217630,
+    "a": 2611560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19505,
+    "a": 234060
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19505,
+    "a": 234060
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 29915,
+    "a": 89745
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": 78520
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 14621825
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": 4109083
+   },
+   {
+    "kind": "summary",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 14621825
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -374618
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 374618
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 18730908
+   }
+  ]
+ ]
+}

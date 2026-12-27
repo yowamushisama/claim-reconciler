@@ -264,6 +264,7 @@ LOCKED = [
 
 # A stream of incoming bills for the watcher demonstration.
 LIVE = [(5, "AB"[i % 2], i in (3, 12), i in (5, 14)) for i in range(18)]
+LIVE2 = [(5, "AB"[i % 2], False, False) for i in range(6)]  # arrives after LIVE, for the release of v3
 
 
 def make_set(name: str, spec: list, seed: int) -> None:
@@ -285,12 +286,14 @@ def make_set(name: str, spec: list, seed: int) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("set", choices=["dev", "locked", "live"])
+    ap.add_argument("set", choices=["dev", "locked", "live", "live2"])
     chosen = ap.parse_args().set
     if chosen == "dev":
         make_set("dev", DEV, 1000)
     elif chosen == "live":
         make_set("live", LIVE, 50000)
+    elif chosen == "live2":
+        make_set("live2", LIVE2, 60000)
     elif (HERE / "locked").exists():
         raise SystemExit("The locked set already exists and must not change.")
     else:

@@ -1,0 +1,13 @@
+{
+ "active": "v2",
+ "previous": "v1",
+ "blocked": [],
+ "judge_after": 0,
+ "events": [
+  {
+   "kind": "release",
+   "version": "v2",
+   "after_bills": 8
+  }
+ ]
+}

@@ -1,0 +1,2188 @@
+{
+ "bill": "live2-06-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 5033537,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31205,
+   "amount_cents": 124820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8970,
+   "amount_cents": 8970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8845,
+   "amount_cents": 35380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 13750,
+   "amount_cents": 41250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8970,
+   "amount_cents": 26910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8970,
+   "amount_cents": 26910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 29,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 30,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31205,
+   "amount_cents": 124820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Refund: Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": -31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 10115,
+   "amount_cents": 30345
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 10115,
+   "amount_cents": 30345
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8970,
+   "amount_cents": 35880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8970,
+   "amount_cents": 26910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8970,
+   "amount_cents": 107640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 29,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 13750,
+   "amount_cents": 55000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8970,
+   "amount_cents": 107640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8970,
+   "amount_cents": 107640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 20000,
+   "amount_cents": 20000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 20000,
+   "amount_cents": 20000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 1,
+   "unit_cents": 6240,
+   "amount_cents": 6240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 11125,
+   "amount_cents": 22250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 22755,
+   "amount_cents": 22755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 20000,
+   "amount_cents": 40000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 5595,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 12,
+   "unit_cents": 5595,
+   "amount_cents": 67140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 6245,
+   "amount_cents": 74940
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 3,
+   "unit_cents": 5595,
+   "amount_cents": 16785
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 6870,
+   "amount_cents": 27480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5725,
+   "amount_cents": 5725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21485,
+   "amount_cents": 21485
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 2,
+   "unit_cents": 7515,
+   "amount_cents": 15030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21480,
+   "amount_cents": 257760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9850,
+   "amount_cents": 19700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 9850,
+   "amount_cents": 9850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 3,
+   "unit_cents": 6245,
+   "amount_cents": 18735
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 1,
+   "unit_cents": 11125,
+   "amount_cents": 11125
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Laboratory",
+   "description": "Refund: Blood culture, aerobic",
+   "qty": 12,
+   "unit_cents": 21480,
+   "amount_cents": -257760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 5595,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 4,
+   "unit_cents": 20000,
+   "amount_cents": 80000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 4,
+   "unit_cents": 20000,
+   "amount_cents": 80000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 12,
+   "unit_cents": 5595,
+   "amount_cents": 67140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 12,
+   "unit_cents": 5595,
+   "amount_cents": 67140
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Laboratory",
+   "description": "Refund: Complete blood count",
+   "qty": 12,
+   "unit_cents": 9850,
+   "amount_cents": -118200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 3,
+   "unit_cents": 5600,
+   "amount_cents": 16800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5595,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 7515,
+   "amount_cents": 90180
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 2,
+   "unit_cents": 18725,
+   "amount_cents": 37450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 4,
+   "unit_cents": 5725,
+   "amount_cents": 22900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21610,
+   "amount_cents": 21610
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 1,
+   "unit_cents": 5600,
+   "amount_cents": 5600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 1,
+   "unit_cents": 18725,
+   "amount_cents": 18725
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Laboratory",
+   "description": "Prothrombin time",
+   "qty": 12,
+   "unit_cents": 6240,
+   "amount_cents": 74880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Laboratory",
+   "description": "Urinalysis",
+   "qty": 12,
+   "unit_cents": 5600,
+   "amount_cents": 67200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 2,
+   "unit_cents": 9850,
+   "amount_cents": 19700
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Laboratory",
+   "description": "Refund: Complete blood count",
+   "qty": 1,
+   "unit_cents": 11125,
+   "amount_cents": -11125
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 2,
+   "unit_cents": 21610,
+   "amount_cents": 43220
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Laboratory",
+   "description": "Complete blood count",
+   "qty": 12,
+   "unit_cents": 9850,
+   "amount_cents": 118200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Laboratory",
+   "description": "Comprehensive metabolic panel",
+   "qty": 4,
+   "unit_cents": 20000,
+   "amount_cents": 80000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Laboratory",
+   "description": "Blood culture, aerobic",
+   "qty": 1,
+   "unit_cents": 21480,
+   "amount_cents": 21480
+  },
+  {
+   "type": "discount",
+   "pages": [
+    4
+   ],
+   "pos": 29,
+   "section": "Laboratory",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -69655
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -264923
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31205,
+    "a": 124820
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8970,
+    "a": 8970
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8845,
+    "a": 35380
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 13750,
+    "a": 41250
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8970,
+    "a": 26910
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8970,
+    "a": 26910
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31205,
+    "a": 124820
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": -31330
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 10115,
+    "a": 30345
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 10115,
+    "a": 30345
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8970,
+    "a": 35880
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8970,
+    "a": 26910
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8970,
+    "a": 107640
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 13750,
+    "a": 55000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 3759725
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 3759725
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8970,
+    "a": 107640
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8970,
+    "a": 107640
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 3975005
+   },
+   {
+    "kind": "section",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 20000,
+    "a": 20000
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 20000,
+    "a": 20000
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 1,
+    "u": 6240,
+    "a": 6240
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 11125,
+    "a": 22250
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 22755,
+    "a": 22755
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 20000,
+    "a": 40000
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 5595,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 12,
+    "u": 5595,
+    "a": 67140
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 6245,
+    "a": 74940
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 3,
+    "u": 5595,
+    "a": 16785
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 6870,
+    "a": 27480
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5725,
+    "a": 5725
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21485,
+    "a": 21485
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 2,
+    "u": 7515,
+    "a": 15030
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 12,
+    "u": 21480,
+    "a": 257760
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9850,
+    "a": 19700
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 9850,
+    "a": 9850
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 3,
+    "u": 6245,
+    "a": 18735
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 1,
+    "u": 11125,
+    "a": 11125
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 758310
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Laboratory (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 758310
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Blood culture, aerobic",
+    "q": 12,
+    "u": 21480,
+    "a": -257760
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 5595,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 4,
+    "u": 20000,
+    "a": 80000
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 4,
+    "u": 20000,
+    "a": 80000
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 12,
+    "u": 5595,
+    "a": 67140
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 12,
+    "u": 5595,
+    "a": 67140
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Complete blood count",
+    "q": 12,
+    "u": 9850,
+    "a": -118200
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 3,
+    "u": 5600,
+    "a": 16800
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5595,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 7515,
+    "a": 90180
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 2,
+    "u": 18725,
+    "a": 37450
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 4,
+    "u": 5725,
+    "a": 22900
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21610,
+    "a": 21610
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 1,
+    "u": 5600,
+    "a": 5600
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 1,
+    "u": 18725,
+    "a": 18725
+   },
+   {
+    "kind": "charge",
+    "d": "Prothrombin time",
+    "q": 12,
+    "u": 6240,
+    "a": 74880
+   },
+   {
+    "kind": "charge",
+    "d": "Urinalysis",
+    "q": 12,
+    "u": 5600,
+    "a": 67200
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 2,
+    "u": 9850,
+    "a": 19700
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Complete blood count",
+    "q": 1,
+    "u": 11125,
+    "a": -11125
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 2,
+    "u": 21610,
+    "a": 43220
+   },
+   {
+    "kind": "charge",
+    "d": "Complete blood count",
+    "q": 12,
+    "u": 9850,
+    "a": 118200
+   },
+   {
+    "kind": "charge",
+    "d": "Comprehensive metabolic panel",
+    "q": 4,
+    "u": 20000,
+    "a": 80000
+   },
+   {
+    "kind": "charge",
+    "d": "Blood culture, aerobic",
+    "q": 1,
+    "u": 21480,
+    "a": 21480
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -69655
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Laboratory",
+    "q": null,
+    "u": null,
+    "a": 1323455
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 3975005
+   },
+   {
+    "kind": "summary",
+    "d": "Laboratory",
+    "q": null,
+    "u": null,
+    "a": 1323455
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -264923
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 5033537
+   }
+  ]
+ ]
+}
