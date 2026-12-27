@@ -36,7 +36,7 @@ def _join_splits(pages: list[ReadPage]) -> tuple[list[tuple[list[int], int, Read
                     continue
                 on, first_pos, top = flat[pending]
                 clash = any(getattr(top, k) is not None and getattr(r, k) is not None for k in "qua")
-                if clash or top.t != r.t:
+                if clash or top.t != r.t or not top.d or not r.d:
                     unclear([*on, page.page])
                 merged = ReadRow(
                     t=top.t, d=f"{top.d} {r.d}".strip(), n=top.n or r.n,
@@ -75,6 +75,8 @@ def build_rows(pages: list[ReadPage]) -> tuple[list[Row], list[Problem]]:
                 problems.append(_bad(row, f"amount {text!r} cannot be read"))
         if row.amount_cents is None and r.a is None and r.t not in ("section", "summary_heading"):
             problems.append(_bad(row, "has no amount"))
+        if r.t in ("charge", "refund") and (r.q is None) != (r.u is None):
+            problems.append(_bad(row, "is missing its " + ("quantity" if r.q is None else "unit price")))
         rows.append(row)
     return rows, problems
 
@@ -98,7 +100,8 @@ def reconcile(pages: list[ReadPage], lead: LeadReport | None = None) -> Verdict:
     section_pages: dict[str, set[int]] = {}
     names: dict[str, str] = {}
     subtotals: dict[str, int] = {}
-    good_since: dict[str, int] = {}  # page of the last running total that matched
+    checked_to: dict[str, int] = {}  # page of the last running total whose gap was already known
+    gap: dict[str, int] = {}  # printed minus computed at that point; the same gap again is the same mistake
     bill_level = 0
     grand: list[Row] = []
 
@@ -131,18 +134,18 @@ def reconcile(pages: list[ReadPage], lead: LeadReport | None = None) -> Verdict:
                 sums[s] = sums.get(s, 0) + amount
         elif r.type in ("carried", "subtotal"):
             total = sums.get(s, 0) if s is not None else 0
-            # A matching running total clears earlier pages, so only later ones need a reread.
-            suspects = [p for p in section_pages.get(s, set()) | set(r.pages) if p >= good_since.get(s, 0)]
+            # A new gap must have appeared after the last running total, so only those pages need a reread.
+            suspects = [p for p in section_pages.get(s, set()) | set(r.pages) if p >= checked_to.get(s, 0)]
             if r.type == "subtotal" and s is not None:
                 subtotals[s] = amount
-            if total == amount:
-                good_since[s] = r.pages[0]
-            else:
+            new_gap = amount - total
+            if new_gap not in (0, gap.get(s, 0)):
                 what = f'the total of "{names.get(s, "an unnamed section")}"'
                 if r.type == "carried":
                     what = "the running total"
                 kind = "carried" if r.type == "carried" else "section_total"
                 problems.append(_off(kind, sorted(suspects), what, amount, total))
+            gap[s], checked_to[s] = new_gap, r.pages[0]
         elif r.type == "summary":
             key = section_key(r.description)
             if key not in sums:
@@ -150,7 +153,7 @@ def reconcile(pages: list[ReadPage], lead: LeadReport | None = None) -> Verdict:
                     kind="summary", pages=r.pages,
                     reason=f'Page {r.pages[0]}: the summary lists "{r.description}" but no such section was found.',
                 ))  # fmt: skip
-            elif sums[key] != amount:
+            elif amount - sums[key] not in (0, gap.get(key, 0)):
                 problems.append(_off("summary", r.pages, f'"{r.description}" in the summary', amount, sums[key]))
         elif r.type == "grand_total":
             grand.append(r)

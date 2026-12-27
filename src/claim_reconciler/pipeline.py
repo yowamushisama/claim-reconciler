@@ -18,6 +18,7 @@ from .reader import page_images, read_lead, read_pages
 from .reconcile import reconcile
 
 CHUNK, WORKERS = 5, 3
+REREAD_DPI = 200
 Result = tuple[Verdict, list[ReadPage], LeadReport | None]
 
 
@@ -36,6 +37,20 @@ def run_baseline(pdf: Path, steps: Path) -> Result:
     return reconcile(pages), pages, None
 
 
+def reread_groups(suspects: set[int], pages: dict[int, ReadPage]) -> list[list[int]]:
+    """One page per call, except that pages sharing a split row stay together so both halves are seen."""
+    linked = {n for n, p in pages.items() if n + 1 in pages and (
+        any(r.x == "bottom" for r in p.rows) or any(r.x == "top" for r in pages[n + 1].rows))}  # fmt: skip
+    wanted = suspects | {n + 1 for n in suspects & linked} | {n for n in linked if n + 1 in suspects}
+    groups: list[list[int]] = []
+    for n in sorted(wanted):
+        if groups and groups[-1][-1] == n - 1 and n - 1 in linked and len(groups[-1]) < CHUNK:
+            groups[-1].append(n)
+        else:
+            groups.append([n])
+    return groups
+
+
 def run_pipeline(pdf: Path, steps: Path) -> Result:
     images = page_images(pdf)
     chunks = [list(range(i, min(i + CHUNK, len(images) + 1))) for i in range(1, len(images) + 1, CHUNK)]
@@ -48,10 +63,11 @@ def run_pipeline(pdf: Path, steps: Path) -> Result:
         first = reconcile(list(pages.values()), lead)
         if first.outcome == "accept":
             return first, list(pages.values()), lead
-        # Reread only the suspect pages. The reader is not told why.
-        suspects = sorted({n for problem in first.problems for n in problem.pages if n in pages})
-        groups = [suspects[i : i + CHUNK] for i in range(0, len(suspects), CHUNK)]
-        rereads = [pool.submit(read_pages, images, g, steps, f"reread-{g[0]:03d}", 3) for g in groups]
+        # Reread only the suspect pages, larger and on their own. The reader is not told why.
+        suspects = {n for problem in first.problems for n in problem.pages if n in pages}
+        sharp = page_images(pdf, REREAD_DPI)
+        groups = reread_groups(suspects, pages)
+        rereads = [pool.submit(read_pages, sharp, g, steps, f"reread-{g[0]:03d}", 3) for g in groups]
         for job in rereads:
             try:
                 pages.update({p.page: p for p in job.result()})

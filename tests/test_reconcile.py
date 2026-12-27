@@ -3,6 +3,7 @@
 import pytest
 
 from claim_reconciler.models import LeadReport, ReadPage, ReadRow, parse_cents
+from claim_reconciler.pipeline import reread_groups
 from claim_reconciler.reconcile import reconcile
 
 
@@ -134,6 +135,28 @@ def test_split_row_is_joined_once_and_keeps_both_pages():
     joined = [r for r in v.rows if r.pages == [1, 2]]
     assert len(joined) == 1 and joined[0].description == "Metabolic panel, comprehensive"
     assert joined[0].amount_cents == 6000
+
+
+def test_one_mistake_is_reported_once_not_at_every_later_total():
+    pages = bill()
+    pages[0].rows[1].u = pages[0].rows[1].a = "1,000.00"
+    v = reconcile(pages)
+    assert kinds(v) == ["carried", "grand_total"] and v.problems[0].pages == [1]
+
+
+def test_split_row_that_lost_its_quantity_or_description():
+    lost_qty = c("comprehensive", 2, "30.00", "60.00", x="top") | {"q": None}
+    v = reconcile(split_bill(lost_qty))
+    assert kinds(v) == ["unreadable"] and "missing its quantity" in v.reason
+    v = reconcile(split_bill(c("", 2, "30.00", "60.00", x="top")))
+    assert kinds(v) == ["split"] and v.problems[0].pages == [1, 2]
+
+
+def test_rereads_are_single_pages_unless_a_row_is_split_between_them():
+    pages = {p.page: p for p in split_bill(c("comprehensive", 2, "30.00", "60.00", x="top"))}
+    pages[3] = page(3, line("section", "Lab (continued)"))
+    assert reread_groups({2, 3}, pages) == [[1, 2], [3]]
+    assert reread_groups({3}, pages) == [[3]]
 
 
 def test_unclear_split_goes_to_review():
