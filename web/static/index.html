@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Reconciler</title>
+<meta name="description" content="Rebuilds long hospital bills line by line and accepts them only when they balance to the cent.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Claim Reconciler</h1>
+    <p>Rebuilds a hospital bill line by line and accepts it only if it adds up to the cent.</p>
+  </div>
+  <a href="https://github.com/yowamushisama/claim-reconciler">Code on GitHub</a>
+</header>
+<p class="notice">All bills are synthetic. This page shows saved runs. The checks run live and use no AI.</p>
+
+<nav id="bills" aria-label="Example bills"></nav>
+
+<section id="verdict" aria-live="polite">
+  <p id="outcome"></p>
+  <p id="reason"></p>
+  <dl>
+    <div><dt>Items</dt><dd id="items"></dd></div>
+    <div><dt>Items add up to</dt><dd id="computed"></dd></div>
+    <div><dt>Printed total</dt><dd id="printed"></dd></div>
+    <div><dt>Difference</dt><dd id="difference"></dd></div>
+  </dl>
+  <ul id="problems"></ul>
+</section>
+
+<div class="bar">
+  <button id="prev" type="button">Previous</button>
+  <label>Page <select id="page"></select></label>
+  <button id="next" type="button">Next</button>
+  <button id="undo" type="button" hidden>Undo my changes</button>
+</div>
+
+<main>
+  <figure><img id="image" alt=""><figcaption id="caption"></figcaption></figure>
+  <div>
+    <h2>Rows read from this page</h2>
+    <p class="hint">Try to break it: change an amount or delete a row, and watch the verdict above.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit</th><th class="num">Amount</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

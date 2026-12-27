@@ -1,0 +1,119 @@
+const $ = (id) => document.getElementById(id);
+const ITEMS = ["charge", "refund", "discount", "tax"];
+let bill, page = 1, edits = new Map(), turn = 0;
+
+const get = async (url, options) => {
+  const r = await fetch(url, options);
+  if (!r.ok) throw new Error(`Request failed (${r.status})`);
+  return r.json();
+};
+
+function el(tag, text = "", cls = "") {
+  const e = document.createElement(tag);
+  e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+}
+
+function showVerdict(v) {
+  const ok = v.outcome === "accept";
+  $("verdict").className = v.outcome;
+  $("outcome").textContent = ok ? "Accepted" : "Sent to a person for review";
+  $("reason").textContent = v.reason;
+  $("items").textContent = v.items.toLocaleString("en-US");
+  $("computed").textContent = v.computed;
+  $("printed").textContent = v.printed ?? "Not found";
+  $("difference").textContent = v.difference ?? "Unknown";
+  $("problems").replaceChildren(...v.problems.slice(1, 4).map((p) => el("li", p.reason)));
+}
+
+async function recheck() {
+  const mine = ++turn;
+  $("undo").hidden = edits.size === 0;
+  try {
+    const v = await get(`api/examples/${bill.bill}/check`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ edits: [...edits.values()] }),
+    });
+    if (mine === turn) showVerdict(v);
+  } catch (e) {
+    if (mine === turn) $("reason").textContent = `Could not check this change. ${e.message}. Undo your changes and try again.`;
+  }
+}
+
+function showPage() {
+  $("page").value = page;
+  $("prev").disabled = page === 1;
+  $("next").disabled = page === bill.page_count;
+  $("image").src = `api/examples/${bill.bill}/pages/${page}.jpg`;
+  $("image").alt = `Page ${page} of the bill`;
+  $("caption").textContent = `Page ${page} of ${bill.page_count}` +
+    (bill.reread.includes(page) ? ". A check failed here, so this page was read twice." : "");
+  const rows = bill.pages.find((p) => p.page === page).rows;
+  $("rows").replaceChildren(...rows.map((r, i) => {
+    const key = `${page}:${i}`, edit = edits.get(key), tr = el("tr");
+    tr.className = [ITEMS.includes(r.t) ? "" : "total", edit ? (edit.action === "delete" ? "gone" : "changed") : ""].join(" ").trim();
+    tr.append(el("td", r.d ?? ""), el("td", r.q ?? "", "num"), el("td", r.u ?? "", "num"));
+    const amount = el("td", "", "num"), act = el("td");
+    if (r.a != null) {
+      const input = el("input");
+      input.value = edit?.action === "amount" ? edit.value : r.a;
+      input.maxLength = 20;
+      input.disabled = edit?.action === "delete";
+      input.setAttribute("aria-label", `Amount for ${r.d}`);
+      input.onchange = () => {
+        if (input.value === r.a) edits.delete(key);
+        else edits.set(key, { page, row: i, action: "amount", value: input.value });
+        tr.classList.toggle("changed", edits.has(key));
+        recheck();
+      };
+      amount.append(input);
+    }
+    if (ITEMS.includes(r.t)) {
+      const b = el("button", edit?.action === "delete" ? "Restore" : "Delete");
+      b.type = "button";
+      b.setAttribute("aria-label", `${b.textContent} ${r.d}`);
+      b.onclick = () => {
+        if (edits.get(key)?.action === "delete") edits.delete(key);
+        else edits.set(key, { page, row: i, action: "delete" });
+        showPage();
+        recheck();
+      };
+      act.append(b);
+    }
+    tr.append(amount, act);
+    return tr;
+  }));
+}
+
+async function open(name) {
+  bill = await get(`api/examples/${name}`);
+  edits = new Map(); page = 1; turn++;
+  for (const b of $("bills").children) b.setAttribute("aria-pressed", b.dataset.bill === name);
+  $("page").replaceChildren(...Array.from({ length: bill.page_count }, (_, i) => new Option(i + 1, i + 1)));
+  $("undo").hidden = true;
+  showVerdict(bill.verdict);
+  showPage();
+}
+
+const go = (n) => { page = n; showPage(); };
+$("prev").onclick = () => go(page - 1);
+$("next").onclick = () => go(page + 1);
+$("page").onchange = (e) => go(Number(e.target.value));
+$("undo").onclick = () => { edits.clear(); showPage(); recheck(); };
+
+(async () => {
+  try {
+    const list = (await get("api/examples")).sort((a, b) => b.page_count - a.page_count);
+    $("bills").append(...list.map((e) => {
+      const what = e.outcome === "review" ? "wrong printed total" : e.noisy ? "noisy scan" : "balances";
+      const b = el("button", `${e.page_count} pages, ${what}`);
+      b.type = "button"; b.dataset.bill = e.bill;
+      b.onclick = () => open(e.bill);
+      return b;
+    }));
+    await open(list[0].bill);
+  } catch (e) {
+    $("reason").textContent = `The examples could not be loaded. ${e.message}. Reload the page to try again.`;
+  }
+})();

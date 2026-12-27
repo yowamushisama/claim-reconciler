@@ -18,3 +18,12 @@ uv run claim-reconciler bills/dev/dev-01-5p.pdf         # the pipeline
 uv run claim-reconciler bills/dev/dev-01-5p.pdf --baseline
 uv run python -m evals.report dev                       # score finished runs
 ```
+
+## Demo site
+
+```
+uv run uvicorn web.app:app
+```
+
+It shows saved runs and lets you change an amount or delete a row to see the reconciler catch it. It takes no
+uploads and never calls a model.

@@ -3,17 +3,31 @@ name = "claim-reconciler"
 version = "0.1.0"
 description = "Rebuilds long hospital bills line by line and accepts them only when they balance to the cent."
 requires-python = ">=3.12"
-dependencies = ["pydantic>=2", "pymupdf", "pillow", "numpy"]
+dependencies = [
+    "pydantic>=2",
+    "fastapi>=0.169.0",
+]
 
 [project.scripts]
 claim-reconciler = "claim_reconciler.pipeline:main"
 
 [dependency-groups]
+# Needed to read or make PDFs. The demo site runs without them.
+pdf = [
+    "pymupdf",
+    "pillow",
+    "numpy",
+]
 dev = [
+    "httpx>=0.29.0",
     "pytest",
     "pytest-xdist>=3.9.0",
     "ruff",
+    "uvicorn>=0.58.0",
 ]
+
+[tool.uv]
+default-groups = ["dev", "pdf"]
 
 [build-system]
 requires = ["hatchling"]
