@@ -41,6 +41,7 @@ carried = "carried forward" or "brought forward" running total
 summary_heading = heading of the account summary; summary = a section total repeated in that summary
 grand_total = the final amount due
 
+description is the item or heading text only. Leave out dates, codes and line numbers, even if they have a column.
 Leave a field empty if it is not printed. Copy amounts exactly as printed, keeping any minus sign, brackets or CR.
 Copy digits exactly, even if a sum looks wrong. Output only these lines. If the image is not a bill, output NONE."""
 
