@@ -1,0 +1,10 @@
+flowchart LR
+    F[A check fails] --> S[List the suspect pages]
+    S --> G{Is a line split between<br>two of these pages?}
+    G -->|no| ONE[One page per call]
+    G -->|yes| TWO[Keep those pages together]
+    ONE --> BIG[Send at higher resolution]
+    TWO --> BIG
+    BIG --> R[Run every check again]
+    R -->|matches| A[Accept]
+    R -->|still off| P[Send to a person]

@@ -1,0 +1,12 @@
+flowchart TB
+    B[A bill is finished] --> L[Write to the log:<br>reviewed? reread? tokens per page?]
+    L --> E{At least 3 bills on the new<br>version and 5 on the old one?}
+    E -->|no| W[Wait for more]
+    E -->|yes| J{Worse than luck<br>would explain?}
+    J -->|no| W
+    J -->|yes| T[Run up to 3 of those bills<br>on the previous version]
+    T --> Q{Do most come<br>out better?}
+    Q -->|yes, the version is at fault| RB[Roll back and block it]
+    Q -->|no, the bills are at fault| K[Keep it live,<br>ask a person to look]
+    RB --> I[Write an incident report]
+    K --> I

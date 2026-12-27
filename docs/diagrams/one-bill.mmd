@@ -1,0 +1,21 @@
+sequenceDiagram
+    participant P as pipeline.py
+    participant A as AI readers
+    participant C as reconcile.py
+    P->>P: Turn 20 pages into images
+    par At the same time, up to three calls at once
+        P->>A: Lead: all 20 pages, sections and totals only
+        P->>A: Reader: pages 1 to 5
+        P->>A: Reader: pages 6 to 10
+        P->>A: Reader: pages 11 to 15
+        P->>A: Reader: pages 16 to 20
+    end
+    A-->>P: Lines, each with its page
+    P->>C: Do these add up?
+    C-->>P: No. Page 4 is off by $1,485.00
+    P->>A: Read page 4 again, on its own and enlarged
+    Note over P,A: The AI is not told what was wrong
+    A-->>P: The skipped line is there this time
+    P->>C: Do these add up now?
+    C-->>P: Yes, to the cent
+    P->>P: Accept, and save the result

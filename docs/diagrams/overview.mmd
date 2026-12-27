@@ -1,0 +1,10 @@
+flowchart LR
+    A[Bill PDF] --> L[Lead<br>finds sections and totals]
+    A --> R[Readers<br>copy every line, 5 pages each]
+    L --> C{Checks<br>plain code, no AI}
+    R --> C
+    C -->|everything matches| OK[Accept]
+    C -->|something differs| RR[Read the suspect<br>pages again, once]
+    RR --> C2{Check again}
+    C2 -->|matches| OK
+    C2 -->|still differs| H[Send to a person<br>with page and amount]

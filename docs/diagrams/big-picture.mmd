@@ -1,0 +1,18 @@
+flowchart TB
+    PDF[Bill PDF] --> IMG[Page images]
+    subgraph AI [Done by AI]
+        LEAD[Lead<br>finds sections and the final total]
+        READ[Readers<br>copy every line]
+    end
+    IMG --> LEAD
+    IMG --> READ
+    subgraph CODE [Done by plain code]
+        JOIN[Join lines split<br>across two pages] --> CHECK[Check every sum<br>in whole cents]
+        CHECK --> DECIDE{Any problem?}
+    end
+    READ --> JOIN
+    LEAD --> CHECK
+    DECIDE -->|no| ACCEPT[Accept]
+    DECIDE -->|yes, first time| AGAIN[Read the suspect<br>pages again]
+    AGAIN --> JOIN
+    DECIDE -->|yes, second time| PERSON[Send to a person]

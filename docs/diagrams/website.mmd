@@ -1,0 +1,9 @@
+flowchart TB
+    V[Visitor] --> S[Public site on Vercel<br>web/app.py]
+    S --> E[Three saved bills<br>checked live, no AI]
+    S --> U[Upload one page]
+    U --> Q[Qwen 3.8 on Groq reads it]
+    Q --> C[reconcile.py checks it]
+    O[You, on your computer] --> LOC[Local site<br>web/local.py]
+    LOC --> FULL[Upload up to 10 pages]
+    FULL --> CL[The full pipeline with Claude]

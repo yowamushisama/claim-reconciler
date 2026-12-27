@@ -26,26 +26,7 @@ system lets AI do the reading and lets ordinary code check the reading against t
 
 ## 2. The big picture
 
-```mermaid
-flowchart TB
-    PDF[Bill PDF] --> IMG[Page images]
-    subgraph AI [Done by AI]
-        LEAD[Lead<br>finds sections and the final total]
-        READ[Readers<br>copy every line]
-    end
-    IMG --> LEAD
-    IMG --> READ
-    subgraph CODE [Done by plain code]
-        JOIN[Join lines split<br>across two pages] --> CHECK[Check every sum<br>in whole cents]
-        CHECK --> DECIDE{Any problem?}
-    end
-    READ --> JOIN
-    LEAD --> CHECK
-    DECIDE -->|no| ACCEPT[Accept]
-    DECIDE -->|yes, first time| AGAIN[Read the suspect<br>pages again]
-    AGAIN --> JOIN
-    DECIDE -->|yes, second time| PERSON[Send to a person]
-```
+![The whole system: AI reads, plain code checks](diagrams/big-picture.svg)
 
 | File | Its one job |
 |---|---|
@@ -61,29 +42,7 @@ flowchart TB
 
 Take a 20-page bill where the AI skips one room charge.
 
-```mermaid
-sequenceDiagram
-    participant P as pipeline.py
-    participant A as AI readers
-    participant C as reconcile.py
-    P->>P: Turn 20 pages into images
-    par At the same time, up to three calls at once
-        P->>A: Lead: all 20 pages, sections and totals only
-        P->>A: Reader: pages 1 to 5
-        P->>A: Reader: pages 6 to 10
-        P->>A: Reader: pages 11 to 15
-        P->>A: Reader: pages 16 to 20
-    end
-    A-->>P: Lines, each with its page
-    P->>C: Do these add up?
-    C-->>P: No. Page 4 is off by $1,485.00
-    P->>A: Read page 4 again, on its own and enlarged
-    Note over P,A: The AI is not told what was wrong
-    A-->>P: The skipped line is there this time
-    P->>C: Do these add up now?
-    C-->>P: Yes, to the cent
-    P->>P: Accept, and save the result
-```
+![One bill going through the system, step by step](diagrams/one-bill.svg)
 
 This happened with development bill `dev-07`.
 
@@ -149,18 +108,7 @@ running total whose gap was already known.
 
 ## 6. Reading again
 
-```mermaid
-flowchart LR
-    F[A check fails] --> S[List the suspect pages]
-    S --> G{Is a line split between<br>two of these pages?}
-    G -->|no| ONE[One page per call]
-    G -->|yes| TWO[Keep those pages together]
-    ONE --> BIG[Send at higher resolution]
-    TWO --> BIG
-    BIG --> R[Run every check again]
-    R -->|matches| A[Accept]
-    R -->|still off| P[Send to a person]
-```
+![How suspect pages are read again](diagrams/reading-again.svg)
 
 - **Why one page at a time?** Rereading three pages together dropped the same repeated line again. Reading the page on
   its own recovered it.
@@ -172,20 +120,7 @@ flowchart LR
 The instructions in `reader.py` will be edited over time. The watcher asks one question after every bill: *is the live
 version doing worse than the one before it?*
 
-```mermaid
-flowchart TB
-    B[A bill is finished] --> L[Write to the log:<br>reviewed? reread? tokens per page?]
-    L --> E{At least 3 bills on the new<br>version and 5 on the old one?}
-    E -->|no| W[Wait for more]
-    E -->|yes| J{Worse than luck<br>would explain?}
-    J -->|no| W
-    J -->|yes| T[Run up to 3 of those bills<br>on the previous version]
-    T --> Q{Do most come<br>out better?}
-    Q -->|yes, the version is at fault| RB[Roll back and block it]
-    Q -->|no, the bills are at fault| K[Keep it live,<br>ask a person to look]
-    RB --> I[Write an incident report]
-    K --> I
-```
+![How the watcher decides](diagrams/watcher.svg)
 
 "Worse than luck" uses Fisher's exact test, a standard way to compare two small groups. If one bill in ten needed review
 before and three in three do now, the chance of that by luck is about 1.4%. The watcher acts below 5%. Token use
@@ -197,40 +132,20 @@ The recorded run is described in the [README](../README.md#the-watcher).
 
 ## 8. How it is tested
 
-```mermaid
-flowchart LR
-    GEN[Bill generator] --> D[12 development bills]
-    GEN --> K[20 locked bills]
-    D --> FIX[Find mistakes and fix them,<br>as often as needed]
-    FIX --> D
-    FIX --> FREEZE[Freeze the code]
-    FREEZE --> ONCE[Run the locked bills once]
-    K --> ONCE
-    ONCE --> PUB[Publish, good or bad]
-```
+![How development and locked bills are used](diagrams/testing.svg)
 
 - **The generator makes the PDF and its answer file together,** so the right answer is known exactly. It adds real-world
   trouble: repeated lines, refunds, split lines, tilted scans, and totals that are printed wrong on purpose.
 - **Development bills are for learning.** Results on them are flattering, because the system was tuned on them.
 - **Locked bills are for proof.** They include a page layout that was never used in development.
-- **Scoring compares every line,** not just the total. "Accepted" and "correct" are different: a shortened description
+- **Scoring compares every line,** not just the total. "Accepted" and "correct" are different: a misread description
   still adds up. The worst result is accepting a bill that contains a wrong line.
 - **The comparison is a single prompt** with every page at once, the same model and the same instructions. The gap shows
   what the extra structure is worth.
 
 ## 9. The website and uploads
 
-```mermaid
-flowchart TB
-    V[Visitor] --> S[Public site on Vercel<br>web/app.py]
-    S --> E[Three saved bills<br>checked live, no AI]
-    S --> U[Upload one page]
-    U --> Q[Qwen 3.8 on Groq reads it]
-    Q --> C[reconcile.py checks it]
-    O[You, on your computer] --> LOC[Local site<br>web/local.py]
-    LOC --> FULL[Upload up to 10 pages]
-    FULL --> CL[The full pipeline with Claude]
-```
+![The public site and the local site](diagrams/website.svg)
 
 Both sites use the same `reconcile.py`. The public site uses a different, free model because it has to serve strangers.
 Its results are not part of the measured results. Its upload appears only when a `GROQ_API_KEY` is set.
@@ -249,7 +164,7 @@ Its results are not part of the measured results. Its upload appears only when a
 
 ## 11. What can still go wrong
 
-- **A mistake that adds up.** A shortened description, or two errors that cancel out. This is the main weakness. A second
+- **A mistake that adds up.** A misread description, or two errors that cancel out. This is the main weakness. A second
   independent reading of each line would catch many of these at about twice the cost.
 - **A bill with few totals.** The more totals a bill prints, the more precisely a mistake can be found.
 - **New layouts.** Two extra layouts have been tried, all synthetic. Handwriting is untested.
