@@ -1,0 +1,2049 @@
+{
+ "bill": "locked-03-5p",
+ "pages": 5,
+ "layout": "C",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 2991794,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4825,
+   "amount_cents": 4825
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2960,
+   "amount_cents": 2960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 4,
+   "unit_cents": 4825,
+   "amount_cents": 19300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 10410,
+   "amount_cents": 41640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 3020,
+   "amount_cents": 12080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9265,
+   "amount_cents": 9265
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2960,
+   "amount_cents": 5920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1875,
+   "amount_cents": 1875
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Refund: Wound dressing, large",
+   "qty": 4,
+   "unit_cents": 4820,
+   "amount_cents": -19280
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Refund: Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11860,
+   "amount_cents": -35580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9265,
+   "amount_cents": 9265
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Refund: Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": -14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 3,
+   "unit_cents": 9135,
+   "amount_cents": 27405
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4950,
+   "amount_cents": 14850
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Refund: Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9140,
+   "amount_cents": -9140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9140,
+   "amount_cents": 9140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 13135,
+   "amount_cents": 26270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9135,
+   "amount_cents": 109620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4820,
+   "amount_cents": 9640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 28,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9140,
+   "amount_cents": 36560
+  },
+  {
+   "type": "discount",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -25921
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 13750,
+   "amount_cents": 55000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31205,
+   "amount_cents": 374460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 32475,
+   "amount_cents": 97425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 10115,
+   "amount_cents": 30345
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12480,
+   "amount_cents": 49920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12475,
+   "amount_cents": 24950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 32475,
+   "amount_cents": 32475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8845,
+   "amount_cents": 35380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3,
+    4
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 13750,
+   "amount_cents": 27500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 32475,
+   "amount_cents": 97425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 32475,
+   "amount_cents": 97425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 10115,
+   "amount_cents": 40460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 10115,
+   "amount_cents": 10115
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 32475,
+   "amount_cents": 32475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -154216
+  },
+  {
+   "type": "tax",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 61686
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4825,
+    "a": 4825
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2960,
+    "a": 2960
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 4,
+    "u": 4825,
+    "a": 19300
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 10410,
+    "a": 41640
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 3020,
+    "a": 12080
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9265,
+    "a": 9265
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2960,
+    "a": 5920
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1875,
+    "a": 1875
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Wound dressing, large",
+    "q": 4,
+    "u": 4820,
+    "a": -19280
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Compression sleeves, pair",
+    "q": 3,
+    "u": 11860,
+    "a": -35580
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 171135
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 171135
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9265,
+    "a": 9265
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": -14460
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 3,
+    "u": 9135,
+    "a": 27405
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4950,
+    "a": 14850
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Foley catheter tray",
+    "q": 1,
+    "u": 9140,
+    "a": -9140
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9140,
+    "a": 9140
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 13135,
+    "a": 26270
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9135,
+    "a": 109620
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4820,
+    "a": 9640
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves,",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9140,
+    "a": 36560
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -25921
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 492499
+   },
+   {
+    "kind": "section",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 13750,
+    "a": 55000
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31205,
+    "a": 374460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 32475,
+    "a": 97425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 10115,
+    "a": 30345
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12480,
+    "a": 49920
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12475,
+    "a": 24950
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 32475,
+    "a": 32475
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8845,
+    "a": 35380
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Airway",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 13750,
+    "a": 27500
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 32475,
+    "a": 97425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 32475,
+    "a": 97425
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 10115,
+    "a": 40460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 10115,
+    "a": 10115
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 32475,
+    "a": 32475
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 2591825
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 492499
+   },
+   {
+    "kind": "summary",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 2591825
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -154216
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 61686
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 2991794
+   }
+  ]
+ ]
+}

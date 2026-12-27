@@ -1,0 +1,1941 @@
+{
+ "bill": "locked-05-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 11289544,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": 78520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 218775,
+   "amount_cents": 656325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217500,
+   "amount_cents": 870000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217505,
+   "amount_cents": 435010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28770,
+   "amount_cents": 86310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28645,
+   "amount_cents": 343740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": 78520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 29915,
+   "amount_cents": 29915
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28645,
+   "amount_cents": 85935
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 218775,
+   "amount_cents": 875100
+  },
+  {
+   "type": "discount",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -548553
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 4,
+   "unit_cents": 4820,
+   "amount_cents": 19280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1875,
+   "amount_cents": 1875
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2960,
+   "amount_cents": 35520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4825,
+   "amount_cents": 57900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4825,
+   "amount_cents": 4825
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1745,
+   "amount_cents": 6980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11990,
+   "amount_cents": 47960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2960,
+   "amount_cents": 35520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2960,
+   "amount_cents": 35520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1745,
+   "amount_cents": 5235
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4820,
+   "amount_cents": 57840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4820,
+   "amount_cents": 57840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4825,
+   "amount_cents": 4825
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9265,
+   "amount_cents": 111180
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9265,
+   "amount_cents": 111180
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11860,
+   "amount_cents": 35580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11860,
+   "amount_cents": 35580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11990,
+   "amount_cents": 23980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11990,
+   "amount_cents": 35970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 13135,
+   "amount_cents": 52540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 13135,
+   "amount_cents": 52540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2960,
+   "amount_cents": 8880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2955,
+   "amount_cents": 5910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4820,
+   "amount_cents": 9640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 10410,
+   "amount_cents": 20820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 10410,
+   "amount_cents": 10410
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -230398
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": 78520
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 218775,
+    "a": 656325
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217500,
+    "a": 870000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217505,
+    "a": 435010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28770,
+    "a": 86310
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28645,
+    "a": 343740
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": 78520
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 29915,
+    "a": 29915
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28645,
+    "a": 85935
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 10076465
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 10076465
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 218775,
+    "a": 875100
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -548553
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 10422512
+   },
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 4,
+    "u": 4820,
+    "a": 19280
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1875,
+    "a": 1875
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2960,
+    "a": 35520
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4825,
+    "a": 57900
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4825,
+    "a": 4825
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1745,
+    "a": 6980
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11990,
+    "a": 47960
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2960,
+    "a": 35520
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2960,
+    "a": 35520
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1745,
+    "a": 5235
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4820,
+    "a": 57840
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4820,
+    "a": 57840
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 470240
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 470240
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4825,
+    "a": 4825
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9265,
+    "a": 111180
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9265,
+    "a": 111180
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11860,
+    "a": 35580
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11860,
+    "a": 35580
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11990,
+    "a": 23980
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11990,
+    "a": 35970
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 13135,
+    "a": 52540
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 13135,
+    "a": 52540
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2960,
+    "a": 8880
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2955,
+    "a": 5910
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4820,
+    "a": 9640
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 10410,
+    "a": 20820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 10410,
+    "a": 10410
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 1097430
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 10422512
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 1097430
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -230398
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 11289544
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1960 @@
+{
+ "bill": "locked-01-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 3389548,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11865,
+   "amount_cents": 11865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1750,
+   "amount_cents": 7000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2955,
+   "amount_cents": 35460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Refund: Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11865,
+   "amount_cents": -142380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 3085,
+   "amount_cents": 9255
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Refund: Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1750,
+   "amount_cents": -5250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11860,
+   "amount_cents": 35580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1875,
+   "amount_cents": 1875
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11865,
+   "amount_cents": 35595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11860,
+   "amount_cents": 142320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2955,
+   "amount_cents": 2955
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1745,
+   "amount_cents": 6980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11860,
+   "amount_cents": 142320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11865,
+   "amount_cents": 11865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1750,
+   "amount_cents": 3500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4825,
+   "amount_cents": 57900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 3085,
+   "amount_cents": 3085
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 4230,
+   "amount_cents": 12690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11990,
+   "amount_cents": 47960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 10410,
+   "amount_cents": 10410
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4825,
+   "amount_cents": 57900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11990,
+   "amount_cents": 47960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1745,
+   "amount_cents": 6980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 3020,
+   "amount_cents": 3020
+  },
+  {
+   "type": "discount",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -42160
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32655,
+   "amount_cents": 391860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32655,
+   "amount_cents": 391860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14325,
+   "amount_cents": 57300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32780,
+   "amount_cents": 131120
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14330,
+   "amount_cents": 42990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13895,
+   "amount_cents": 55580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Refund: Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 33925,
+   "amount_cents": -101775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 15600,
+   "amount_cents": 15600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 15600,
+   "amount_cents": 15600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Refund: Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": -65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14330,
+   "amount_cents": 57320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13895,
+   "amount_cents": 41685
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32655,
+   "amount_cents": 65310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32650,
+   "amount_cents": 97950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 33925,
+   "amount_cents": 101775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14325,
+   "amount_cents": 57300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14455,
+   "amount_cents": 28910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 15600,
+   "amount_cents": 46800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13895,
+   "amount_cents": 41685
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14325,
+   "amount_cents": 57300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14325,
+   "amount_cents": 171900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 33925,
+   "amount_cents": 67850
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -174719
+  },
+  {
+   "type": "tax",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 69887
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11865,
+    "a": 11865
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1750,
+    "a": 7000
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2955,
+    "a": 35460
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Compression sleeves, pair",
+    "q": 12,
+    "u": 11865,
+    "a": -142380
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 3085,
+    "a": 9255
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Exam gloves, box",
+    "q": 3,
+    "u": 1750,
+    "a": -5250
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11860,
+    "a": 35580
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1875,
+    "a": 1875
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11865,
+    "a": 35595
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 12,
+    "u": 11860,
+    "a": 142320
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2955,
+    "a": 2955
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1745,
+    "a": 6980
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves,",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "pair",
+    "q": 12,
+    "u": 11860,
+    "a": 142320
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11865,
+    "a": 11865
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1750,
+    "a": 3500
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4825,
+    "a": 57900
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 3085,
+    "a": 3085
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 4230,
+    "a": 12690
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11990,
+    "a": 47960
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 10410,
+    "a": 10410
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4825,
+    "a": 57900
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11990,
+    "a": 47960
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1745,
+    "a": 6980
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 840190
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 840190
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 3020,
+    "a": 3020
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -42160
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 801050
+   },
+   {
+    "kind": "section",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32655,
+    "a": 391860
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32655,
+    "a": 391860
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14325,
+    "a": 57300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32780,
+    "a": 131120
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14330,
+    "a": 42990
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13895,
+    "a": 55580
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Evaluation, moderate complexity",
+    "q": 3,
+    "u": 33925,
+    "a": -101775
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 15600,
+    "a": 15600
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 15600,
+    "a": 15600
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": -65300
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14330,
+    "a": 57320
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13895,
+    "a": 41685
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1152815
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1152815
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32655,
+    "a": 65310
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32650,
+    "a": 97950
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 33925,
+    "a": 101775
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14325,
+    "a": 57300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14455,
+    "a": 28910
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 15600,
+    "a": 46800
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13895,
+    "a": 41685
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14325,
+    "a": 57300
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14325,
+    "a": 171900
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 33925,
+    "a": 67850
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 2693330
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 801050
+   },
+   {
+    "kind": "summary",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 2693330
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -174719
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 69887
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 3389548
+   }
+  ]
+ ]
+}

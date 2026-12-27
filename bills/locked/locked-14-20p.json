@@ -1,0 +1,10090 @@
+{
+ "bill": "locked-14-20p",
+ "pages": 20,
+ "layout": "B",
+ "noisy": true,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 116618540,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 29915,
+   "amount_cents": 358980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28770,
+   "amount_cents": 115080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217505,
+   "amount_cents": 435010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217630,
+   "amount_cents": 435260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28640,
+   "amount_cents": 343680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28640,
+   "amount_cents": 343680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217630,
+   "amount_cents": 870520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 29915,
+   "amount_cents": 29915
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217630,
+   "amount_cents": 435260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 218775,
+   "amount_cents": 437550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 29,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 30,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 20775,
+   "amount_cents": 249300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28645,
+   "amount_cents": 57290
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19505,
+   "amount_cents": 78020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28770,
+   "amount_cents": 86310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 20775,
+   "amount_cents": 41550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28645,
+   "amount_cents": 343740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19505,
+   "amount_cents": 78020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 218775,
+   "amount_cents": 656325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 29,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28640,
+   "amount_cents": 343680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217505,
+   "amount_cents": 870020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19500,
+   "amount_cents": 39000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217505,
+   "amount_cents": 652515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28770,
+   "amount_cents": 345240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28770,
+   "amount_cents": 57540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28770,
+   "amount_cents": 57540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217630,
+   "amount_cents": 2611560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19630,
+   "amount_cents": 39260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217505,
+   "amount_cents": 2610060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19505,
+   "amount_cents": 78020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": 78520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217505,
+   "amount_cents": 2610060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19630,
+   "amount_cents": 78520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 29915,
+   "amount_cents": 119660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Refund: Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": -19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217630,
+   "amount_cents": 435260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28645,
+   "amount_cents": 114580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 29,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -1568127
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7690,
+   "amount_cents": 30760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3820,
+   "amount_cents": 3820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3820,
+   "amount_cents": 3820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3945,
+   "amount_cents": 3945
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 5090,
+   "amount_cents": 15270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 5090,
+   "amount_cents": 15270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42385,
+   "amount_cents": 42385
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98750,
+   "amount_cents": 1185000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3945,
+   "amount_cents": 7890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 29,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7820,
+   "amount_cents": 15640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5,
+    6
+   ],
+   "pos": 30,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3945,
+   "amount_cents": 7890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3815,
+   "amount_cents": 7630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98750,
+   "amount_cents": 197500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98750,
+   "amount_cents": 197500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 42380,
+   "amount_cents": 508560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98750,
+   "amount_cents": 197500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98750,
+   "amount_cents": 197500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 42380,
+   "amount_cents": 127140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98880,
+   "amount_cents": 98880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98880,
+   "amount_cents": 98880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 5090,
+   "amount_cents": 20360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 100025,
+   "amount_cents": 300075
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3815,
+   "amount_cents": 7630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": 45780
+  },
+  {
+   "type": "refund",
+   "pages": [
+    6
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Refund: Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": -169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 8965,
+   "amount_cents": 8965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 29,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7820,
+   "amount_cents": 23460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6,
+    7
+   ],
+   "pos": 30,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3815,
+   "amount_cents": 7630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 8965,
+   "amount_cents": 8965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 8965,
+   "amount_cents": 8965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 100025,
+   "amount_cents": 100025
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42385,
+   "amount_cents": 169540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42385,
+   "amount_cents": 169540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 42385,
+   "amount_cents": 508620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7820,
+   "amount_cents": 23460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42385,
+   "amount_cents": 42385
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42510,
+   "amount_cents": 42510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 8965,
+   "amount_cents": 8965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98755,
+   "amount_cents": 98755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 42380,
+   "amount_cents": 127140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98750,
+   "amount_cents": 1185000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98750,
+   "amount_cents": 1185000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98755,
+   "amount_cents": 197510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98755,
+   "amount_cents": 197510
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 43655,
+   "amount_cents": 130965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 4,
+   "unit_cents": 42380,
+   "amount_cents": 169520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98755,
+   "amount_cents": 98755
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 98750,
+   "amount_cents": 1185000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": 7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 43655,
+   "amount_cents": 130965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98880,
+   "amount_cents": 197760
+  },
+  {
+   "type": "refund",
+   "pages": [
+    8
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Refund: Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 42380,
+   "amount_cents": -508560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 3945,
+   "amount_cents": 11835
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 2,
+   "unit_cents": 42385,
+   "amount_cents": 84770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98750,
+   "amount_cents": 197500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 2,
+   "unit_cents": 98750,
+   "amount_cents": 197500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 7695,
+   "amount_cents": 30780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7690,
+   "amount_cents": 7690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98755,
+   "amount_cents": 296265
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7695,
+   "amount_cents": 7695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "refund",
+   "pages": [
+    9
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Refund: Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42385,
+   "amount_cents": -42385
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 12,
+   "unit_cents": 42510,
+   "amount_cents": 510120
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 5090,
+   "amount_cents": 5090
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 3,
+   "unit_cents": 42380,
+   "amount_cents": 127140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 40175,
+   "amount_cents": 40175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 40175,
+   "amount_cents": 80350
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 72500,
+   "amount_cents": 72500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14500,
+   "amount_cents": 174000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 15775,
+   "amount_cents": 63100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 285925,
+   "amount_cents": 3431100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 72500,
+   "amount_cents": 72500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284650,
+   "amount_cents": 853950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284650,
+   "amount_cents": 853950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38900,
+   "amount_cents": 77800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 29,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 39030,
+   "amount_cents": 117090
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9,
+    10
+   ],
+   "pos": 30,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": 14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "refund",
+   "pages": [
+    10
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "Refund: Chest X-ray, 2 views",
+   "qty": 12,
+   "unit_cents": 38905,
+   "amount_cents": -466860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": 14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 40175,
+   "amount_cents": 160700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284655,
+   "amount_cents": 3415860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284655,
+   "amount_cents": 3415860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": 14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 15775,
+   "amount_cents": 15775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 285925,
+   "amount_cents": 1143700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71225,
+   "amount_cents": 213675
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71225,
+   "amount_cents": 213675
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 72500,
+   "amount_cents": 290000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14505,
+   "amount_cents": 14505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 15775,
+   "amount_cents": 15775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14500,
+   "amount_cents": 174000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284655,
+   "amount_cents": 853965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14505,
+   "amount_cents": 174060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14505,
+   "amount_cents": 174060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14630,
+   "amount_cents": 175560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284650,
+   "amount_cents": 853950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 15775,
+   "amount_cents": 31550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 14500,
+   "amount_cents": 58000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284780,
+   "amount_cents": 854340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": 14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 14630,
+   "amount_cents": 58520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38900,
+   "amount_cents": 77800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284650,
+   "amount_cents": 853950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14505,
+   "amount_cents": 14505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": 14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 14500,
+   "amount_cents": 58000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 14500,
+   "amount_cents": 58000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38900,
+   "amount_cents": 77800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14505,
+   "amount_cents": 43515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 29,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284655,
+   "amount_cents": 3415860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 12,
+   "unit_cents": 40175,
+   "amount_cents": 482100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 285925,
+   "amount_cents": 3431100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 285925,
+   "amount_cents": 3431100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284780,
+   "amount_cents": 569560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284780,
+   "amount_cents": 569560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284655,
+   "amount_cents": 853965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 39030,
+   "amount_cents": 39030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14500,
+   "amount_cents": 174000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14500,
+   "amount_cents": 174000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71230,
+   "amount_cents": 213690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 285925,
+   "amount_cents": 3431100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 285925,
+   "amount_cents": 3431100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 72500,
+   "amount_cents": 290000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    12
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Refund: Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 40175,
+   "amount_cents": -40175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71355,
+   "amount_cents": 71355
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14630,
+   "amount_cents": 29260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 15775,
+   "amount_cents": 31550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284780,
+   "amount_cents": 284780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71355,
+   "amount_cents": 214065
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71355,
+   "amount_cents": 214065
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 29,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12,
+    13
+   ],
+   "pos": 30,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71355,
+   "amount_cents": 142710
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71355,
+   "amount_cents": 142710
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 15775,
+   "amount_cents": 31550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "refund",
+   "pages": [
+    13
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Refund: Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": -14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284655,
+   "amount_cents": 1138620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 39030,
+   "amount_cents": 39030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "discount",
+   "pages": [
+    13
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -2816857
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 29,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    16
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": -149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 29,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16,
+    17
+   ],
+   "pos": 30,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14325,
+   "amount_cents": 171900
+  },
+  {
+   "type": "refund",
+   "pages": [
+    17
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Refund: Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": -28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 15600,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 13890,
+   "amount_cents": 27780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 15165,
+   "amount_cents": 30330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32780,
+   "amount_cents": 32780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 33925,
+   "amount_cents": 135700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14325,
+   "amount_cents": 57300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 33925,
+   "amount_cents": 407100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14325,
+   "amount_cents": 171900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32650,
+   "amount_cents": 97950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32780,
+   "amount_cents": 98340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13895,
+   "amount_cents": 55580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14330,
+   "amount_cents": 42990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 15165,
+   "amount_cents": 181980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14330,
+   "amount_cents": 28660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32650,
+   "amount_cents": 97950
+  },
+  {
+   "type": "refund",
+   "pages": [
+    19
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Refund: Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": -15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14325,
+   "amount_cents": 57300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32780,
+   "amount_cents": 32780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32655,
+   "amount_cents": 97965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14330,
+   "amount_cents": 171960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14325,
+   "amount_cents": 42975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "refund",
+   "pages": [
+    19
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Refund: Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13895,
+   "amount_cents": -55580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "tax",
+   "pages": [
+    20
+   ],
+   "pos": 7,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 1154639
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 29915,
+    "a": 358980
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28770,
+    "a": 115080
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217505,
+    "a": 435010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217630,
+    "a": 435260
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28640,
+    "a": 343680
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28640,
+    "a": 343680
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217630,
+    "a": 870520
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 29915,
+    "a": 29915
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217630,
+    "a": 435260
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 218775,
+    "a": 437550
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 20775,
+    "a": 249300
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28645,
+    "a": 57290
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19505,
+    "a": 78020
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28770,
+    "a": 86310
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 20775,
+    "a": 41550
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28645,
+    "a": 343740
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19505,
+    "a": 78020
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 218775,
+    "a": 656325
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 10936470
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 10936470
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28640,
+    "a": 343680
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217505,
+    "a": 870020
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19500,
+    "a": 39000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217505,
+    "a": 652515
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28770,
+    "a": 345240
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28770,
+    "a": 57540
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28770,
+    "a": 57540
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217630,
+    "a": 2611560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19630,
+    "a": 39260
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217505,
+    "a": 2610060
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19505,
+    "a": 78020
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": 78520
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217505,
+    "a": 2610060
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 24931905
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 24931905
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19630,
+    "a": 78520
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 29915,
+    "a": 119660
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": -19505
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217630,
+    "a": 435260
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28645,
+    "a": 114580
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 30927555
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 30927555
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -1568127
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 29794428
+   },
+   {
+    "kind": "section",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7690,
+    "a": 30760
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3820,
+    "a": 3820
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3820,
+    "a": 3820
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3945,
+    "a": 3945
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 5090,
+    "a": 15270
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 5090,
+    "a": 15270
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42385,
+    "a": 42385
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98750,
+    "a": 1185000
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3945,
+    "a": 7890
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7820,
+    "a": 15640
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3945,
+    "a": 7890
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3815,
+    "a": 7630
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98750,
+    "a": 197500
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98750,
+    "a": 197500
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 12,
+    "u": 42380,
+    "a": 508560
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98750,
+    "a": 197500
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98750,
+    "a": 197500
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 42380,
+    "a": 127140
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98880,
+    "a": 98880
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98880,
+    "a": 98880
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 5090,
+    "a": 20360
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 100025,
+    "a": 300075
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 2,
+    "u": 3815,
+    "a": 7630
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": 45780
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": -169520
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 8965,
+    "a": 8965
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7820,
+    "a": 23460
+   },
+   {
+    "kind": "charge",
+    "d": "Suture,",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "absorbable",
+    "q": 2,
+    "u": 3815,
+    "a": 7630
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 8965,
+    "a": 8965
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 8965,
+    "a": 8965
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 100025,
+    "a": 100025
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42385,
+    "a": 169540
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42385,
+    "a": 169540
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 12,
+    "u": 42385,
+    "a": 508620
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7820,
+    "a": 23460
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42385,
+    "a": 42385
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42510,
+    "a": 42510
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 8965,
+    "a": 8965
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98755,
+    "a": 98755
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 42380,
+    "a": 127140
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98750,
+    "a": 1185000
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98750,
+    "a": 1185000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 12385430
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 12385430
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98755,
+    "a": 197510
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98755,
+    "a": 197510
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 43655,
+    "a": 130965
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 4,
+    "u": 42380,
+    "a": 169520
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98755,
+    "a": 98755
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 98750,
+    "a": 1185000
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": 7695
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 43655,
+    "a": 130965
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98880,
+    "a": 197760
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Surgical pack, general",
+    "q": 12,
+    "u": 42380,
+    "a": -508560
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 3945,
+    "a": 11835
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 2,
+    "u": 42385,
+    "a": 84770
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98750,
+    "a": 197500
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 2,
+    "u": 98750,
+    "a": 197500
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 7695,
+    "a": 30780
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7690,
+    "a": 7690
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 15320395
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 15320395
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98755,
+    "a": 296265
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7695,
+    "a": 7695
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Surgical pack, general",
+    "q": 1,
+    "u": 42385,
+    "a": -42385
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 12,
+    "u": 42510,
+    "a": 510120
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 5090,
+    "a": 5090
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 3,
+    "u": 42380,
+    "a": 127140
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Operating Room",
+    "q": null,
+    "u": null,
+    "a": 16421820
+   },
+   {
+    "kind": "section",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 40175,
+    "a": 40175
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 40175,
+    "a": 80350
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 72500,
+    "a": 72500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14500,
+    "a": 174000
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 15775,
+    "a": 63100
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 285925,
+    "a": 3431100
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 72500,
+    "a": 72500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284650,
+    "a": 853950
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284650,
+    "a": 853950
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38900,
+    "a": 77800
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 39030,
+    "a": 117090
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "fee",
+    "q": 1,
+    "u": 14630,
+    "a": 14630
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Chest X-ray, 2 views",
+    "q": 12,
+    "u": 38905,
+    "a": -466860
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14630,
+    "a": 14630
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 40175,
+    "a": 160700
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284655,
+    "a": 3415860
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284655,
+    "a": 3415860
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14630,
+    "a": 14630
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 15775,
+    "a": 15775
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 285925,
+    "a": 1143700
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71225,
+    "a": 213675
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71225,
+    "a": 213675
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 72500,
+    "a": 290000
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14505,
+    "a": 14505
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 15775,
+    "a": 15775
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14500,
+    "a": 174000
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284655,
+    "a": 853965
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14505,
+    "a": 174060
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14505,
+    "a": 174060
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 20617120
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 20617120
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14630,
+    "a": 175560
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284650,
+    "a": 853950
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 15775,
+    "a": 31550
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 14500,
+    "a": 58000
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284780,
+    "a": 854340
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14630,
+    "a": 14630
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 14630,
+    "a": 58520
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38900,
+    "a": 77800
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284650,
+    "a": 853950
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14505,
+    "a": 14505
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14630,
+    "a": 14630
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 14500,
+    "a": 58000
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 14500,
+    "a": 58000
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38900,
+    "a": 77800
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14505,
+    "a": 43515
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 24706370
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 24706370
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284655,
+    "a": 3415860
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 12,
+    "u": 40175,
+    "a": 482100
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 285925,
+    "a": 3431100
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 285925,
+    "a": 3431100
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284780,
+    "a": 569560
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284780,
+    "a": 569560
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284655,
+    "a": 853965
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 39030,
+    "a": 39030
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14500,
+    "a": 174000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14500,
+    "a": 174000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71230,
+    "a": 213690
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 285925,
+    "a": 3431100
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 285925,
+    "a": 3431100
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 72500,
+    "a": 290000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Chest X-ray, 2 views",
+    "q": 1,
+    "u": 40175,
+    "a": -40175
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71355,
+    "a": 71355
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14630,
+    "a": 29260
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 15775,
+    "a": 31550
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284780,
+    "a": 284780
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71355,
+    "a": 214065
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71355,
+    "a": 214065
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71355,
+    "a": 142710
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71355,
+    "a": 142710
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 15775,
+    "a": 31550
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": -14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284655,
+    "a": 1138620
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 39030,
+    "a": 39030
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -2816857
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Radiology",
+    "q": null,
+    "u": null,
+    "a": 53520283
+   },
+   {
+    "kind": "section",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1571820
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1571820
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 4264800
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 4264800
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 7172935
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 7172935
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": -149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Room and Board",
+    "q": null,
+    "u": null,
+    "a": 11840270
+   },
+   {
+    "kind": "section",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14325,
+    "a": 171900
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": -28650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 15600,
+    "a": 31200
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 239750
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 239750
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 13890,
+    "a": 27780
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 15165,
+    "a": 30330
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32780,
+    "a": 32780
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 33925,
+    "a": 135700
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14325,
+    "a": 57300
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 33925,
+    "a": 407100
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14325,
+    "a": 171900
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32650,
+    "a": 97950
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 2328525
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 2328525
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32780,
+    "a": 98340
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13895,
+    "a": 55580
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14330,
+    "a": 42990
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 15165,
+    "a": 181980
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14330,
+    "a": 28660
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32650,
+    "a": 97950
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": -15165
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14325,
+    "a": 57300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32780,
+    "a": 32780
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32655,
+    "a": 97965
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14330,
+    "a": 171960
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14325,
+    "a": 42975
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Gait training, 15 min",
+    "q": 4,
+    "u": 13895,
+    "a": -55580
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 3887100
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 29794428
+   },
+   {
+    "kind": "summary",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": 16421820
+   },
+   {
+    "kind": "summary",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": 53520283
+   },
+   {
+    "kind": "summary",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": 11840270
+   },
+   {
+    "kind": "summary",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 3887100
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 1154639
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 116618540
+   }
+  ]
+ ]
+}

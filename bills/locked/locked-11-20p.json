@@ -1,0 +1,9406 @@
+{
+ "bill": "locked-11-20p",
+ "pages": 20,
+ "layout": "C",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 64039141,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 4695,
+   "amount_cents": 14085
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11980,
+   "amount_cents": 11980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": 9420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1995,
+   "amount_cents": 7980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11975,
+   "amount_cents": 23950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 13250,
+   "amount_cents": 13250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3420,
+   "amount_cents": 10260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3420,
+   "amount_cents": 10260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11980,
+   "amount_cents": 47920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 13250,
+   "amount_cents": 13250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1870,
+   "amount_cents": 7480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 11975,
+   "amount_cents": 143700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": 9420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1995,
+   "amount_cents": 5985
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 28,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 3550,
+   "amount_cents": 7100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 3140,
+   "amount_cents": 6280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11980,
+   "amount_cents": 11980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11980,
+   "amount_cents": 11980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 12,
+   "unit_cents": 4695,
+   "amount_cents": 56340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1995,
+   "amount_cents": 1995
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 12105,
+   "amount_cents": 36315
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3550,
+   "amount_cents": 14200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Refund: Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": -3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Refund: Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": -9420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3425,
+   "amount_cents": 3425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1865,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1995,
+   "amount_cents": 7980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3425,
+   "amount_cents": 13700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 13250,
+   "amount_cents": 13250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 28,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 13250,
+   "amount_cents": 13250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 12,
+   "unit_cents": 3420,
+   "amount_cents": 41040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11980,
+   "amount_cents": 23960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 12105,
+   "amount_cents": 36315
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11980,
+   "amount_cents": 23960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3550,
+   "amount_cents": 14200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1995,
+   "amount_cents": 7980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3420,
+   "amount_cents": 10260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1865,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1865,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1865,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 11975,
+   "amount_cents": 143700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1865,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1865,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 3425,
+   "amount_cents": 6850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3550,
+   "amount_cents": 14200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": 9420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1995,
+   "amount_cents": 3990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 11975,
+   "amount_cents": 143700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11980,
+   "amount_cents": 11980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3425,
+   "amount_cents": 13700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3425,
+   "amount_cents": 3425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3550,
+   "amount_cents": 3550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 4695,
+   "amount_cents": 9390
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 12,
+   "unit_cents": 3420,
+   "amount_cents": 41040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 11980,
+   "amount_cents": 143760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1865,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3550,
+   "amount_cents": 10650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 12,
+   "unit_cents": 3425,
+   "amount_cents": 41100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 11975,
+   "amount_cents": 35925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 3140,
+   "amount_cents": 6280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 3420,
+   "amount_cents": 6840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 40175,
+   "amount_cents": 40175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71355,
+   "amount_cents": 214065
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71355,
+   "amount_cents": 214065
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 40175,
+   "amount_cents": 120525
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 15775,
+   "amount_cents": 15775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284780,
+   "amount_cents": 284780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71355,
+   "amount_cents": 214065
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 72500,
+   "amount_cents": 145000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71355,
+   "amount_cents": 71355
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284650,
+   "amount_cents": 569300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284650,
+   "amount_cents": 1138600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284650,
+   "amount_cents": 569300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38905,
+   "amount_cents": 155620
+  },
+  {
+   "type": "refund",
+   "pages": [
+    6
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Refund: Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38905,
+   "amount_cents": -155620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 285925,
+   "amount_cents": 285925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 71355,
+   "amount_cents": 285420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 285925,
+   "amount_cents": 571850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 72500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 39030,
+   "amount_cents": 156120
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "refund",
+   "pages": [
+    6
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Refund: Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14505,
+   "amount_cents": -174060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71225,
+   "amount_cents": 142450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 14500,
+   "amount_cents": 58000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14630,
+   "amount_cents": 43890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14630,
+   "amount_cents": 43890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284650,
+   "amount_cents": 1138600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14505,
+   "amount_cents": 14505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 27,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38900,
+   "amount_cents": 155600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6,
+    7
+   ],
+   "pos": 28,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284780,
+   "amount_cents": 284780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284650,
+   "amount_cents": 853950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 72500,
+   "amount_cents": 290000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 72500,
+   "amount_cents": 145000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 39030,
+   "amount_cents": 78060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 12,
+   "unit_cents": 14630,
+   "amount_cents": 175560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 72500,
+   "amount_cents": 870000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284650,
+   "amount_cents": 1138600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 39030,
+   "amount_cents": 156120
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 39030,
+   "amount_cents": 78060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284780,
+   "amount_cents": 3417360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 40175,
+   "amount_cents": 120525
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14630,
+   "amount_cents": 29260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 40175,
+   "amount_cents": 40175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 40175,
+   "amount_cents": 40175
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 285925,
+   "amount_cents": 285925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38900,
+   "amount_cents": 155600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38900,
+   "amount_cents": 155600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 285925,
+   "amount_cents": 285925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284655,
+   "amount_cents": 853965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284655,
+   "amount_cents": 853965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284780,
+   "amount_cents": 569560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38900,
+   "amount_cents": 155600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284650,
+   "amount_cents": 1138600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284780,
+   "amount_cents": 569560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 2,
+   "unit_cents": 284650,
+   "amount_cents": 569300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 39030,
+   "amount_cents": 39030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14500,
+   "amount_cents": 29000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 39030,
+   "amount_cents": 39030
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38905,
+   "amount_cents": 38905
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14505,
+   "amount_cents": 14505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 4,
+   "unit_cents": 217500,
+   "amount_cents": 870000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28770,
+   "amount_cents": 86310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "refund",
+   "pages": [
+    9
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Refund: IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": -28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 218775,
+   "amount_cents": 2625300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28645,
+   "amount_cents": 85935
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28645,
+   "amount_cents": 85935
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 29915,
+   "amount_cents": 119660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 218775,
+   "amount_cents": 656325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217630,
+   "amount_cents": 2611560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217630,
+   "amount_cents": 2611560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28770,
+   "amount_cents": 86310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19630,
+   "amount_cents": 58890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10,
+    11
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217630,
+   "amount_cents": 652890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217505,
+   "amount_cents": 435010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28770,
+   "amount_cents": 86310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19630,
+   "amount_cents": 39260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217505,
+   "amount_cents": 217505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19505,
+   "amount_cents": 58515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19630,
+   "amount_cents": 235560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 20775,
+   "amount_cents": 41550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 218775,
+   "amount_cents": 218775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217505,
+   "amount_cents": 435010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19500,
+   "amount_cents": 39000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "refund",
+   "pages": [
+    12
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Refund: IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": -28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 28640,
+   "amount_cents": 114560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "refund",
+   "pages": [
+    12
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Refund: Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217505,
+   "amount_cents": -2610060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28640,
+   "amount_cents": 343680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 20775,
+   "amount_cents": 20775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12,
+    13
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 20775,
+   "amount_cents": 41550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217630,
+   "amount_cents": 217630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 29915,
+   "amount_cents": 119660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19630,
+   "amount_cents": 58890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28645,
+   "amount_cents": 85935
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "discount",
+   "pages": [
+    13
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -1545952
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31330,
+   "amount_cents": 93990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 10115,
+   "amount_cents": 10115
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12605,
+   "amount_cents": 37815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31205,
+   "amount_cents": 93615
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 10115,
+   "amount_cents": 40460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 10115,
+   "amount_cents": 40460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14,
+    15
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12475,
+   "amount_cents": 24950
+  },
+  {
+   "type": "refund",
+   "pages": [
+    15
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Refund: Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": -12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8970,
+   "amount_cents": 26910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31205,
+   "amount_cents": 374460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8970,
+   "amount_cents": 107640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8970,
+   "amount_cents": 8970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 13750,
+   "amount_cents": 55000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12475,
+   "amount_cents": 49900
+  },
+  {
+   "type": "refund",
+   "pages": [
+    15
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Refund: Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 32475,
+   "amount_cents": -97425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12475,
+   "amount_cents": 24950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31330,
+   "amount_cents": 93990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12480,
+   "amount_cents": 24960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "refund",
+   "pages": [
+    16
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Refund: Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": -12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12475,
+   "amount_cents": 49900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 10115,
+   "amount_cents": 10115
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 10115,
+   "amount_cents": 121380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 10115,
+   "amount_cents": 121380
+  },
+  {
+   "type": "refund",
+   "pages": [
+    16
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Refund: Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": -37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 13750,
+   "amount_cents": 165000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12605,
+   "amount_cents": 37815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12480,
+   "amount_cents": 37440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12480,
+   "amount_cents": 37440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12605,
+   "amount_cents": 50420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 10115,
+   "amount_cents": 10115
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 13750,
+   "amount_cents": 165000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 10115,
+   "amount_cents": 10115
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31330,
+   "amount_cents": 62660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 10115,
+   "amount_cents": 40460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4825,
+   "amount_cents": 4825
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1745,
+   "amount_cents": 5235
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1745,
+   "amount_cents": 5235
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1750,
+   "amount_cents": 7000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 3085,
+   "amount_cents": 12340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2960,
+   "amount_cents": 35520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4825,
+   "amount_cents": 9650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 12,
+   "unit_cents": 1875,
+   "amount_cents": 22500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 12,
+   "unit_cents": 1875,
+   "amount_cents": 22500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 12,
+   "unit_cents": 1745,
+   "amount_cents": 20940
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 4230,
+   "amount_cents": 12690
+  },
+  {
+   "type": "refund",
+   "pages": [
+    18
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Refund: Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": -9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 4230,
+   "amount_cents": 16920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": 14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11990,
+   "amount_cents": 11990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4950,
+   "amount_cents": 14850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11860,
+   "amount_cents": 35580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9135,
+   "amount_cents": 18270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11990,
+   "amount_cents": 23980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 4230,
+   "amount_cents": 8460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 13135,
+   "amount_cents": 13135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1750,
+   "amount_cents": 1750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1750,
+   "amount_cents": 1750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9265,
+   "amount_cents": 18530
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2960,
+   "amount_cents": 8880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1750,
+   "amount_cents": 5250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4950,
+   "amount_cents": 4950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 3020,
+   "amount_cents": 3020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 4230,
+   "amount_cents": 4230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4825,
+   "amount_cents": 4825
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 6095,
+   "amount_cents": 12190
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9140,
+   "amount_cents": 36560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4820,
+   "amount_cents": 9640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2960,
+   "amount_cents": 2960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 10410,
+   "amount_cents": 20820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 2960,
+   "amount_cents": 2960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "refund",
+   "pages": [
+    19
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Refund: Compression sleeves, pair",
+   "qty": 12,
+   "unit_cents": 11865,
+   "amount_cents": -142380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 11860,
+   "amount_cents": 23720
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "discount",
+   "pages": [
+    20
+   ],
+   "pos": 7,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -3335371
+  },
+  {
+   "type": "tax",
+   "pages": [
+    20
+   ],
+   "pos": 8,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 667074
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 4695,
+    "a": 14085
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11980,
+    "a": 11980
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": 9420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1995,
+    "a": 7980
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11975,
+    "a": 23950
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 13250,
+    "a": 13250
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3420,
+    "a": 10260
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3420,
+    "a": 10260
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11980,
+    "a": 47920
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 13250,
+    "a": 13250
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1870,
+    "a": 7480
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 11975,
+    "a": 143700
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": 9420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1995,
+    "a": 5985
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "spirometer",
+    "q": 2,
+    "u": 3550,
+    "a": 7100
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 3140,
+    "a": 6280
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11980,
+    "a": 11980
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11980,
+    "a": 11980
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 12,
+    "u": 4695,
+    "a": 56340
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1995,
+    "a": 1995
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 12105,
+    "a": 36315
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3550,
+    "a": 14200
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": -3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": -9420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3425,
+    "a": 3425
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1865,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1995,
+    "a": 7980
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3425,
+    "a": 13700
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 13250,
+    "a": 13250
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "treatment",
+    "q": 1,
+    "u": 13250,
+    "a": 13250
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 12,
+    "u": 3420,
+    "a": 41040
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11980,
+    "a": 23960
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 12105,
+    "a": 36315
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11980,
+    "a": 23960
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3550,
+    "a": 14200
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1995,
+    "a": 7980
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3420,
+    "a": 10260
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1865,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1865,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1865,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 11975,
+    "a": 143700
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1865,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1865,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 3425,
+    "a": 6850
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1162625
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1162625
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3550,
+    "a": 14200
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": 9420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1995,
+    "a": 3990
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 11975,
+    "a": 143700
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11980,
+    "a": 11980
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3425,
+    "a": 13700
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3425,
+    "a": 3425
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3550,
+    "a": 3550
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 4695,
+    "a": 9390
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 12,
+    "u": 3420,
+    "a": 41040
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 11980,
+    "a": 143760
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1865,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3550,
+    "a": 10650
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 12,
+    "u": 3425,
+    "a": 41100
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 11975,
+    "a": 35925
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 3140,
+    "a": 6280
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1713405
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1713405
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 3420,
+    "a": 6840
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": 1744195
+   },
+   {
+    "kind": "section",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 40175,
+    "a": 40175
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71355,
+    "a": 214065
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71355,
+    "a": 214065
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 40175,
+    "a": 120525
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 15775,
+    "a": 15775
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284780,
+    "a": 284780
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71355,
+    "a": 214065
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 72500,
+    "a": 145000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71355,
+    "a": 71355
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284650,
+    "a": 569300
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284650,
+    "a": 1138600
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284650,
+    "a": 569300
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38905,
+    "a": 155620
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 4396660
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 4396660
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38905,
+    "a": -155620
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 285925,
+    "a": 285925
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 71355,
+    "a": 285420
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 285925,
+    "a": 571850
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 72500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 39030,
+    "a": 156120
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Portable X-ray fee",
+    "q": 12,
+    "u": 14505,
+    "a": -174060
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71225,
+    "a": 142450
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 14500,
+    "a": 58000
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14630,
+    "a": 43890
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14630,
+    "a": 43890
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284650,
+    "a": 1138600
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14505,
+    "a": 14505
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38900,
+    "a": 155600
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "contrast",
+    "q": 1,
+    "u": 284780,
+    "a": 284780
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284650,
+    "a": 853950
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 72500,
+    "a": 290000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 72500,
+    "a": 145000
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 39030,
+    "a": 78060
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 12,
+    "u": 14630,
+    "a": 175560
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 72500,
+    "a": 870000
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284650,
+    "a": 1138600
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 39030,
+    "a": 156120
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 39030,
+    "a": 78060
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284780,
+    "a": 3417360
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 40175,
+    "a": 120525
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14630,
+    "a": 29260
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 20000955
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 20000955
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 40175,
+    "a": 40175
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 40175,
+    "a": 40175
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 285925,
+    "a": 285925
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38900,
+    "a": 155600
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38900,
+    "a": 155600
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 285925,
+    "a": 285925
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284655,
+    "a": 853965
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284655,
+    "a": 853965
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284780,
+    "a": 569560
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38900,
+    "a": 155600
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284650,
+    "a": 1138600
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284780,
+    "a": 569560
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 2,
+    "u": 284650,
+    "a": 569300
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 27976220
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 27976220
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 39030,
+    "a": 39030
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14500,
+    "a": 29000
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 39030,
+    "a": 39030
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38905,
+    "a": 38905
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14505,
+    "a": 14505
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Radiology",
+    "q": null,
+    "u": null,
+    "a": 28489240
+   },
+   {
+    "kind": "section",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 4,
+    "u": 217500,
+    "a": 870000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28770,
+    "a": 86310
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": -28640
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 2447365
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 2447365
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 218775,
+    "a": 2625300
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28645,
+    "a": 85935
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28645,
+    "a": 85935
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 29915,
+    "a": 119660
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 218775,
+    "a": 656325
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217630,
+    "a": 2611560
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217630,
+    "a": 2611560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28770,
+    "a": 86310
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19630,
+    "a": 58890
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217630,
+    "a": 652890
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217505,
+    "a": 435010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28770,
+    "a": 86310
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19630,
+    "a": 39260
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217505,
+    "a": 217505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19505,
+    "a": 58515
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19630,
+    "a": 235560
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 21381925
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 21381925
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 20775,
+    "a": 41550
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 218775,
+    "a": 218775
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217505,
+    "a": 435010
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19500,
+    "a": 39000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": -28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 28640,
+    "a": 114560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Emergency visit, level 4",
+    "q": 12,
+    "u": 217505,
+    "a": -2610060
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28640,
+    "a": 343680
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 20775,
+    "a": 20775
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 20775,
+    "a": 41550
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217630,
+    "a": 217630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 29915,
+    "a": 119660
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19630,
+    "a": 58890
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28645,
+    "a": 85935
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -1545952
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 29373088
+   },
+   {
+    "kind": "section",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31330,
+    "a": 93990
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 10115,
+    "a": 10115
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 353940
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 353940
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12605,
+    "a": 37815
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31205,
+    "a": 93615
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 10115,
+    "a": 40460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 10115,
+    "a": 40460
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "supplies",
+    "q": 2,
+    "u": 12475,
+    "a": 24950
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": -12480
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8970,
+    "a": 26910
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31205,
+    "a": 374460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8970,
+    "a": 107640
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8970,
+    "a": 8970
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 13750,
+    "a": 55000
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12475,
+    "a": 49900
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Anesthesia time, 15 min",
+    "q": 3,
+    "u": 32475,
+    "a": -97425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 4007940
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 4007940
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12475,
+    "a": 24950
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31330,
+    "a": 93990
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12480,
+    "a": 24960
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": -12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12475,
+    "a": 49900
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 10115,
+    "a": 10115
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 10115,
+    "a": 121380
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 10115,
+    "a": 121380
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": -37425
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 13750,
+    "a": 165000
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12605,
+    "a": 37815
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 5721885
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 5721885
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12480,
+    "a": 37440
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12480,
+    "a": 37440
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12605,
+    "a": 50420
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 10115,
+    "a": 10115
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 13750,
+    "a": 165000
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 10115,
+    "a": 10115
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31330,
+    "a": 62660
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 10115,
+    "a": 40460
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 6585600
+   },
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4825,
+    "a": 4825
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1745,
+    "a": 5235
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1745,
+    "a": 5235
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 15295
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 15295
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1750,
+    "a": 7000
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 3085,
+    "a": 12340
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2960,
+    "a": 35520
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4825,
+    "a": 9650
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 12,
+    "u": 1875,
+    "a": 22500
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 12,
+    "u": 1875,
+    "a": 22500
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 12,
+    "u": 1745,
+    "a": 20940
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 4230,
+    "a": 12690
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": -9135
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 4230,
+    "a": 16920
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": 14460
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11990,
+    "a": 11990
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4950,
+    "a": 14850
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11860,
+    "a": 35580
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9135,
+    "a": 18270
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11990,
+    "a": 23980
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 4230,
+    "a": 8460
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 13135,
+    "a": 13135
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1750,
+    "a": 1750
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1750,
+    "a": 1750
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9265,
+    "a": 18530
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 418145
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 418145
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2960,
+    "a": 8880
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1750,
+    "a": 5250
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4950,
+    "a": 4950
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 3020,
+    "a": 3020
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 4230,
+    "a": 4230
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4825,
+    "a": 4825
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 6095,
+    "a": 12190
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9140,
+    "a": 36560
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4820,
+    "a": 9640
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2960,
+    "a": 2960
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 10410,
+    "a": 20820
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 2960,
+    "a": 2960
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Compression sleeves, pair",
+    "q": 12,
+    "u": 11865,
+    "a": -142380
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 11860,
+    "a": 23720
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 515315
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": 1744195
+   },
+   {
+    "kind": "summary",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": 28489240
+   },
+   {
+    "kind": "summary",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 29373088
+   },
+   {
+    "kind": "summary",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 6585600
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 515315
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -3335371
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 667074
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 64039141
+   }
+  ]
+ ]
+}

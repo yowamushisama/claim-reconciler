@@ -1,0 +1,2099 @@
+{
+ "bill": "locked-02-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": true,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 5441880,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 13750,
+   "amount_cents": 55000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12480,
+   "amount_cents": 37440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 10115,
+   "amount_cents": 10115
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12475,
+   "amount_cents": 24950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 13750,
+   "amount_cents": 55000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 10115,
+   "amount_cents": 20230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8970,
+   "amount_cents": 107640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Refund: Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": -26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8970,
+   "amount_cents": 8970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Refund: Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": -37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 13750,
+   "amount_cents": 13750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 13750,
+   "amount_cents": 27500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 13750,
+   "amount_cents": 41250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12480,
+   "amount_cents": 37440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31330,
+   "amount_cents": 93990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31330,
+   "amount_cents": 93990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8845,
+   "amount_cents": 26535
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Refund: Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": -149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31205,
+   "amount_cents": 93615
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 32475,
+   "amount_cents": 389700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 4,
+   "unit_cents": 32650,
+   "amount_cents": 130600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14325,
+   "amount_cents": 42975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 15600,
+   "amount_cents": 46800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14325,
+   "amount_cents": 171900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Refund: Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": -33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "refund",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Refund: Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32655,
+   "amount_cents": -65310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14455,
+   "amount_cents": 28910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14330,
+   "amount_cents": 57320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14330,
+   "amount_cents": 57320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14455,
+   "amount_cents": 28910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 15165,
+   "amount_cents": 45495
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14330,
+   "amount_cents": 171960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 15165,
+   "amount_cents": 30330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14325,
+   "amount_cents": 171900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 14020,
+   "amount_cents": 28040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13895,
+   "amount_cents": 166740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32780,
+   "amount_cents": 32780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14330,
+   "amount_cents": 57320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 15165,
+   "amount_cents": 45495
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 15600,
+   "amount_cents": 15600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 13750,
+    "a": 55000
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12480,
+    "a": 37440
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 10115,
+    "a": 10115
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12475,
+    "a": 24950
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 13750,
+    "a": 55000
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 10115,
+    "a": 20230
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8970,
+    "a": 107640
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": -26520
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8970,
+    "a": 8970
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1204350
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1204350
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": -37425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 13750,
+    "a": 13750
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 13750,
+    "a": 27500
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 13750,
+    "a": 41250
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12480,
+    "a": 37440
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31330,
+    "a": 93990
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31330,
+    "a": 93990
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8845,
+    "a": 26535
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": -149700
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31205,
+    "a": 93615
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 2126225
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 2126225
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 32475,
+    "a": 389700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 2734325
+   },
+   {
+    "kind": "section",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 4,
+    "u": 32650,
+    "a": 130600
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14325,
+    "a": 42975
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 15600,
+    "a": 46800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14325,
+    "a": 171900
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": -33925
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32655,
+    "a": -65310
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14455,
+    "a": 28910
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14330,
+    "a": 57320
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14330,
+    "a": 57320
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1160175
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1160175
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14455,
+    "a": 28910
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 15165,
+    "a": 45495
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14330,
+    "a": 171960
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 15165,
+    "a": 30330
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14325,
+    "a": 171900
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 14020,
+    "a": 28040
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13895,
+    "a": 166740
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32780,
+    "a": 32780
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14330,
+    "a": 57320
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 15165,
+    "a": 45495
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 15600,
+    "a": 15600
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 2707555
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 2734325
+   },
+   {
+    "kind": "summary",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 2707555
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 5441880
+   }
+  ]
+ ]
+}

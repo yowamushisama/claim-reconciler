@@ -1,0 +1,2169 @@
+{
+ "bill": "locked-06-5p",
+ "pages": 5,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": "grand_total",
+ "expected": "review",
+ "true_total_cents": 6182571,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 12,
+   "unit_cents": 4950,
+   "amount_cents": 59400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9140,
+   "amount_cents": 9140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2955,
+   "amount_cents": 5910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4825,
+   "amount_cents": 9650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 2,
+   "unit_cents": 13135,
+   "amount_cents": 26270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9135,
+   "amount_cents": 18270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 6095,
+   "amount_cents": 6095
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9135,
+   "amount_cents": 18270
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 1745,
+   "amount_cents": 1745
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 2,
+   "unit_cents": 4820,
+   "amount_cents": 9640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 2,
+   "unit_cents": 9140,
+   "amount_cents": 18280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 1,
+   "unit_cents": 3020,
+   "amount_cents": 3020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 3,
+   "unit_cents": 9140,
+   "amount_cents": 27420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 4230,
+   "amount_cents": 8460
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Refund: Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 10410,
+   "amount_cents": -124920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2960,
+   "amount_cents": 35520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9135,
+   "amount_cents": 9135
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 10410,
+   "amount_cents": 41640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 10410,
+   "amount_cents": 41640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": 14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 3085,
+   "amount_cents": 6170
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 2,
+   "unit_cents": 1745,
+   "amount_cents": 3490
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Refund: Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9140,
+   "amount_cents": -36560
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Medical Supplies",
+   "description": "Refund: Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": -11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9265,
+   "amount_cents": 9265
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2955,
+   "amount_cents": 35460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 1,
+   "unit_cents": 3085,
+   "amount_cents": 3085
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11865,
+   "amount_cents": 47460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 1,
+   "unit_cents": 4820,
+   "amount_cents": 4820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 4,
+   "unit_cents": 1745,
+   "amount_cents": 6980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 1,
+   "unit_cents": 11860,
+   "amount_cents": 11860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 4,
+   "unit_cents": 9135,
+   "amount_cents": 36540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 4,
+   "unit_cents": 4820,
+   "amount_cents": 19280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 2955,
+   "amount_cents": 35460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 3,
+   "unit_cents": 2955,
+   "amount_cents": 8865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 2,
+   "unit_cents": 2955,
+   "amount_cents": 5910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9265,
+   "amount_cents": 111180
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 3,
+   "unit_cents": 10410,
+   "amount_cents": 31230
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Medical Supplies",
+   "description": "Refund: Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": -14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 1,
+   "unit_cents": 9140,
+   "amount_cents": 9140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11990,
+   "amount_cents": 35970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 3,
+   "unit_cents": 11990,
+   "amount_cents": 35970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Medical Supplies",
+   "description": "Compression sleeves, pair",
+   "qty": 4,
+   "unit_cents": 11860,
+   "amount_cents": 47440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9135,
+   "amount_cents": 109620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 12,
+   "unit_cents": 4230,
+   "amount_cents": 50760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 29,
+   "section": "Medical Supplies",
+   "description": "Exam gloves, box",
+   "qty": 3,
+   "unit_cents": 1745,
+   "amount_cents": 5235
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 30,
+   "section": "Medical Supplies",
+   "description": "Foley catheter tray",
+   "qty": 12,
+   "unit_cents": 9135,
+   "amount_cents": 109620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Medical Supplies",
+   "description": "IV start kit",
+   "qty": 4,
+   "unit_cents": 2955,
+   "amount_cents": 11820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": 14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Medical Supplies",
+   "description": "Wound dressing, large",
+   "qty": 3,
+   "unit_cents": 4820,
+   "amount_cents": 14460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98880,
+   "amount_cents": 296640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 43655,
+   "amount_cents": 43655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7820,
+   "amount_cents": 7820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3820,
+   "amount_cents": 3820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98750,
+   "amount_cents": 98750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 8965,
+   "amount_cents": 35860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 4,
+   "unit_cents": 8965,
+   "amount_cents": 35860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7820,
+   "amount_cents": 23460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98880,
+   "amount_cents": 98880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 3815,
+   "amount_cents": 11445
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 3815,
+   "amount_cents": 11445
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 3,
+   "unit_cents": 3815,
+   "amount_cents": 11445
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7690,
+   "amount_cents": 92280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42385,
+   "amount_cents": 42385
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98880,
+   "amount_cents": 395520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 12,
+   "unit_cents": 100025,
+   "amount_cents": 1200300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3945,
+   "amount_cents": 15780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Operating Room",
+   "description": "Refund: Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7695,
+   "amount_cents": -23085
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 2,
+   "unit_cents": 43655,
+   "amount_cents": 87310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98880,
+   "amount_cents": 296640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 1,
+   "unit_cents": 3815,
+   "amount_cents": 3815
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98750,
+   "amount_cents": 296250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98880,
+   "amount_cents": 98880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 1,
+   "unit_cents": 98880,
+   "amount_cents": 98880
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Operating Room",
+   "description": "Refund: Suture, absorbable",
+   "qty": 2,
+   "unit_cents": 3815,
+   "amount_cents": -7630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 43655,
+   "amount_cents": 43655
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Operating Room",
+   "description": "Refund: Suture, absorbable",
+   "qty": 12,
+   "unit_cents": 3815,
+   "amount_cents": -45780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Operating Room",
+   "description": "Suture, absorbable",
+   "qty": 4,
+   "unit_cents": 3815,
+   "amount_cents": 15260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 4,
+   "unit_cents": 98750,
+   "amount_cents": 395000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Operating Room",
+   "description": "Operating room time, 15 min",
+   "qty": 3,
+   "unit_cents": 98880,
+   "amount_cents": 296640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 2,
+   "unit_cents": 7695,
+   "amount_cents": 15390
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 12,
+   "unit_cents": 7820,
+   "amount_cents": 93840
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Operating Room",
+   "description": "Refund: Sterile drape set",
+   "qty": 4,
+   "unit_cents": 8965,
+   "amount_cents": -35860
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 3,
+   "unit_cents": 7690,
+   "amount_cents": 23070
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Operating Room",
+   "description": "Sterile drape set",
+   "qty": 1,
+   "unit_cents": 7820,
+   "amount_cents": 7820
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Operating Room",
+   "description": "Surgical pack, general",
+   "qty": 1,
+   "unit_cents": 42380,
+   "amount_cents": 42380
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": null,
+   "description": "Prompt payment discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -318689
+  },
+  {
+   "type": "tax",
+   "pages": [
+    5
+   ],
+   "pos": 5,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 127475
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 12,
+    "u": 4950,
+    "a": 59400
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9140,
+    "a": 9140
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2955,
+    "a": 5910
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4825,
+    "a": 9650
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 2,
+    "u": 13135,
+    "a": 26270
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9135,
+    "a": 18270
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 6095,
+    "a": 6095
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9135,
+    "a": 18270
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 1745,
+    "a": 1745
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 2,
+    "u": 4820,
+    "a": 9640
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 2,
+    "u": 9140,
+    "a": 18280
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 1,
+    "u": 3020,
+    "a": 3020
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 3,
+    "u": 9140,
+    "a": 27420
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 4230,
+    "a": 8460
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Foley catheter tray",
+    "q": 12,
+    "u": 10410,
+    "a": -124920
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2960,
+    "a": 35520
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9135,
+    "a": 9135
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 10410,
+    "a": 41640
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 10410,
+    "a": 41640
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": 14460
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 3085,
+    "a": 6170
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 367610
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 367610
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 2,
+    "u": 1745,
+    "a": 3490
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Foley catheter tray",
+    "q": 4,
+    "u": 9140,
+    "a": -36560
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": -11860
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9265,
+    "a": 9265
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2955,
+    "a": 35460
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 1,
+    "u": 3085,
+    "a": 3085
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11865,
+    "a": 47460
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 1,
+    "u": 4820,
+    "a": 4820
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 4,
+    "u": 1745,
+    "a": 6980
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 1,
+    "u": 11860,
+    "a": 11860
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 4,
+    "u": 9135,
+    "a": 36540
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 4,
+    "u": 4820,
+    "a": 19280
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 2955,
+    "a": 35460
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 3,
+    "u": 2955,
+    "a": 8865
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 2,
+    "u": 2955,
+    "a": 5910
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9265,
+    "a": 111180
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 3,
+    "u": 10410,
+    "a": 31230
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": -14460
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 1,
+    "u": 9140,
+    "a": 9140
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11990,
+    "a": 35970
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 3,
+    "u": 11990,
+    "a": 35970
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "charge",
+    "d": "Compression sleeves, pair",
+    "q": 4,
+    "u": 11860,
+    "a": 47440
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter tray",
+    "q": 12,
+    "u": 9135,
+    "a": 109620
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 12,
+    "u": 4230,
+    "a": 50760
+   },
+   {
+    "kind": "charge",
+    "d": "Exam gloves, box",
+    "q": 3,
+    "u": 1745,
+    "a": 5235
+   },
+   {
+    "kind": "charge",
+    "d": "Foley catheter",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Medical Supplies (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "tray",
+    "q": 12,
+    "u": 9135,
+    "a": 109620
+   },
+   {
+    "kind": "charge",
+    "d": "IV start kit",
+    "q": 4,
+    "u": 2955,
+    "a": 11820
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": 14460
+   },
+   {
+    "kind": "charge",
+    "d": "Wound dressing, large",
+    "q": 3,
+    "u": 4820,
+    "a": 14460
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 1171040
+   },
+   {
+    "kind": "section",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98880,
+    "a": 296640
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 43655,
+    "a": 43655
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7820,
+    "a": 7820
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3820,
+    "a": 3820
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98750,
+    "a": 98750
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 8965,
+    "a": 35860
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 4,
+    "u": 8965,
+    "a": 35860
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7820,
+    "a": 23460
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98880,
+    "a": 98880
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 3815,
+    "a": 11445
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 3815,
+    "a": 11445
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 3,
+    "u": 3815,
+    "a": 11445
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7690,
+    "a": 92280
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42385,
+    "a": 42385
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1738460
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Operating Room (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1738460
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98880,
+    "a": 395520
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 12,
+    "u": 100025,
+    "a": 1200300
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3945,
+    "a": 15780
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Sterile drape set",
+    "q": 3,
+    "u": 7695,
+    "a": -23085
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 2,
+    "u": 43655,
+    "a": 87310
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98880,
+    "a": 296640
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 1,
+    "u": 3815,
+    "a": 3815
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98750,
+    "a": 296250
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98880,
+    "a": 98880
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 1,
+    "u": 98880,
+    "a": 98880
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Suture, absorbable",
+    "q": 2,
+    "u": 3815,
+    "a": -7630
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 43655,
+    "a": 43655
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Suture, absorbable",
+    "q": 12,
+    "u": 3815,
+    "a": -45780
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Suture, absorbable",
+    "q": 4,
+    "u": 3815,
+    "a": 15260
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 4,
+    "u": 98750,
+    "a": 395000
+   },
+   {
+    "kind": "charge",
+    "d": "Operating room time, 15 min",
+    "q": 3,
+    "u": 98880,
+    "a": 296640
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 2,
+    "u": 7695,
+    "a": 15390
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 12,
+    "u": 7820,
+    "a": 93840
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Sterile drape set",
+    "q": 4,
+    "u": 8965,
+    "a": -35860
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 3,
+    "u": 7690,
+    "a": 23070
+   },
+   {
+    "kind": "charge",
+    "d": "Sterile drape set",
+    "q": 1,
+    "u": 7820,
+    "a": 7820
+   },
+   {
+    "kind": "charge",
+    "d": "Surgical pack, general",
+    "q": 1,
+    "u": 42380,
+    "a": 42380
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Operating Room",
+    "q": null,
+    "u": null,
+    "a": 5202745
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Medical Supplies",
+    "q": null,
+    "u": null,
+    "a": 1171040
+   },
+   {
+    "kind": "summary",
+    "d": "Operating Room",
+    "q": null,
+    "u": null,
+    "a": 5202745
+   },
+   {
+    "kind": "discount",
+    "d": "Prompt payment discount",
+    "q": null,
+    "u": null,
+    "a": -318689
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 127475
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 6182572
+   }
+  ]
+ ]
+}
