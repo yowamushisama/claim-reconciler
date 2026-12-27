@@ -12,18 +12,7 @@ near-identical room charges, and $1,485.00 went missing.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Bill PDF] --> L[Lead<br>finds sections and totals]
-    A --> R[Readers<br>copy every line, 5 pages each]
-    L --> C{Checks<br>plain code, no AI}
-    R --> C
-    C -->|everything matches| OK[Accept]
-    C -->|something differs| RR[Read the suspect<br>pages again, once]
-    RR --> C2{Check again}
-    C2 -->|matches| OK
-    C2 -->|still differs| H[Send to a person<br>with page and amount]
-```
+![AI reads the pages, plain code checks the sums, suspect pages are read again, and a person sees what still differs](docs/diagrams/overview.svg)
 
 The rules that matter:
 
@@ -57,7 +46,30 @@ so it cannot notice a mistake that still adds up.
 ## Results
 
 <!-- results -->
-The final test on 20 unseen bills is running. Results will be published here, good or bad.
+20 new bills (430 pages, 10,111 billed lines), run once after the code was frozen and the bills were committed. The
+comparison is the same model (Claude Haiku 5.5) and the same instructions, with every page in a single prompt.
+
+| | Claim Reconciler | Single prompt |
+|---|---|---|
+| Good bills rebuilt with every line right | **15 of 16** | 9 of 16 |
+| of these: 5 pages | 6 of 6 | 6 of 6 |
+| of these: 20 pages | 6 of 6 | 3 of 6 |
+| of these: 50 pages | 3 of 4 | 0 of 4 |
+| Bills with a wrong total sent to a person | **4 of 4** | 3 of 4 (1 did not finish) |
+| Good bills sent to a person because of a misread | **0** | 4 |
+| Accepted with a wrong line | 1 | 1 |
+| Bills it could not finish | **0** | 3 |
+| Tokens per 100 pages | 723,369 | 554,352 |
+| List price per 100 pages | $0.30 | $0.52 |
+
+- **The one miss:** on a 50-page bill, "Complete blood count" was read as "Complete blood count count". The amount was
+  right, so the sums matched.
+- **The single prompt's three unfinished bills** were 50 pages long. Its replies did not cover the pages it was given,
+  even after a second try. The one bill it wrongly accepted had 94 lines placed on the wrong page.
+- **The single prompt costs more despite using fewer tokens** because prompts over 100,000 tokens are charged at a
+  higher rate. The runs used a Claude subscription, so these are list prices, not money spent.
+- Line-by-line scores are in `evals/results/locked.json`. Development results, which flatter the system because it was
+  tuned on those bills, are in `evals/results/dev.json`.
 <!-- /results -->
 
 ## Upload a bill
@@ -73,7 +85,7 @@ Use a made-up bill, or one with every personal detail removed. The results above
 
 ## Limits
 
-- Sums only check numbers. A shortened description, or two errors that cancel out, can still pass.
+- Sums only check numbers. A misread description, or two errors that cancel out, can still pass.
 - Every bill is synthetic. It has not been tested on real bills, and no patient data is used.
 - It reads clean pages and simulated office scans. Handwriting and photos are untested.
 
