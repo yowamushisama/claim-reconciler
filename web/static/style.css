@@ -49,6 +49,8 @@ h1 { font-size:clamp(2.2rem,5vw,3.7rem); font-weight:780; line-height:1.03; lett
 .fork span { background:var(--carbon-deep); } .fork .no { background:var(--marker); color:var(--ink); }
 .steps li > p:last-child { font-size:.97rem; }
 
+.deeper { margin-top:26px; } .deeper a { color:var(--carbon); font-weight:650; text-underline-offset:5px; }
+
 /* Verdict: two totals that either meet or do not */
 .top { background:var(--carbon); color:#fff; padding:clamp(36px,5vw,60px) 0 38px; }
 .top :focus-visible { outline-color:var(--marker); }

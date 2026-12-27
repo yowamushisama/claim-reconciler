@@ -2,7 +2,7 @@
 
 AI reads a long hospital bill line by line. Plain math checks every line against the printed total, to the cent.
 
-**[Try the live demo](https://claim-reconciler.vercel.app)**
+**[Try the live demo](https://claim-reconciler.vercel.app)** | **[How it works, in depth](docs/architecture.md)**
 
 ## The problem
 
@@ -88,7 +88,7 @@ Use a made-up bill, or one with every personal detail removed. The results above
 | `evals/` | Scores every line against the answers |
 | `web/` | The demo site and its saved examples |
 | `tests/` | Tests, including bills worked out by hand |
-| `docs/` | The build plan |
+| `docs/` | The full explanation with diagrams, and the original build plan |
 
 ## Run it
 
