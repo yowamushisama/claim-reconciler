@@ -78,7 +78,7 @@ comparison is the same model (Claude Haiku 5.5) and the same instructions, with 
 |---|---|---|
 | Start | `web.app` with `GROQ_API_KEY` set | `web.local` with Claude Code signed in |
 | Read by | Qwen 3.8 27B on Groq's free plan | Claude Haiku 5.5, the full pipeline |
-| Accepts | one PNG, JPG or WebP page, up to about 50 lines | PDF or image, up to 10 pages |
+| Accepts | a complete one-page bill as PNG, JPG or WebP, up to about 40 lines | PDF or image, up to 10 pages |
 | Keeps the file | no | in `runs/uploads/` |
 
 Use a made-up bill, or one with every personal detail removed. The results above were measured with Claude, not Qwen.

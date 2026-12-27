@@ -286,7 +286,7 @@ $("undo").onclick = () => { edits.clear(); showPage(); recheck(); };
       b.onclick = askForFile;
       $("bills").append(b);
       $("file").accept = full ? ".pdf,.png,.jpg,.jpeg,.webp" : ".png,.jpg,.jpeg,.webp";
-      $("file-label").textContent = full ? "Choose a bill: PDF, PNG, JPG or WebP, up to 10 pages" : "Choose a photo or scan of one bill page: PNG, JPG or WebP";
+      $("file-label").textContent = full ? "Choose a bill: PDF, PNG, JPG or WebP, up to 10 pages" : "Choose a photo or scan of a complete one-page bill: PNG, JPG or WebP";
       $("file-note").textContent = "Use a made-up bill, or one with every personal detail removed. " +
         (full ? "The pages are sent to Claude to be read." : "The image is sent to Groq to be read by a free AI model (Qwen 3.8), not the Claude model used for the bills above. This site does not store it.");
       $("saved").textContent = "The three example bills are saved results. Uploaded bills are read live.";
