@@ -1,0 +1,1954 @@
+{
+ "bill": "dev-01-5p",
+ "pages": 5,
+ "layout": "A",
+ "noisy": false,
+ "misprinted": null,
+ "expected": "accept",
+ "true_total_cents": 21543145,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1,
+    2
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Refund: Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": -42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 12,
+   "unit_cents": 38900,
+   "amount_cents": 466800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38905,
+   "amount_cents": 116715
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 3,
+   "unit_cents": 284780,
+   "amount_cents": 854340
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71225,
+   "amount_cents": 71225
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 72500,
+   "amount_cents": 72500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14505,
+   "amount_cents": 29010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 15775,
+   "amount_cents": 15775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14630,
+   "amount_cents": 29260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 12,
+   "unit_cents": 39030,
+   "amount_cents": 468360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71225,
+   "amount_cents": 213675
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 71225,
+   "amount_cents": 213675
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284780,
+   "amount_cents": 284780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284780,
+   "amount_cents": 284780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 2,
+   "unit_cents": 38900,
+   "amount_cents": 77800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 1,
+   "unit_cents": 71230,
+   "amount_cents": 71230
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 2,
+   "unit_cents": 14630,
+   "amount_cents": 29260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 1,
+   "unit_cents": 38900,
+   "amount_cents": 38900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 3,
+   "unit_cents": 14500,
+   "amount_cents": 43500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14630,
+   "amount_cents": 14630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 4,
+   "unit_cents": 14505,
+   "amount_cents": 58020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Radiology",
+   "description": "Portable X-ray fee",
+   "qty": 1,
+   "unit_cents": 14500,
+   "amount_cents": 14500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 38900,
+   "amount_cents": 116700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 284655,
+   "amount_cents": 1138620
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 72500,
+   "amount_cents": 290000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 4,
+   "unit_cents": 72500,
+   "amount_cents": 290000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 2,
+   "unit_cents": 71225,
+   "amount_cents": 142450
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 285925,
+   "amount_cents": 1143700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 4,
+   "unit_cents": 285925,
+   "amount_cents": 1143700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284655,
+   "amount_cents": 284655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 4,
+   "unit_cents": 38900,
+   "amount_cents": 155600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Radiology",
+   "description": "Ultrasound, limited",
+   "qty": 12,
+   "unit_cents": 71225,
+   "amount_cents": 854700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 12,
+   "unit_cents": 284650,
+   "amount_cents": 3415800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Radiology",
+   "description": "CT abdomen with contrast",
+   "qty": 1,
+   "unit_cents": 284650,
+   "amount_cents": 284650
+  },
+  {
+   "type": "refund",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Radiology",
+   "description": "Refund: Ultrasound, limited",
+   "qty": 3,
+   "unit_cents": 72500,
+   "amount_cents": -217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Radiology",
+   "description": "Chest X-ray, 2 views",
+   "qty": 3,
+   "unit_cents": 39030,
+   "amount_cents": 117090
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": -42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Room and Board",
+    "q": null,
+    "u": null,
+    "a": 5154345
+   },
+   {
+    "kind": "section",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 12,
+    "u": 38900,
+    "a": 466800
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38905,
+    "a": 116715
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 3,
+    "u": 284780,
+    "a": 854340
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71225,
+    "a": 71225
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 72500,
+    "a": 72500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14505,
+    "a": 29010
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 15775,
+    "a": 15775
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14630,
+    "a": 29260
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 12,
+    "u": 39030,
+    "a": 468360
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71225,
+    "a": 213675
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 3,
+    "u": 71225,
+    "a": 213675
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284780,
+    "a": 284780
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284780,
+    "a": 284780
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 2,
+    "u": 38900,
+    "a": 77800
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 1,
+    "u": 71230,
+    "a": 71230
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 3527025
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Radiology (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 3527025
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 2,
+    "u": 14630,
+    "a": 29260
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 1,
+    "u": 38900,
+    "a": 38900
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 3,
+    "u": 14500,
+    "a": 43500
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14630,
+    "a": 14630
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 4,
+    "u": 14505,
+    "a": 58020
+   },
+   {
+    "kind": "charge",
+    "d": "Portable X-ray fee",
+    "q": 1,
+    "u": 14500,
+    "a": 14500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 38900,
+    "a": 116700
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 284655,
+    "a": 1138620
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 72500,
+    "a": 290000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 4,
+    "u": 72500,
+    "a": 290000
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 2,
+    "u": 71225,
+    "a": 142450
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 285925,
+    "a": 1143700
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 4,
+    "u": 285925,
+    "a": 1143700
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284655,
+    "a": 284655
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 4,
+    "u": 38900,
+    "a": 155600
+   },
+   {
+    "kind": "charge",
+    "d": "Ultrasound, limited",
+    "q": 12,
+    "u": 71225,
+    "a": 854700
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 12,
+    "u": 284650,
+    "a": 3415800
+   },
+   {
+    "kind": "charge",
+    "d": "CT abdomen with contrast",
+    "q": 1,
+    "u": 284650,
+    "a": 284650
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Ultrasound, limited",
+    "q": 3,
+    "u": 72500,
+    "a": -217500
+   },
+   {
+    "kind": "charge",
+    "d": "Chest X-ray, 2 views",
+    "q": 3,
+    "u": 39030,
+    "a": 117090
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Radiology",
+    "q": null,
+    "u": null,
+    "a": 16388800
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": 5154345
+   },
+   {
+    "kind": "summary",
+    "d": "Radiology",
+    "q": null,
+    "u": null,
+    "a": 16388800
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 21543145
+   }
+  ]
+ ]
+}

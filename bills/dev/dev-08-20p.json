@@ -1,0 +1,10056 @@
+{
+ "bill": "dev-08-20p",
+ "pages": 20,
+ "layout": "B",
+ "noisy": false,
+ "misprinted": "grand_total",
+ "expected": "review",
+ "true_total_cents": 44048896,
+ "rows": [
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 2,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3420,
+   "amount_cents": 10260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 3140,
+   "amount_cents": 6280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1995,
+   "amount_cents": 1995
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 3420,
+   "amount_cents": 6840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11980,
+   "amount_cents": 11980
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1870,
+   "amount_cents": 22440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3425,
+   "amount_cents": 3425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3425,
+   "amount_cents": 3425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11975,
+   "amount_cents": 23950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": 9420
+  },
+  {
+   "type": "refund",
+   "pages": [
+    1
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Refund: Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 13250,
+   "amount_cents": -53000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 1865,
+   "amount_cents": 5595
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1995,
+   "amount_cents": 3990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1865,
+   "amount_cents": 7460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 27,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    1
+   ],
+   "pos": 28,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1865,
+   "amount_cents": 7460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1995,
+   "amount_cents": 3990
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3425,
+   "amount_cents": 3425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3425,
+   "amount_cents": 3425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "refund",
+   "pages": [
+    2
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Refund: Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1995,
+   "amount_cents": -1995
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 11975,
+   "amount_cents": 35925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11975,
+   "amount_cents": 23950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 12105,
+   "amount_cents": 48420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 12,
+   "unit_cents": 3425,
+   "amount_cents": 41100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 11975,
+   "amount_cents": 35925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 13250,
+   "amount_cents": 159000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 4695,
+   "amount_cents": 9390
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 27,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1865,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 28,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2
+   ],
+   "pos": 29,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    2,
+    3
+   ],
+   "pos": 30,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1865,
+   "amount_cents": 7460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11980,
+   "amount_cents": 47920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3550,
+   "amount_cents": 3550
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3425,
+   "amount_cents": 13700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3425,
+   "amount_cents": 13700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 12,
+   "unit_cents": 12105,
+   "amount_cents": 145260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 3140,
+   "amount_cents": 3140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1995,
+   "amount_cents": 1995
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 3140,
+   "amount_cents": 37680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 4695,
+   "amount_cents": 14085
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 4,
+   "unit_cents": 11975,
+   "amount_cents": 47900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 12105,
+   "amount_cents": 36315
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3420,
+   "amount_cents": 10260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 27,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 4695,
+   "amount_cents": 4695
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 28,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    3
+   ],
+   "pos": 29,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1870,
+   "amount_cents": 22440
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 2,
+   "unit_cents": 1865,
+   "amount_cents": 3730
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 5,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 6,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 7,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 4695,
+   "amount_cents": 9390
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 8,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 9,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 11975,
+   "amount_cents": 35925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 10,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 11,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 12,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 3,
+   "unit_cents": 13250,
+   "amount_cents": 39750
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 13,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 3,
+   "unit_cents": 3140,
+   "amount_cents": 9420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 14,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 15,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1865,
+   "amount_cents": 22380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 16,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1865,
+   "amount_cents": 1865
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 17,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3425,
+   "amount_cents": 10275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 18,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 3,
+   "unit_cents": 3425,
+   "amount_cents": 10275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 19,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 20,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 4,
+   "unit_cents": 3420,
+   "amount_cents": 13680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 21,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 12105,
+   "amount_cents": 12105
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 22,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 23,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 12,
+   "unit_cents": 1995,
+   "amount_cents": 23940
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 24,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 4,
+   "unit_cents": 1870,
+   "amount_cents": 7480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 25,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11975,
+   "amount_cents": 23950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 26,
+   "section": "Respiratory Care",
+   "description": "Oxygen, per hour",
+   "qty": 1,
+   "unit_cents": 1870,
+   "amount_cents": 1870
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 27,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 1,
+   "unit_cents": 3420,
+   "amount_cents": 3420
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 28,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11975,
+   "amount_cents": 11975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4
+   ],
+   "pos": 29,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 2,
+   "unit_cents": 11975,
+   "amount_cents": 23950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    4,
+    5
+   ],
+   "pos": 30,
+   "section": "Respiratory Care",
+   "description": "Incentive spirometer",
+   "qty": 2,
+   "unit_cents": 3420,
+   "amount_cents": 6840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 3,
+   "section": "Respiratory Care",
+   "description": "Nebulizer treatment",
+   "qty": 1,
+   "unit_cents": 11980,
+   "amount_cents": 11980
+  },
+  {
+   "type": "discount",
+   "pages": [
+    5
+   ],
+   "pos": 4,
+   "section": "Respiratory Care",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -79347
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14325,
+   "amount_cents": 42975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14455,
+   "amount_cents": 43365
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32780,
+   "amount_cents": 65560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14325,
+   "amount_cents": 57300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32650,
+   "amount_cents": 97950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    5
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "refund",
+   "pages": [
+    5
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Refund: Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": -14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14455,
+   "amount_cents": 43365
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14455,
+   "amount_cents": 43365
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32650,
+   "amount_cents": 65300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14455,
+   "amount_cents": 14455
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 15600,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 13890,
+   "amount_cents": 27780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14330,
+   "amount_cents": 28660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 14325,
+   "amount_cents": 42975
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 15600,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 14020,
+   "amount_cents": 28040
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 15165,
+   "amount_cents": 45495
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13895,
+   "amount_cents": 41685
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 14020,
+   "amount_cents": 168240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 15165,
+   "amount_cents": 60660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6
+   ],
+   "pos": 29,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    6,
+    7
+   ],
+   "pos": 30,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32780,
+   "amount_cents": 393360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13890,
+   "amount_cents": 55560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 15600,
+   "amount_cents": 15600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32780,
+   "amount_cents": 65560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 13890,
+   "amount_cents": 27780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 13890,
+   "amount_cents": 27780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 32655,
+   "amount_cents": 97965
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32655,
+   "amount_cents": 32655
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14325,
+   "amount_cents": 14325
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 14020,
+   "amount_cents": 14020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32655,
+   "amount_cents": 65310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    7
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 32655,
+   "amount_cents": 65310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13890,
+   "amount_cents": 41670
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 12,
+   "unit_cents": 14325,
+   "amount_cents": 171900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13895,
+   "amount_cents": 13895
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 14020,
+   "amount_cents": 56080
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 14020,
+   "amount_cents": 14020
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14330,
+   "amount_cents": 14330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 11,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32780,
+   "amount_cents": 32780
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 12,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 13,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 2,
+   "unit_cents": 14325,
+   "amount_cents": 28650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 14,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 15,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 3,
+   "unit_cents": 15600,
+   "amount_cents": 46800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 16,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 4,
+   "unit_cents": 14330,
+   "amount_cents": 57320
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 17,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 15165,
+   "amount_cents": 45495
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 18,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 4,
+   "unit_cents": 13895,
+   "amount_cents": 55580
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 19,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 32650,
+   "amount_cents": 32650
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 20,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 21,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 22,
+   "section": "Physical Therapy",
+   "description": "Therapeutic exercise, 15 min",
+   "qty": 1,
+   "unit_cents": 14455,
+   "amount_cents": 14455
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 23,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 24,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 13890,
+   "amount_cents": 13890
+  },
+  {
+   "type": "refund",
+   "pages": [
+    8
+   ],
+   "pos": 25,
+   "section": "Physical Therapy",
+   "description": "Refund: Gait training, 15 min",
+   "qty": 3,
+   "unit_cents": 13895,
+   "amount_cents": -41685
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 26,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 33925,
+   "amount_cents": 407100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 27,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 1,
+   "unit_cents": 15165,
+   "amount_cents": 15165
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 28,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 13890,
+   "amount_cents": 166680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8
+   ],
+   "pos": 29,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 33925,
+   "amount_cents": 407100
+  },
+  {
+   "type": "charge",
+   "pages": [
+    8,
+    9
+   ],
+   "pos": 30,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32780,
+   "amount_cents": 393360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 3,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 1,
+   "unit_cents": 33925,
+   "amount_cents": 33925
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 4,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 2,
+   "unit_cents": 33925,
+   "amount_cents": 67850
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 5,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 33925,
+   "amount_cents": 101775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 6,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 3,
+   "unit_cents": 33925,
+   "amount_cents": 101775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 7,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 12,
+   "unit_cents": 14020,
+   "amount_cents": 168240
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 8,
+   "section": "Physical Therapy",
+   "description": "Gait training, 15 min",
+   "qty": 2,
+   "unit_cents": 15165,
+   "amount_cents": 30330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 9,
+   "section": "Physical Therapy",
+   "description": "Evaluation, moderate complexity",
+   "qty": 12,
+   "unit_cents": 32650,
+   "amount_cents": 391800
+  },
+  {
+   "type": "discount",
+   "pages": [
+    9
+   ],
+   "pos": 10,
+   "section": "Physical Therapy",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -381341
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": 35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12480,
+   "amount_cents": 49920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": 374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12605,
+   "amount_cents": 151260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31205,
+   "amount_cents": 31205
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31330,
+   "amount_cents": 31330
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12480,
+   "amount_cents": 149760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12480,
+   "amount_cents": 149760
+  },
+  {
+   "type": "charge",
+   "pages": [
+    9
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 12,
+   "unit_cents": 12475,
+   "amount_cents": 149700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 13750,
+   "amount_cents": 41250
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8845,
+   "amount_cents": 26535
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 10115,
+   "amount_cents": 121380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12480,
+   "amount_cents": 24960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12480,
+   "amount_cents": 24960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12475,
+   "amount_cents": 49900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31205,
+   "amount_cents": 374460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31205,
+   "amount_cents": 374460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12475,
+   "amount_cents": 49900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 10115,
+   "amount_cents": 121380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 10115,
+   "amount_cents": 121380
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 32475,
+   "amount_cents": 129900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    10
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12480,
+   "amount_cents": 49920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8970,
+   "amount_cents": 8970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 3,
+   "unit_cents": 12475,
+   "amount_cents": 37425
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 32475,
+   "amount_cents": 389700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 32475,
+   "amount_cents": 129900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8970,
+   "amount_cents": 17940
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8845,
+   "amount_cents": 17690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8845,
+   "amount_cents": 17690
+  },
+  {
+   "type": "refund",
+   "pages": [
+    11
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Refund: Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31205,
+   "amount_cents": -62410
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31205,
+   "amount_cents": 93615
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12475,
+   "amount_cents": 12475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8845,
+   "amount_cents": 26535
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8970,
+   "amount_cents": 8970
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12475,
+   "amount_cents": 24950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12605,
+   "amount_cents": 25210
+  },
+  {
+   "type": "charge",
+   "pages": [
+    11
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31330,
+   "amount_cents": 375960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 32475,
+   "amount_cents": 32475
+  },
+  {
+   "type": "refund",
+   "pages": [
+    12
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Refund: Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8840,
+   "amount_cents": -35360
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12480,
+   "amount_cents": 49920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 12480,
+   "amount_cents": 49920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 32475,
+   "amount_cents": 389700
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 8970,
+   "amount_cents": 35880
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31205,
+   "amount_cents": 374460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 32475,
+   "amount_cents": 129900
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31330,
+   "amount_cents": 62660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8840,
+   "amount_cents": 26520
+  },
+  {
+   "type": "refund",
+   "pages": [
+    12
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Refund: Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31200,
+   "amount_cents": -374400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 19,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 2,
+   "unit_cents": 12605,
+   "amount_cents": 25210
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 20,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12605,
+   "amount_cents": 12605
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 21,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 32475,
+   "amount_cents": 64950
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 22,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 12,
+   "unit_cents": 31330,
+   "amount_cents": 375960
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 23,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 4,
+   "unit_cents": 10115,
+   "amount_cents": 40460
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 24,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 3,
+   "unit_cents": 31200,
+   "amount_cents": 93600
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 25,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 26,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8845,
+   "amount_cents": 106140
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 27,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 4,
+   "unit_cents": 13750,
+   "amount_cents": 55000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 28,
+   "section": "Anesthesia",
+   "description": "Airway supplies",
+   "qty": 1,
+   "unit_cents": 12480,
+   "amount_cents": 12480
+  },
+  {
+   "type": "charge",
+   "pages": [
+    12
+   ],
+   "pos": 29,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": 124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 3,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8845,
+   "amount_cents": 17690
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 4,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 12,
+   "unit_cents": 8840,
+   "amount_cents": 106080
+  },
+  {
+   "type": "refund",
+   "pages": [
+    13
+   ],
+   "pos": 5,
+   "section": "Anesthesia",
+   "description": "Refund: Anesthesia time, 15 min",
+   "qty": 4,
+   "unit_cents": 31200,
+   "amount_cents": -124800
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 6,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 7,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 2,
+   "unit_cents": 8840,
+   "amount_cents": 17680
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 8,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 9,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8845,
+   "amount_cents": 8845
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 10,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 11,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 31200,
+   "amount_cents": 31200
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 12,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 32475,
+   "amount_cents": 32475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 13,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 1,
+   "unit_cents": 32475,
+   "amount_cents": 32475
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 14,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 15,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "refund",
+   "pages": [
+    13
+   ],
+   "pos": 16,
+   "section": "Anesthesia",
+   "description": "Refund: Propofol 200 mg vial",
+   "qty": 3,
+   "unit_cents": 8970,
+   "amount_cents": -26910
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 17,
+   "section": "Anesthesia",
+   "description": "Anesthesia time, 15 min",
+   "qty": 2,
+   "unit_cents": 31200,
+   "amount_cents": 62400
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 18,
+   "section": "Anesthesia",
+   "description": "Propofol 200 mg vial",
+   "qty": 1,
+   "unit_cents": 8840,
+   "amount_cents": 8840
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    13
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    14
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": 148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "refund",
+   "pages": [
+    15
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": -148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    15
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "refund",
+   "pages": [
+    16
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Refund: Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148630,
+   "amount_cents": -148630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    16
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 3,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 4,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 5,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148505,
+   "amount_cents": 148505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 6,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 7,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 8,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 9,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 10,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 11,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 12,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 13,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 14,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "refund",
+   "pages": [
+    17
+   ],
+   "pos": 15,
+   "section": "Room and Board",
+   "description": "Refund: Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": -42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 16,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 17,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 18,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 43275,
+   "amount_cents": 43275
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 19,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 20,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 21,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 148500,
+   "amount_cents": 148500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 22,
+   "section": "Room and Board",
+   "description": "Semi-private room, daily rate",
+   "qty": 1,
+   "unit_cents": 149775,
+   "amount_cents": 149775
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 23,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 24,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42130,
+   "amount_cents": 42130
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 25,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 26,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42005,
+   "amount_cents": 42005
+  },
+  {
+   "type": "charge",
+   "pages": [
+    17
+   ],
+   "pos": 27,
+   "section": "Room and Board",
+   "description": "Telemetry monitoring, per day",
+   "qty": 1,
+   "unit_cents": 42000,
+   "amount_cents": 42000
+  },
+  {
+   "type": "discount",
+   "pages": [
+    17
+   ],
+   "pos": 28,
+   "section": "Room and Board",
+   "description": "Contract discount",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": -482579
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 2,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19630,
+   "amount_cents": 39260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 218775,
+   "amount_cents": 2625300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19505,
+   "amount_cents": 234060
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 29915,
+   "amount_cents": 29915
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28770,
+   "amount_cents": 57540
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 2,
+   "unit_cents": 28640,
+   "amount_cents": 57280
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19630,
+   "amount_cents": 19630
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28770,
+   "amount_cents": 86310
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18
+   ],
+   "pos": 29,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19630,
+   "amount_cents": 39260
+  },
+  {
+   "type": "charge",
+   "pages": [
+    18,
+    19
+   ],
+   "pos": 30,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 3,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 19500,
+   "amount_cents": 234000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 4,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 5,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19505,
+   "amount_cents": 19505
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 6,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28640,
+   "amount_cents": 28640
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 7,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 8,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 1,
+   "unit_cents": 19500,
+   "amount_cents": 19500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 9,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217630,
+   "amount_cents": 2611560
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 10,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 11,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28645,
+   "amount_cents": 28645
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 12,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 12,
+   "unit_cents": 217500,
+   "amount_cents": 2610000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 13,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217505,
+   "amount_cents": 652515
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 14,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 4,
+   "unit_cents": 29915,
+   "amount_cents": 119660
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 15,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 16,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19505,
+   "amount_cents": 39010
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 17,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 3,
+   "unit_cents": 217500,
+   "amount_cents": 652500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 18,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 2,
+   "unit_cents": 19500,
+   "amount_cents": 39000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 19,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 3,
+   "unit_cents": 19500,
+   "amount_cents": 58500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 20,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 1,
+   "unit_cents": 217500,
+   "amount_cents": 217500
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 21,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28645,
+   "amount_cents": 343740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 22,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 12,
+   "unit_cents": 28645,
+   "amount_cents": 343740
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 23,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 12,
+   "unit_cents": 20775,
+   "amount_cents": 249300
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 24,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 25,
+   "section": "Emergency Services",
+   "description": "Triage fee",
+   "qty": 4,
+   "unit_cents": 19500,
+   "amount_cents": 78000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 26,
+   "section": "Emergency Services",
+   "description": "Emergency visit, level 4",
+   "qty": 2,
+   "unit_cents": 217500,
+   "amount_cents": 435000
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 27,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 1,
+   "unit_cents": 28770,
+   "amount_cents": 28770
+  },
+  {
+   "type": "charge",
+   "pages": [
+    19
+   ],
+   "pos": 28,
+   "section": "Emergency Services",
+   "description": "IV push, initial",
+   "qty": 3,
+   "unit_cents": 28640,
+   "amount_cents": 85920
+  },
+  {
+   "type": "tax",
+   "pages": [
+    20
+   ],
+   "pos": 7,
+   "section": null,
+   "description": "State health care tax",
+   "qty": null,
+   "unit_cents": null,
+   "amount_cents": 863703
+  }
+ ],
+ "printed": [
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3420,
+    "a": 10260
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 3140,
+    "a": 6280
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1995,
+    "a": 1995
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 3420,
+    "a": 6840
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11980,
+    "a": 11980
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1870,
+    "a": 22440
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3425,
+    "a": 3425
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3425,
+    "a": 3425
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11975,
+    "a": 23950
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": 9420
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Nebulizer treatment",
+    "q": 4,
+    "u": 13250,
+    "a": -53000
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 1865,
+    "a": 5595
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1995,
+    "a": 3990
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1865,
+    "a": 7460
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1865,
+    "a": 7460
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 213365
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 213365
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1995,
+    "a": 3990
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3425,
+    "a": 3425
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3425,
+    "a": 3425
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Oxygen, per hour",
+    "q": 1,
+    "u": 1995,
+    "a": -1995
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 11975,
+    "a": 35925
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11975,
+    "a": 23950
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 12105,
+    "a": 48420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 12,
+    "u": 3425,
+    "a": 41100
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 11975,
+    "a": 35925
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 13250,
+    "a": 159000
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 4695,
+    "a": 9390
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1865,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "hour",
+    "q": 4,
+    "u": 1865,
+    "a": 7460
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11980,
+    "a": 47920
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3550,
+    "a": 3550
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3425,
+    "a": 13700
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3425,
+    "a": 13700
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 12,
+    "u": 12105,
+    "a": 145260
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 3140,
+    "a": 3140
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1995,
+    "a": 1995
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 3140,
+    "a": 37680
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 4695,
+    "a": 14085
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 4,
+    "u": 11975,
+    "a": 47900
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 12105,
+    "a": 36315
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3420,
+    "a": 10260
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 4695,
+    "a": 4695
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1870,
+    "a": 22440
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1231865
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1231865
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 2,
+    "u": 1865,
+    "a": 3730
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 2,
+    "u": 4695,
+    "a": 9390
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 11975,
+    "a": 35925
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 3,
+    "u": 13250,
+    "a": 39750
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 3,
+    "u": 3140,
+    "a": 9420
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1865,
+    "a": 22380
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1865,
+    "a": 1865
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3425,
+    "a": 10275
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 3,
+    "u": 3425,
+    "a": 10275
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 4,
+    "u": 3420,
+    "a": 13680
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 12105,
+    "a": 12105
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 12,
+    "u": 1995,
+    "a": 23940
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 4,
+    "u": 1870,
+    "a": 7480
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11975,
+    "a": 23950
+   },
+   {
+    "kind": "charge",
+    "d": "Oxygen, per hour",
+    "q": 1,
+    "u": 1870,
+    "a": 1870
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive spirometer",
+    "q": 1,
+    "u": 3420,
+    "a": 3420
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11975,
+    "a": 11975
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 2,
+    "u": 11975,
+    "a": 23950
+   },
+   {
+    "kind": "charge",
+    "d": "Incentive",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Respiratory Care (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "spirometer",
+    "q": 2,
+    "u": 3420,
+    "a": 6840
+   },
+   {
+    "kind": "charge",
+    "d": "Nebulizer treatment",
+    "q": 1,
+    "u": 11980,
+    "a": 11980
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -79347
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": 1507603
+   },
+   {
+    "kind": "section",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14325,
+    "a": 42975
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14455,
+    "a": 43365
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32780,
+    "a": 65560
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14325,
+    "a": 57300
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32650,
+    "a": 97950
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": -14325
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1122615
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1122615
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14455,
+    "a": 43365
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14455,
+    "a": 43365
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32650,
+    "a": 65300
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14455,
+    "a": 14455
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 15600,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 13890,
+    "a": 27780
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14330,
+    "a": 28660
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 14325,
+    "a": 42975
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 15600,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 14020,
+    "a": 28040
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 15165,
+    "a": 45495
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13895,
+    "a": 41685
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 14020,
+    "a": 168240
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 15165,
+    "a": 60660
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32780,
+    "a": 393360
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13890,
+    "a": 55560
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 15600,
+    "a": 15600
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32780,
+    "a": 65560
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 13890,
+    "a": 27780
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 13890,
+    "a": 27780
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 32655,
+    "a": 97965
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32655,
+    "a": 32655
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14325,
+    "a": 14325
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 14020,
+    "a": 14020
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32655,
+    "a": 65310
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 32655,
+    "a": 65310
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 4569235
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 4569235
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 13890,
+    "a": 41670
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 12,
+    "u": 14325,
+    "a": 171900
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13895,
+    "a": 13895
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 14020,
+    "a": 56080
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 14020,
+    "a": 14020
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14330,
+    "a": 14330
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32780,
+    "a": 32780
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 2,
+    "u": 14325,
+    "a": 28650
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 3,
+    "u": 15600,
+    "a": 46800
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 4,
+    "u": 14330,
+    "a": 57320
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 3,
+    "u": 15165,
+    "a": 45495
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 4,
+    "u": 13895,
+    "a": 55580
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 32650,
+    "a": 32650
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Therapeutic exercise, 15 min",
+    "q": 1,
+    "u": 14455,
+    "a": 14455
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 13890,
+    "a": 13890
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Gait training, 15 min",
+    "q": 3,
+    "u": 13895,
+    "a": -41685
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 33925,
+    "a": 407100
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 1,
+    "u": 15165,
+    "a": 15165
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 13890,
+    "a": 166680
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 33925,
+    "a": 407100
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Physical Therapy (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "complexity",
+    "q": 12,
+    "u": 32780,
+    "a": 393360
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 1,
+    "u": 33925,
+    "a": 33925
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 2,
+    "u": 33925,
+    "a": 67850
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 33925,
+    "a": 101775
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 3,
+    "u": 33925,
+    "a": 101775
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 12,
+    "u": 14020,
+    "a": 168240
+   },
+   {
+    "kind": "charge",
+    "d": "Gait training, 15 min",
+    "q": 2,
+    "u": 15165,
+    "a": 30330
+   },
+   {
+    "kind": "charge",
+    "d": "Evaluation, moderate complexity",
+    "q": 12,
+    "u": 32650,
+    "a": 391800
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -381341
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 7245479
+   },
+   {
+    "kind": "section",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": 35360
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12480,
+    "a": 49920
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": 374400
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12605,
+    "a": 151260
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31205,
+    "a": 31205
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31330,
+    "a": 31330
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12480,
+    "a": 149760
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12480,
+    "a": 149760
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 1522055
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 1522055
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 12,
+    "u": 12475,
+    "a": 149700
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 13750,
+    "a": 41250
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8845,
+    "a": 26535
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 10115,
+    "a": 121380
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12480,
+    "a": 24960
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12480,
+    "a": 24960
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12475,
+    "a": 49900
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31205,
+    "a": 374460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31205,
+    "a": 374460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12475,
+    "a": 49900
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 10115,
+    "a": 121380
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 10115,
+    "a": 121380
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 32475,
+    "a": 129900
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 3664295
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 3664295
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12480,
+    "a": 49920
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8970,
+    "a": 8970
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 3,
+    "u": 12475,
+    "a": 37425
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 32475,
+    "a": 389700
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 32475,
+    "a": 129900
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8970,
+    "a": 17940
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8845,
+    "a": 17690
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8845,
+    "a": 17690
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31205,
+    "a": -62410
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31205,
+    "a": 93615
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12475,
+    "a": 12475
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8845,
+    "a": 26535
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8970,
+    "a": 8970
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12475,
+    "a": 24950
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12605,
+    "a": 25210
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 4981495
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 4981495
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31330,
+    "a": 375960
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 32475,
+    "a": 32475
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Propofol 200 mg vial",
+    "q": 4,
+    "u": 8840,
+    "a": -35360
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12480,
+    "a": 49920
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 12480,
+    "a": 49920
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 32475,
+    "a": 389700
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 8970,
+    "a": 35880
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31205,
+    "a": 374460
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 32475,
+    "a": 129900
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31330,
+    "a": 62660
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 3,
+    "u": 8840,
+    "a": 26520
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31200,
+    "a": -374400
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 2,
+    "u": 12605,
+    "a": 25210
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12605,
+    "a": 12605
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 32475,
+    "a": 64950
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 12,
+    "u": 31330,
+    "a": 375960
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 4,
+    "u": 10115,
+    "a": 40460
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 3,
+    "u": 31200,
+    "a": 93600
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8845,
+    "a": 106140
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 4,
+    "u": 13750,
+    "a": 55000
+   },
+   {
+    "kind": "charge",
+    "d": "Airway supplies",
+    "q": 1,
+    "u": 12480,
+    "a": 12480
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": 124800
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 7081060
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Anesthesia (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 7081060
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8845,
+    "a": 17690
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 12,
+    "u": 8840,
+    "a": 106080
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Anesthesia time, 15 min",
+    "q": 4,
+    "u": 31200,
+    "a": -124800
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 2,
+    "u": 8840,
+    "a": 17680
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8845,
+    "a": 8845
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 31200,
+    "a": 31200
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 32475,
+    "a": 32475
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 1,
+    "u": 32475,
+    "a": 32475
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Propofol 200 mg vial",
+    "q": 3,
+    "u": 8970,
+    "a": -26910
+   },
+   {
+    "kind": "charge",
+    "d": "Anesthesia time, 15 min",
+    "q": 2,
+    "u": 31200,
+    "a": 62400
+   },
+   {
+    "kind": "charge",
+    "d": "Propofol 200 mg vial",
+    "q": 1,
+    "u": 8840,
+    "a": 8840
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 7420720
+   },
+   {
+    "kind": "section",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 871185
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 871185
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 3245300
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 3245300
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": 148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": -148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 5537065
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 5537065
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Semi-private room, daily rate",
+    "q": 1,
+    "u": 148630,
+    "a": -148630
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "carried",
+    "d": "Carried forward",
+    "q": null,
+    "u": null,
+    "a": 7718005
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Room and Board (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "carried",
+    "d": "Brought forward",
+    "q": null,
+    "u": null,
+    "a": 7718005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148505,
+    "a": 148505
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "refund",
+    "d": "Refund: Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": -42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 43275,
+    "a": 43275
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 148500,
+    "a": 148500
+   },
+   {
+    "kind": "charge",
+    "d": "Semi-private room, daily rate",
+    "q": 1,
+    "u": 149775,
+    "a": 149775
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42130,
+    "a": 42130
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42005,
+    "a": 42005
+   },
+   {
+    "kind": "charge",
+    "d": "Telemetry monitoring, per day",
+    "q": 1,
+    "u": 42000,
+    "a": 42000
+   },
+   {
+    "kind": "discount",
+    "d": "Contract discount",
+    "q": null,
+    "u": null,
+    "a": -482579
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Room and Board",
+    "q": null,
+    "u": null,
+    "a": 9169001
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19630,
+    "a": 39260
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 218775,
+    "a": 2625300
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19505,
+    "a": 234060
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 29915,
+    "a": 29915
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28770,
+    "a": 57540
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 2,
+    "u": 28640,
+    "a": 57280
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19630,
+    "a": 19630
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28770,
+    "a": 86310
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19630,
+    "a": 39260
+   },
+   {
+    "kind": "charge",
+    "d": "Triage",
+    "q": null,
+    "u": null,
+    "a": null
+   }
+  ],
+  [
+   {
+    "kind": "section",
+    "d": "Emergency Services (continued)",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "charge",
+    "d": "fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 19500,
+    "a": 234000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19505,
+    "a": 19505
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28640,
+    "a": 28640
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 1,
+    "u": 19500,
+    "a": 19500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217630,
+    "a": 2611560
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28645,
+    "a": 28645
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 12,
+    "u": 217500,
+    "a": 2610000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217505,
+    "a": 652515
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 4,
+    "u": 29915,
+    "a": 119660
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19505,
+    "a": 39010
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 3,
+    "u": 217500,
+    "a": 652500
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 2,
+    "u": 19500,
+    "a": 39000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 3,
+    "u": 19500,
+    "a": 58500
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 1,
+    "u": 217500,
+    "a": 217500
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28645,
+    "a": 343740
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 12,
+    "u": 28645,
+    "a": 343740
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 12,
+    "u": 20775,
+    "a": 249300
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Triage fee",
+    "q": 4,
+    "u": 19500,
+    "a": 78000
+   },
+   {
+    "kind": "charge",
+    "d": "Emergency visit, level 4",
+    "q": 2,
+    "u": 217500,
+    "a": 435000
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 1,
+    "u": 28770,
+    "a": 28770
+   },
+   {
+    "kind": "charge",
+    "d": "IV push, initial",
+    "q": 3,
+    "u": 28640,
+    "a": 85920
+   },
+   {
+    "kind": "subtotal",
+    "d": "Total Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 17842390
+   }
+  ],
+  [
+   {
+    "kind": "summary_heading",
+    "d": "ACCOUNT SUMMARY",
+    "q": null,
+    "u": null,
+    "a": null
+   },
+   {
+    "kind": "summary",
+    "d": "Respiratory Care",
+    "q": null,
+    "u": null,
+    "a": 1507603
+   },
+   {
+    "kind": "summary",
+    "d": "Physical Therapy",
+    "q": null,
+    "u": null,
+    "a": 7245479
+   },
+   {
+    "kind": "summary",
+    "d": "Anesthesia",
+    "q": null,
+    "u": null,
+    "a": 7420720
+   },
+   {
+    "kind": "summary",
+    "d": "Room and Board",
+    "q": null,
+    "u": null,
+    "a": 9169001
+   },
+   {
+    "kind": "summary",
+    "d": "Emergency Services",
+    "q": null,
+    "u": null,
+    "a": 17842390
+   },
+   {
+    "kind": "tax",
+    "d": "State health care tax",
+    "q": null,
+    "u": null,
+    "a": 863703
+   },
+   {
+    "kind": "grand_total",
+    "d": "TOTAL AMOUNT DUE",
+    "q": null,
+    "u": null,
+    "a": 44068896
+   }
+  ]
+ ]
+}
