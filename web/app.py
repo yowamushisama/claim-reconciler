@@ -21,6 +21,8 @@ from claim_reconciler.groq_client import Busy, Unreadable, read_page
 from claim_reconciler.models import COUNTED, LeadReport, ReadPage, Verdict, money
 from claim_reconciler.reconcile import reconcile
 
+from .payments import router as payments
+
 HERE = Path(__file__).parent
 MAX_IMAGE = 3_500_000
 app = FastAPI(title="Claim Reconciler demo", docs_url=None, redoc_url=None, openapi_url=None)
@@ -159,4 +161,5 @@ def page_image(bill: str, page: int) -> FileResponse:
     return FileResponse(path, headers={"Cache-Control": "public, max-age=86400"})
 
 
+app.include_router(payments)
 app.mount("/", StaticFiles(directory=HERE / "static", html=True))

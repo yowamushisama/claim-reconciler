@@ -14,6 +14,7 @@ A guided tour of the whole project, from the idea down to the code. Read it top 
 10. [Why it is built this way](#10-why-it-is-built-this-way)
 11. [What can still go wrong](#11-what-can-still-go-wrong)
 12. [Words used here](#12-words-used-here)
+13. [Checking insurer payments](#13-checking-insurer-payments)
 
 ## 1. The idea
 
@@ -183,3 +184,37 @@ Its results are not part of the measured results. Its upload appears only when a
 | Baseline | The simpler method used for comparison |
 | Locked set | Test bills that were not looked at until the code was finished |
 | Roll back | Return to the previous version |
+
+## 13. Checking insurer payments
+
+This is a separate tool in `src/claim_reconciler/payments/`. It shares only the money formatting with the bill reader,
+and it contains no AI.
+
+```mermaid
+flowchart LR
+    A[837P claims] --> D[Read files]
+    B[835 payments] --> D
+    D --> E[Drop duplicates]
+    E --> F[Does it balance?]
+    F --> G[Match to claim and line]
+    G --> H[Compare with contract]
+    C[Contract rates] --> H
+    H --> I[Findings with evidence]
+```
+
+| File | Its one job |
+|---|---|
+| `x12.py` | Splits a file into numbered segments and rejects a broken one whole |
+| `read_837.py`, `read_835.py` | Turn segments into claims and payments |
+| `contracts.py` | Finds the rate in force on the service date |
+| `balance.py` | Checks the insurer's numbers against each other |
+| `match.py` | Connects payments to claims, or says it is unclear |
+| `check.py` | Applies the rules in order and writes the findings |
+
+**The rule that finds an underpayment:** the insurer allowed what it paid plus what it left to the patient. The contract
+allows the rate times the units, or the charge if that is lower. Any difference is reported.
+
+**On the site,** `web/payments.py` runs this engine on the files in `web/examples/payments`. When a visitor changes an
+amount, it is written into a copy of the payment file, and the whole check runs again. Nothing is saved.
+
+The full rules and test cases are in [plan-payments.md](plan-payments.md).

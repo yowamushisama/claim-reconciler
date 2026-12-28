@@ -1,0 +1,19 @@
+{
+ "as_of": "2026-12-01",
+ "opens_on": "DEMO150",
+ "services": {
+  "X1001": "Office visit, short",
+  "X1002": "Office visit, standard",
+  "X1003": "Office visit, long",
+  "X1004": "New patient visit",
+  "X2001": "Blood panel, basic",
+  "X2002": "Blood panel, full",
+  "X2003": "Urine test",
+  "X3001": "Joint injection",
+  "X3002": "Skin lesion removal",
+  "X4001": "Heart tracing",
+  "X4002": "Breathing test",
+  "X5001": "Therapy, 15 minutes",
+  "X7001": "Minor surgery, one hour"
+ }
+}

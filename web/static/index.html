@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claim Reconciler</title>
-<meta name="description" content="AI reads long hospital bills line by line. Plain math checks every line against the printed total, to the cent.">
+<meta name="description" content="AI reads long hospital bills and plain math checks every line. A second tool checks whether insurers paid what the contract says.">
 <meta name="theme-color" content="#23408e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2323408e'/%3E%3Cpath d='M3 5h10v2H3zM3 9h10v2H3z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,7 +17,7 @@
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top">Claim Reconciler</a>
-    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="#results">Results</a><a href="#watcher">Watcher</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
+    <nav aria-label="Page sections"><a href="#how">How it works</a><a href="#demo">Demo</a><a href="payments.html">Payment check</a><a href="#results">Results</a><a href="#watcher">Watcher</a><a href="#limits">Limits</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
   </div>
 </header>
 
@@ -26,7 +26,7 @@
     <div>
       <h1>AI reads the hospital bill. Plain math checks it.</h1>
       <p class="lede">A long bill can hold a thousand lines, and AI can skip one without telling you. Claim Reconciler adds up everything the AI read. If the sum is off by even a cent, it reads the page again, then asks a person.</p>
-      <p class="actions"><a class="primary" href="#demo">Try the demo</a><a href="#how">See how it works</a></p>
+      <p class="actions"><a class="primary" href="#demo">Try the demo</a><a href="#how">See how it works</a><a href="payments.html">Check an insurer's payment</a></p>
       <p class="proof"><a href="#results">Tested once on 20 bills it had never seen: 10,110 of 10,111 lines correct, and all 4 wrong totals caught.</a></p>
     </div>
     <figure>
@@ -149,8 +149,14 @@
   </div>
 </section>
 
+<section id="payments" class="wrap">
+  <h2>Did the insurer pay the right amount?</h2>
+  <p class="lede">A second, separate tool compares clinic claims with insurer payments and the contract. In one example the insurer's numbers add up perfectly, and the payment is still $150 short. It uses plain code, no AI, and different made-up data from the bills above.</p>
+  <p class="deeper"><a href="payments.html">See how the $150 is found</a></p>
+</section>
+
 <section id="results" class="wrap">
-  <h2>Results</h2>
+  <h2>Results of the bill reader</h2>
   <p class="lede">20 new bills, 430 pages, run once after the code was frozen. The comparison is the same AI model given every page in a single prompt.</p>
   <div class="scroll"><table>
     <thead><tr><th>Measure</th><th class="num">Claim Reconciler</th><th class="num">Single prompt</th></tr></thead>

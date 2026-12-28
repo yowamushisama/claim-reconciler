@@ -308,6 +308,14 @@ They can also change the contract rate, or reset.
 
 ---
 
+## Phase 2 as built
+
+- The page opens on the case itself. The summary and list come below it.
+- Claims with one line, one answer and one CO-45 adjustment can be changed. Others are shown as they are.
+- Demo files are in `sent` and `received`, because `.vercelignore` keeps every folder called `claims` off the site.
+
+---
+
 # Limits to state openly
 
 - The patient's share is taken from the payment file. If the insurer overstates it, this engine cannot tell, because

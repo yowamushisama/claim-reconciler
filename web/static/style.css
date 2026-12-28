@@ -126,6 +126,7 @@ tr.gone td:not(:last-child) { text-decoration:line-through; text-decoration-colo
 td input { width:8.4em; padding:4px 7px; text-align:right; background:transparent; border:1px solid var(--rule); }
 td input:hover:enabled { border-color:var(--carbon); } td input:disabled { text-decoration:inherit; }
 td button { min-height:32px; padding:2px 6px; background:none; border:0; color:var(--carbon); text-decoration:underline; text-underline-offset:3px; }
+#payments { padding-block:clamp(40px,6vw,72px); border-top:1px solid #bcc7dd; }
 #results { padding-block:clamp(40px,6vw,72px); border-top:1px solid #bcc7dd; }
 .scroll { margin-top:26px; max-width:860px; overflow-x:auto; } #results table { font-size:1.02rem; } #results td { padding:9px 18px; } #results th { padding:12px 18px; }
 #results td:nth-child(2) { font-weight:700; background:#eef2fb; } #results .lead td { font-weight:700; } #results .part td:first-child { padding-left:42px; color:var(--soft); }

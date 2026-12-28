@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment check | Claim Reconciler</title>
+<meta name="description" content="An insurer's payment can add up and still be wrong. See a $150 underpayment traced from claim to contract.">
+<meta name="theme-color" content="#23408e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2323408e'/%3E%3Cpath d='M3 5h10v2H3zM3 9h10v2H3z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="payments.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">Claim Reconciler</a>
+    <nav aria-label="Site"><a href="./">Bill reading</a><a href="payments.html" aria-current="page">Payment check</a><a href="https://github.com/yowamushisama/claim-reconciler">Code</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="top" id="case" aria-labelledby="title">
+  <div class="wrap">
+    <h1>A payment can add up and still be wrong</h1>
+    <p class="lede">An insurer can pay too little and call the gap an ordinary adjustment. Its own numbers then add up. Only the contract shows what is missing.</p>
+
+    <h2 id="title" tabindex="-1">Loading the claim</h2>
+    <div id="verdict" aria-live="polite">
+      <div class="tieout" id="figures" hidden>
+        <div class="side"><span class="name">The contract allows</span><span class="figure" id="expected"></span></div>
+        <span id="sign" aria-hidden="true"></span>
+        <div class="side"><span class="name">The insurer allowed</span><span class="figure" id="actual"></span></div>
+      </div>
+      <dl id="answers">
+        <div id="adds-up"><dt>Does the payment add up?</dt><dd></dd></div>
+        <div id="agrees"><dt>Does it match the contract?</dt><dd></dd></div>
+      </dl>
+      <div id="reasons"></div>
+    </div>
+
+    <div id="try" hidden>
+      <h3>Try to hide a short payment</h3>
+      <p>Play the insurer. The real checks run on every change.</p>
+      <div class="buttons">
+        <button id="lower" type="button">1. Pay $50 less</button>
+        <button id="hide" type="button" disabled>2. Hide the gap in the adjustment</button>
+        <button id="reset" type="button" disabled>Start again</button>
+      </div>
+      <p id="told" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="records" aria-label="The three records">
+  <div class="record"><h3>What the clinic billed</h3><div id="billed"></div></div>
+  <div class="record"><h3>What the insurer paid</h3><div id="paid"></div></div>
+  <div class="record"><h3>What the contract allows</h3><div id="contract"></div></div>
+</section>
+
+<section class="wrap" id="explain">
+  <h2>The $150 example, explained</h2>
+  <p class="lede">A clinic charged $1,000. Its contract with the insurer sets the price at $700, so both sides agree to drop $300. The patient owes $100 of the $700. The insurer should pay the other $600.</p>
+  <table>
+    <thead><tr><th></th><th class="num">Should be</th><th class="num">Insurer sent</th></tr></thead>
+    <tbody>
+      <tr><td>Clinic's charge</td><td class="num">$1,000</td><td class="num">$1,000</td></tr>
+      <tr class="differs"><td>Adjustment, the part nobody pays</td><td class="num">-$300</td><td class="num">-$450</td></tr>
+      <tr><td>Patient owes</td><td class="num">-$100</td><td class="num">-$100</td></tr>
+      <tr class="total"><td>Insurer pays</td><td class="num">$600</td><td class="num">$450</td></tr>
+    </tbody>
+  </table>
+  <p class="after">Both columns add up. That is why checking the insurer's sums is not enough: the missing $150 sits inside the adjustment. This tool also adds what the insurer paid to what the patient owes. That total, the <strong>allowed amount</strong>, should be the $700 in the contract. Here it is $550.</p>
+</section>
+
+<section class="wrap" id="proof">
+  <h2>The proof, from the original files</h2>
+  <p class="lede">Clinics and insurers exchange claims and payments as coded text. Marked lines are the ones this result is based on.</p>
+  <div id="files"></div>
+</section>
+
+<section class="wrap" id="all">
+  <h2>Every result in this made-up clinic</h2>
+  <p class="lede" id="counts"></p>
+  <div id="kinds" role="group" aria-label="Show one type of result"></div>
+  <p class="hint" id="kind-note"></p>
+  <table>
+    <thead><tr><th>Claim or file</th><th>Insurer</th><th>Result</th><th class="num">Amount</th></tr></thead>
+    <tbody id="list"></tbody>
+  </table>
+  <button id="more-rows" type="button" hidden>Show more</button>
+</section>
+
+<section class="wrap" id="limits">
+  <h2>What it does not do</h2>
+  <ul>
+    <li><strong>It does not prove the insurer is wrong.</strong> An underpayment here is a reason to look closer.</li>
+    <li><strong>It trusts the patient's share.</strong> That number comes from the insurer. Checking it needs the patient's benefit details.</li>
+    <li><strong>It has not been tested on real insurer files.</strong> Every claim, payment, price and code here is made up.</li>
+    <li><strong>It is separate from the bill reader.</strong> The hospital bills on the other page and the clinic claims here are different made-up data.</li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Built by Arham Qadeer with Python and FastAPI. No AI is used on this page. The checks run live, and nothing you type is saved.</p></div></footer>
+<script src="payments.js"></script>
+</body>
+</html>

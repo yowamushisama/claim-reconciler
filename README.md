@@ -1,8 +1,16 @@
 # Claim Reconciler
 
-AI reads a long hospital bill line by line. Plain math checks every line against the printed total, to the cent.
+Two tools that find money mistakes in medical billing, to the cent.
 
-**[Try the live demo](https://claim-reconciler.vercel.app)** | **[How it works, in depth](docs/architecture.md)**
+| | Question it answers | How | Try it |
+|---|---|---|---|
+| **1. Bill reader** | Did the AI read every line of this hospital bill? | AI reads, plain math checks | [Live demo](https://claim-reconciler.vercel.app) |
+| **2. Payment check** | Did the insurer pay what the contract says? | Plain code, no AI | [Live demo](https://claim-reconciler.vercel.app/payments.html) |
+
+They are separate and use different made-up data. No real patient, hospital or insurer data is used anywhere.
+**[How both work, in depth](docs/architecture.md)**
+
+# 1. Bill reader
 
 ## The problem
 
@@ -43,7 +51,7 @@ so it cannot notice a mistake that still adds up.
 - **Version 3** told the AI to drop minus signs, which breaks refunds. Its first three bills all went to review. All
   three came out better on version 2, so the watcher rolled back and blocked version 3.
 
-## Results
+## Results of the bill reader
 
 <!-- results -->
 20 new bills (430 pages, 10,111 billed lines), run once after the code was frozen and the bills were committed. The
@@ -83,17 +91,67 @@ comparison is the same model (Claude Haiku 5.5) and the same instructions, with 
 
 Use a made-up bill, or one with every personal detail removed. The results above were measured with Claude, not Qwen.
 
+# 2. Payment check
+
+## The problem
+
+A clinic charges $1,000. Its contract sets the price at $700, so $300 is dropped. The patient owes $100, and the insurer
+should pay $600. It pays $450 instead:
+
+| | Should be | Insurer sent |
+|---|---:|---:|
+| Clinic's charge | $1,000 | $1,000 |
+| Adjustment, the part nobody pays | -$300 | **-$450** |
+| Patient owes | -$100 | -$100 |
+| Insurer pays | $600 | **$450** |
+
+**Both columns add up.** The missing $150 sits inside the adjustment, so checking the insurer's sums is not enough. Only
+the contract shows it.
+
+![The payment check page: the contract allows $700, the insurer allowed $550, so the payment is $150 short](docs/payment-check.png)
+
+## How it works
+
+1. **Read** the clinic's claims (837P files), the insurer's payments (835 files) and the contract rates.
+2. **Check the sums** in every payment, and drop files that arrived twice.
+3. **Match** each payment to its claim and line.
+4. **Compare with the contract** in force on the day of the service.
+5. **Report** every difference, with the lines of the original files that prove it.
+
+It handles denials, split payments, reversals, replacement claims, duplicate files, double payments, payments with no
+claim and claims with no answer. If a match would need a guess, it goes to a person.
+
+## Results of the payment check
+
+On a locked set of 208 synthetic claims, scored once after the code was frozen, it found 84 of 84 planted
+problems, accepted none as correct and raised no false alarms. This shows that the code follows its rules. It does not
+show accuracy on real insurer files. Scores are in `evals/results/payments-locked.json`, and the full rules are in
+[docs/plan-payments.md](docs/plan-payments.md).
+
+# Both tools
+
 ## Limits
 
+**Bill reader**
+
 - Sums only check numbers. A misread description, or two errors that cancel out, can still pass.
-- Every bill is synthetic. It has not been tested on real bills, and no patient data is used.
 - It reads clean pages and simulated office scans. Handwriting and photos are untested.
+
+**Payment check**
+
+- It takes the patient's share from the insurer's file, so it cannot tell if that share is overstated.
+- It covers one primary insurer and fee-schedule contracts only.
+- An underpayment it finds is a reason to look closer, not proof that the insurer is wrong.
+
+**Both** were tested only on synthetic data, never on real bills or real insurer files.
 
 ## Folders
 
 | Folder | What is in it |
 |---|---|
 | `src/claim_reconciler/` | `reader.py` reads pages, `reconcile.py` does the checks, `pipeline.py` runs a bill, `watcher.py` rolls back a bad version, `claude_client.py` is the only file that calls the model |
+| `src/claim_reconciler/payments/` | The payment check: file readers, balance, matching and contract comparison |
+| `claims/` | The claim and payment generator, a development set and a locked set, each with its answers |
 | `versions/` | Reader instructions, one file per version. `v2` and `v3` were written to test the watcher |
 | `ops/` | The watcher's log and incident reports from the recorded run |
 | `bills/` | The bill generator, 12 development bills, 20 locked test bills and 24 bills for the watcher, each with its answer file |
@@ -114,6 +172,9 @@ uv run --all-groups uvicorn web.local:app               # the demo site with liv
 uv run claim-reconciler bills/dev/dev-01-5p.pdf         # read and check one bill
 uv run claim-reconciler bills/dev/dev-01-5p.pdf --baseline   # the same bill with one single prompt
 uv run python -m claim_reconciler.watcher status        # which version is live
+uv run claim-payments --claims claims/dev/claims --payments claims/dev/payments \
+    --contracts claims/dev/contracts.json --as-of 2026-12-01     # check a folder of payments, no AI
+uv run python -m evals.payments locked                  # score the payment check
 uv run python -m evals.report dev                       # score finished runs
 ```
 
