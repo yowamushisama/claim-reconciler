@@ -2,3 +2,5 @@
 bills/** -text
 *.py text eol=lf
 *.pdf binary
+claims/dev/** -text
+claims/locked/** -text

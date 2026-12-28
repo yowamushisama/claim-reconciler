@@ -10,6 +10,7 @@ dependencies = [
 
 [project.scripts]
 claim-reconciler = "claim_reconciler.pipeline:main"
+claim-payments = "claim_reconciler.payments.cli:main"
 
 [dependency-groups]
 # Needed to read or make PDFs. The demo site runs without them.

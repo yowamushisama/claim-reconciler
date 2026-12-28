@@ -1,0 +1,33 @@
+{
+ "set": "locked",
+ "engine_sha256": "f74414a352ead62fca6f8bc61ae3a1502909b8f4c01e9be24c699f4073d5f3d6",
+ "expected_findings": 432,
+ "problems_found_with_right_type_and_amount": "84 of 84",
+ "problems_accepted_as_correct": 0,
+ "correct_items_wrongly_flagged": 0,
+ "missing": [],
+ "extra": [],
+ "by_kind": {
+  "denied": 12,
+  "duplicate_file": 1,
+  "no_claim": 1,
+  "no_rate": 3,
+  "no_response": 11,
+  "not_balanced": 4,
+  "overpaid": 11,
+  "paid_as_agreed": 332,
+  "replaced": 6,
+  "unclear": 12,
+  "underpaid": 29,
+  "waiting": 10
+ },
+ "money_cents": {
+  "received": 2681989,
+  "to_claims": 2674269,
+  "to_unknown_claims": 11220,
+  "withheld": 4500,
+  "unexplained": 1000,
+  "not_counted": 22892
+ },
+ "every_cent_assigned": true
+}

@@ -1,0 +1,3029 @@
+{
+ "as_of": "2026-12-01",
+ "findings": [
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00001",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00002",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00003",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00004",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00004",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00004",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00004",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00005",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00005",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00005",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00006",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00006",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00007",
+   "line": "1",
+   "file": null,
+   "amount": 676
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00008",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00008",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00008",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00008",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00009",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00009",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00009",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00010",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00010",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00011",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00011",
+   "line": "1",
+   "file": null,
+   "amount": 20800
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00012",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00012",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00012",
+   "line": "2",
+   "file": null,
+   "amount": 29
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00013",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00013",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00013",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00013",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00014",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00015",
+   "line": "1",
+   "file": null,
+   "amount": 11220
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00016",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00016",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00016",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00016",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00017",
+   "line": "1",
+   "file": null,
+   "amount": 16875
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00018",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00018",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00018",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00018",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00019",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00019",
+   "line": "1",
+   "file": null,
+   "amount": 1
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00020",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00020",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00021",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_rate",
+   "claim": "LK-00022",
+   "line": "1",
+   "file": null,
+   "amount": 850
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00023",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00023",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00023",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00023",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00024",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00024",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00025",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00025",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00026",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00026",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00026",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00027",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00028",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00028",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00028",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00028",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00029",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00029",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00030",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00030",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00030",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00031",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00031",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00031",
+   "line": "3",
+   "file": null,
+   "amount": 23025
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00032",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00032",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00032",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00033",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00033",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00033",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00034",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00034",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00035",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00035",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00036",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00036",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00037",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00037",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00037",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00038",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00038",
+   "line": "2",
+   "file": null,
+   "amount": 32
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00039",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00039",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00040",
+   "line": null,
+   "file": null,
+   "amount": 17996
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00041",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00041",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00042",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00042",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00042",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00042",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00043",
+   "line": "1",
+   "file": null,
+   "amount": 25000
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00044",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00044",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00045",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00045",
+   "line": "2",
+   "file": null,
+   "amount": 1
+  },
+  {
+   "kind": "no_rate",
+   "claim": "LK-00046",
+   "line": "1",
+   "file": null,
+   "amount": 31425
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00047",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_rate",
+   "claim": "LK-00048",
+   "line": "1",
+   "file": null,
+   "amount": 25625
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00049",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00050",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00051",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00052",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00052",
+   "line": "1",
+   "file": null,
+   "amount": 14400
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00053",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00053",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00054",
+   "line": "1",
+   "file": null,
+   "amount": 233
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00055",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00056",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00056",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "not_balanced",
+   "claim": "LK-00057",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00058",
+   "line": "1",
+   "file": null,
+   "amount": 413
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00059",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00059",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00059",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00060",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00060",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00060",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00060",
+   "line": "4",
+   "file": null,
+   "amount": 286
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00061",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00061",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00062",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00062",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00063",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00063",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00063",
+   "line": "1",
+   "file": null,
+   "amount": 859
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00064",
+   "line": "1",
+   "file": null,
+   "amount": 18500
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00064",
+   "line": "2",
+   "file": null,
+   "amount": 18125
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00065",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00065",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00065",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00066",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00066",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00066",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00067",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00067",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00067",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00067",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00068",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00069",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00069",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00069",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00069",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00070",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00070",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00070",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00071",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00071",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00072",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00072",
+   "line": "1",
+   "file": null,
+   "amount": 2194
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00073",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00073",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00073",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00074",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00075",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00075",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00076",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00077",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00077",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00077",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00078",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00078",
+   "line": "2",
+   "file": null,
+   "amount": 2735
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00079",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00079",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00079",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00080",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00080",
+   "line": "2",
+   "file": null,
+   "amount": 516
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00081",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00082",
+   "line": "1",
+   "file": null,
+   "amount": 17350
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00082",
+   "line": "2",
+   "file": null,
+   "amount": 22625
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00083",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00084",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00084",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00084",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00085",
+   "line": "1",
+   "file": null,
+   "amount": 20100
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00086",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00087",
+   "line": "1",
+   "file": null,
+   "amount": 21300
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00087",
+   "line": "2",
+   "file": null,
+   "amount": 4400
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00087",
+   "line": "3",
+   "file": null,
+   "amount": 23650
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00088",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00088",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00089",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00089",
+   "line": "2",
+   "file": null,
+   "amount": 380
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00090",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00091",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00091",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00091",
+   "line": "2",
+   "file": null,
+   "amount": 19625
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00092",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00092",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00093",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "replaced",
+   "claim": "LK-00094",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00095",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00095",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "replaced",
+   "claim": "LK-00096",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00096",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00096",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00097",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00098",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00098",
+   "line": "2",
+   "file": null,
+   "amount": 26800
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00099",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00099",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00100",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00100",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00101",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00101",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00101",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00102",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00102",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00102",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00103",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00104",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00104",
+   "line": "1",
+   "file": null,
+   "amount": 715
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00105",
+   "line": "1",
+   "file": null,
+   "amount": 20
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00106",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00106",
+   "line": "1",
+   "file": null,
+   "amount": 19300
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00107",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00107",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00107",
+   "line": "3",
+   "file": null,
+   "amount": 3372
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00108",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00108",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00108",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00109",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00110",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00111",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00111",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00111",
+   "line": "1",
+   "file": null,
+   "amount": 3040
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00112",
+   "line": "1",
+   "file": null,
+   "amount": 287
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00113",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00113",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00114",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00115",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00115",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00116",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00116",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00116",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00117",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00117",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00117",
+   "line": "3",
+   "file": null,
+   "amount": 6150
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00118",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00119",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00120",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00120",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00120",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00121",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00121",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00121",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00121",
+   "line": "2",
+   "file": null,
+   "amount": 1795
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00122",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00122",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00122",
+   "line": "1",
+   "file": null,
+   "amount": 82
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00123",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00123",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00123",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00123",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00124",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "not_balanced",
+   "claim": "LK-00125",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00126",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00127",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00127",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00128",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00129",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00129",
+   "line": "2",
+   "file": null,
+   "amount": 149
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00130",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00131",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00131",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00132",
+   "line": "1",
+   "file": null,
+   "amount": 10200
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00133",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00133",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00133",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00134",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00134",
+   "line": "1",
+   "file": null,
+   "amount": 3869
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00135",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00135",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00135",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00136",
+   "line": "1",
+   "file": null,
+   "amount": 1
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00137",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00137",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00138",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00138",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00139",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00139",
+   "line": "1",
+   "file": null,
+   "amount": 13200
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00140",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00141",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00141",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00141",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00141",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00142",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00142",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00142",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00142",
+   "line": "2",
+   "file": null,
+   "amount": 7155
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00143",
+   "line": "1",
+   "file": null,
+   "amount": 3400
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00144",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "replaced",
+   "claim": "LK-00145",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00145",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00145",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00146",
+   "line": "1",
+   "file": null,
+   "amount": 5700
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00147",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00147",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00147",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00147",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00148",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00148",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00148",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00149",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00150",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00150",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00151",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00151",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00152",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00152",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00153",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00153",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00153",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00154",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00154",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00154",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00154",
+   "line": "3",
+   "file": null,
+   "amount": 1
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00155",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00155",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00155",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00156",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00157",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00157",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00157",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00158",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00158",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00158",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00159",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00159",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00160",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00160",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00161",
+   "line": "1",
+   "file": null,
+   "amount": 1431
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00162",
+   "line": "1",
+   "file": null,
+   "amount": 17500
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00163",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00164",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00164",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00164",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00164",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00165",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00166",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00166",
+   "line": "2",
+   "file": null,
+   "amount": 3372
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00167",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00167",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00167",
+   "line": "3",
+   "file": null,
+   "amount": 8650
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00168",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00168",
+   "line": "2",
+   "file": null,
+   "amount": 34
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00169",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00169",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00169",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00170",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00170",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00171",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00171",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00171",
+   "line": "3",
+   "file": null,
+   "amount": 294
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00172",
+   "line": "1",
+   "file": null,
+   "amount": 3040
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00173",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00173",
+   "line": "2",
+   "file": null,
+   "amount": 3200
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00174",
+   "line": "1",
+   "file": null,
+   "amount": 1142
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00175",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00176",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00177",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00177",
+   "line": "1",
+   "file": null,
+   "amount": 833
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00178",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00179",
+   "line": "1",
+   "file": null,
+   "amount": 18600
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00179",
+   "line": "2",
+   "file": null,
+   "amount": 2800
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00179",
+   "line": "3",
+   "file": null,
+   "amount": 14900
+  },
+  {
+   "kind": "no_response",
+   "claim": "LK-00179",
+   "line": "4",
+   "file": null,
+   "amount": 22025
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00180",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00181",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00182",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00182",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00183",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00183",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00183",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00183",
+   "line": "2",
+   "file": null,
+   "amount": 10250
+  },
+  {
+   "kind": "replaced",
+   "claim": "LK-00184",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00185",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00185",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "replaced",
+   "claim": "LK-00186",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00186",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00186",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00187",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00188",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00189",
+   "line": "1",
+   "file": null,
+   "amount": 19900
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00189",
+   "line": "2",
+   "file": null,
+   "amount": 13025
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00189",
+   "line": "3",
+   "file": null,
+   "amount": 4900
+  },
+  {
+   "kind": "waiting",
+   "claim": "LK-00189",
+   "line": "4",
+   "file": null,
+   "amount": 20900
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00190",
+   "line": "1",
+   "file": null,
+   "amount": 6080
+  },
+  {
+   "kind": "overpaid",
+   "claim": "LK-00191",
+   "line": null,
+   "file": null,
+   "amount": 9125
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00192",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00192",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00193",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "denied",
+   "claim": "LK-00193",
+   "line": "1",
+   "file": null,
+   "amount": 3700
+  },
+  {
+   "kind": "unclear",
+   "claim": "LK-00194",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00195",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00195",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00195",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00195",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00196",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00196",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00197",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00197",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00197",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00197",
+   "line": "1",
+   "file": null,
+   "amount": 3169
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00198",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00198",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00199",
+   "line": "1",
+   "file": null,
+   "amount": 1
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00200",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00200",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "replaced",
+   "claim": "LK-00201",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00202",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00202",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "not_balanced",
+   "claim": "LK-00203",
+   "line": null,
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00204",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00204",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00204",
+   "line": "3",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00205",
+   "line": "1",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00205",
+   "line": "2",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "paid_as_agreed",
+   "claim": "LK-00205",
+   "line": "4",
+   "file": null,
+   "amount": 0
+  },
+  {
+   "kind": "underpaid",
+   "claim": "LK-00205",
+   "line": "3",
+   "file": null,
+   "amount": 1
+  },
+  {
+   "kind": "no_claim",
+   "claim": "NOTOURS1",
+   "line": null,
+   "file": null,
+   "amount": 11220
+  },
+  {
+   "kind": "duplicate_file",
+   "claim": null,
+   "line": null,
+   "file": "2026-05-24-CAS-resent.835",
+   "amount": 424
+  },
+  {
+   "kind": "not_balanced",
+   "claim": null,
+   "line": null,
+   "file": "2026-06-17-CAS.835",
+   "amount": 1000
+  },
+  {
+   "kind": "unclear",
+   "claim": null,
+   "line": null,
+   "file": "2026-06-17-MER-conflict.835",
+   "amount": 11496
+  },
+  {
+   "kind": "unclear",
+   "claim": null,
+   "line": null,
+   "file": "2026-06-17-MER-conflict-other.835",
+   "amount": 11396
+  }
+ ]
+}

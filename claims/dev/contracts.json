@@ -1,0 +1,450 @@
+[
+ {
+  "payer_id": "MER",
+  "code": "X1001",
+  "modifier": "",
+  "cents": 7450,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1001",
+  "modifier": "",
+  "cents": 7077,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1002",
+  "modifier": "",
+  "cents": 11220,
+  "start": "2026-01-01",
+  "end": "2026-06-30"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1002",
+  "modifier": "",
+  "cents": 10658,
+  "start": "2026-07-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1003",
+  "modifier": "",
+  "cents": 16875,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1003",
+  "modifier": "",
+  "cents": 17382,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1004",
+  "modifier": "",
+  "cents": 14310,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X1004",
+  "modifier": "",
+  "cents": 14883,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X2001",
+  "modifier": "",
+  "cents": 1835,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X2001",
+  "modifier": "",
+  "cents": 1909,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X2002",
+  "modifier": "",
+  "cents": 2960,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X2002",
+  "modifier": "",
+  "cents": 3049,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X2003",
+  "modifier": "",
+  "cents": 640,
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X2003",
+  "modifier": "",
+  "cents": 660,
+  "start": "2026-04-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3001",
+  "modifier": "",
+  "cents": 9125,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3001",
+  "modifier": "",
+  "cents": 9399,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3001",
+  "modifier": "50",
+  "cents": 13687,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3001",
+  "modifier": "50",
+  "cents": 14098,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3002",
+  "modifier": "",
+  "cents": 13780,
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3002",
+  "modifier": "",
+  "cents": 14194,
+  "start": "2026-04-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3002",
+  "modifier": "50",
+  "cents": 20670,
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X3002",
+  "modifier": "50",
+  "cents": 21291,
+  "start": "2026-04-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X4001",
+  "modifier": "",
+  "cents": 2215,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X4001",
+  "modifier": "",
+  "cents": 2126,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X4002",
+  "modifier": "",
+  "cents": 3590,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X4002",
+  "modifier": "",
+  "cents": 3662,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X5001",
+  "modifier": "",
+  "cents": 3305,
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ {
+  "payer_id": "MER",
+  "code": "X5001",
+  "modifier": "",
+  "cents": 3372,
+  "start": "2026-04-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1001",
+  "modifier": "",
+  "cents": 6854,
+  "start": "2026-01-01",
+  "end": "2026-06-30"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1001",
+  "modifier": "",
+  "cents": 7266,
+  "start": "2026-07-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1002",
+  "modifier": "",
+  "cents": 10322,
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1002",
+  "modifier": "",
+  "cents": 10735,
+  "start": "2026-04-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1003",
+  "modifier": "",
+  "cents": 15525,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1003",
+  "modifier": "",
+  "cents": 15991,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1004",
+  "modifier": "",
+  "cents": 13165,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X1004",
+  "modifier": "",
+  "cents": 13955,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X2001",
+  "modifier": "",
+  "cents": 1688,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X2001",
+  "modifier": "",
+  "cents": 1620,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X2002",
+  "modifier": "",
+  "cents": 2723,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X2002",
+  "modifier": "",
+  "cents": 2832,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X2003",
+  "modifier": "",
+  "cents": 588,
+  "start": "2026-01-01",
+  "end": "2026-08-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X2003",
+  "modifier": "",
+  "cents": 618,
+  "start": "2026-09-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3001",
+  "modifier": "",
+  "cents": 8395,
+  "start": "2026-01-01",
+  "end": "2026-06-30"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3001",
+  "modifier": "",
+  "cents": 8227,
+  "start": "2026-07-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3001",
+  "modifier": "50",
+  "cents": 12592,
+  "start": "2026-01-01",
+  "end": "2026-06-30"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3001",
+  "modifier": "50",
+  "cents": 12340,
+  "start": "2026-07-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3002",
+  "modifier": "",
+  "cents": 12677,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3002",
+  "modifier": "",
+  "cents": 12931,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3002",
+  "modifier": "50",
+  "cents": 19015,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X3002",
+  "modifier": "50",
+  "cents": 19396,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X4001",
+  "modifier": "",
+  "cents": 2037,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X4001",
+  "modifier": "",
+  "cents": 2078,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X4002",
+  "modifier": "",
+  "cents": 3302,
+  "start": "2026-01-01",
+  "end": "2026-06-30"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X4002",
+  "modifier": "",
+  "cents": 3402,
+  "start": "2026-07-01",
+  "end": "2026-12-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X5001",
+  "modifier": "",
+  "cents": 3040,
+  "start": "2026-01-01",
+  "end": "2026-05-31"
+ },
+ {
+  "payer_id": "CAS",
+  "code": "X5001",
+  "modifier": "",
+  "cents": 3162,
+  "start": "2026-06-01",
+  "end": "2026-12-31"
+ }
+]

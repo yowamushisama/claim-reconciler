@@ -1,0 +1,6 @@
+[
+ {"payer_id": "MER", "code": "X1001", "cents": 70000, "start": "2026-01-01", "end": "2026-06-30"},
+ {"payer_id": "MER", "code": "X1001", "cents": 75000, "start": "2026-07-01", "end": "2026-12-31"},
+ {"payer_id": "MER", "code": "X1002", "cents": 5000, "start": "2026-01-01", "end": "2026-12-31"},
+ {"payer_id": "MER", "code": "X1002", "modifier": "50", "cents": 7500, "start": "2026-01-01", "end": "2026-12-31"}
+]
